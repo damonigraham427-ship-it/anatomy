@@ -1,0 +1,112 @@
+{
+ "exams": [
+  {
+   "file": "anatomy-basics.json",
+   "title": "Basics — Planes, Directions, Terminology",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "Basics",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-skeletal.json",
+   "title": "Skeletal System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "Skeletal",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-muscular.json",
+   "title": "Muscular System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "Muscular",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-nervous.json",
+   "title": "Nervous System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "Nervous",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-cardiovascular.json",
+   "title": "Cardiovascular System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "Cardiovascular",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-respiratory.json",
+   "title": "Respiratory System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "Respiratory",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-digestive.json",
+   "title": "Digestive System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "Digestive",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-urinary.json",
+   "title": "Urinary System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "Urinary",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-endocrine.json",
+   "title": "Endocrine System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "Endocrine",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-lymphatic-immune.json",
+   "title": "Lymphatic / Immune System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "Lymphatic/Immune",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-integumentary.json",
+   "title": "Integumentary System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "Integumentary",
+   "pie": true,
+   "draw": 20
+  },
+  {
+   "file": "anatomy-reproductive.json",
+   "title": "Reproductive System",
+   "note": "No questions yet",
+   "category": "Anatomy",
+   "chapter": "Reproductive",
+   "pie": true,
+   "draw": 20
+  }
+ ]
+}
