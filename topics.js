@@ -140,9 +140,26 @@
   }
 
   function buildChapter(groups, ch) {
+    // ANATOMY: one file per chapter, so the generic per-set slices would be a
+    // single full-circle wedge (which browsers collapse to a sliver). Expand
+    // each chapter file into one slice per TOPIC, sized by question count.
+    var expanded = [];
+    groups.forEach(function (g) {
+      var byTopic = {}, order = [];
+      g.questions.forEach(function (q) {
+        if (!q.topic) return;
+        if (!byTopic[q.topic]) { byTopic[q.topic] = []; order.push(q.topic); }
+        byTopic[q.topic].push(q);
+      });
+      order.sort(function (x, y) { return (byTopic[x][0].topic_n || 0) - (byTopic[y][0].topic_n || 0); });
+      order.forEach(function (tn) {
+        expanded.push({ entry: g.entry, questions: byTopic[tn], topicName: tn, weight: byTopic[tn].length });
+      });
+    });
+    groups = expanded;
     groups.forEach(function (g, gi) {
       g.color = PALETTE[gi % PALETTE.length];
-      g.name = shortTitle(g.entry);
+      g.name = g.topicName || shortTitle(g.entry);
       g.isTextbook = /textbook/.test(g.entry.file);
       var per = statusFor(g.entry.file, g.questions);
       var byTopic = {};
@@ -175,6 +192,7 @@
     });
 
     var totalTopics = groups.reduce(function (s, g) { return s + g.topics.length; }, 0);
+    var totalWeight = groups.reduce(function (s, g) { return s + (g.weight || g.topics.length); }, 0);
     var realTopics = groups.reduce(function (s, g) { return s + (g.isTextbook ? 0 : g.topics.length); }, 0);
     var masteredTopics = 0;
     groups.forEach(function (g) { if (g.isTextbook) return; masteredTopics += g.counts['Mastered']; });
@@ -199,7 +217,7 @@
     var a = -Math.PI / 2;
     var parts = [];
     groups.forEach(function (g, gi) {
-      var span = totalTopics ? (Math.PI * 2) * (g.topics.length / totalTopics) : 0;
+      var span = totalWeight ? (Math.PI * 2) * ((g.weight || g.topics.length) / totalWeight) : 0;
       var order = [['Mastered', g.color], ['Learning', tint(g.color, 0.45)], ['Ready to Learn', tint(g.color, 0.82)]];
       var cur = a;
       order.forEach(function (o) {
@@ -256,7 +274,7 @@
         (locked >= 0 ? ' <button type="button" class="tp-reset" id="tp-reset">Whole chapter</button>' : '') + '</p>' +
         '<p class="tp-detail-counts"><span style="color:' + g.color + ';font-weight:700">' + g.pct + '% done</span> \u00B7 <span style="color:#15803d">Mastered ' + c['Mastered'] + '</span> \u00B7 <span style="color:#f59e0b">Learning ' + c['Learning'] + '</span> \u00B7 <span style="color:#2563eb">Ready ' + c['Ready to Learn'] + '</span></p>';
       if (!g.isTextbook) {
-        html += '<div class="tp-topic-row"><span class="tp-topic-name">Full set exam</span><span class="tp-topic-meta">every topic in this set</span><a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(g.entry.file) + '">Start</a></div>';
+        html += '<div class="tp-topic-row"><span class="tp-topic-name">Full chapter exam</span><span class="tp-topic-meta">every topic in this chapter</span><a class="tp-practice" href="exam.html?exam=' + encodeURIComponent(g.entry.file) + '">Start</a></div>';
       }
       ['Mastered', 'Learning', 'Ready to Learn'].forEach(function (st) {
         var ts = g.topics.filter(function (x) { return x.status === st; });
