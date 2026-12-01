@@ -279,6 +279,104 @@
       "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Review Questions",
       "topic": "The Peripheral Nervous System",
       "topic_n": 4
+    },
+    {
+      "question": "Studying the embryonic development of the nervous system makes it easier to understand the complexity of the adult nervous system. Give one example of how development in the embryonic nervous system explains a more complex structure in the adult nervous system.",
+      "choices": [
+        "The cerebellum develops from the telencephalon, which is why it connects directly to the cerebrum in the adult brain",
+        "The ventricles of the adult brain are the remnant of the hollow center of the embryonic neural tube",
+        "The spinal cord develops from the anterior end of the neural tube, while the brain develops from the posterior end",
+        "The diencephalon loses its embryonic name in the adult brain, which is why its structures are hard to relate to the vesicles"
+      ],
+      "answer": 1,
+      "explanation": "The chapter states that the ventricles are the remnant of the hollow center of the neural tube, so the adult ventricular system can be linked back to the hollow center of the embryonic brain.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Critical Thinking Questions (converted)",
+      "topic": "The Embryologic Perspective",
+      "topic_n": 1
+    },
+    {
+      "question": "Damage to specific regions of the cerebral cortex, such as through a stroke, can result in specific losses of function. What functions would likely be lost by a stroke in the temporal lobe?",
+      "choices": [
+        "Generation of motor commands for voluntary movement",
+        "Processing of somatosensory information from the body",
+        "Auditory processing and the formation of memories",
+        "The beginning stages of visual processing"
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that the temporal lobe contains the cortical area for auditory processing and also has regions crucial for memory formation.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Critical Thinking Questions (converted)",
+      "topic": "The Central Nervous System",
+      "topic_n": 2
+    },
+    {
+      "question": "Why do the anatomical inputs to the cerebellum suggest that it can compare motor commands and sensory feedback?",
+      "choices": [
+        "It receives a copy of the descending motor commands from the cerebrum through the pons and also receives sensory feedback through the medulla, so it holds both signals side by side",
+        "It receives only sensory feedback from the body, with no information about the commands that were issued",
+        "Its only input comes from the spinal cord, which reports the final result of each movement after it happens",
+        "It receives motor commands from the cerebrum but no information about the actual outcome of a movement"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that the cerebellum receives a copy of the descending input from the cerebrum at the pons and can compare this with sensory feedback input through the medulla.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Critical Thinking Questions (converted)",
+      "topic": "The Central Nervous System",
+      "topic_n": 2
+    },
+    {
+      "question": "Why can the circle of Willis maintain perfusion of the brain even if there is a blockage in one part of the structure?",
+      "choices": [
+        "The blood-brain barrier prevents a blockage in one vessel from affecting the brain tissue it supplies",
+        "The choroid plexus produces extra cerebrospinal fluid that takes over the job of delivering blood to the brain",
+        "The dural sinuses store a reserve of blood that is released into the brain when a vessel is blocked",
+        "Its arteries form a complete loop fed by both the internal carotid and vertebral arteries, so blood can flow around the circle from the other direction to reach tissue beyond a blockage"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that the internal carotid and vertebral arteries both contribute to the circle of Willis, which provides constant perfusion of the brain even if one of the blood vessels is blocked or narrowed.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Critical Thinking Questions (converted)",
+      "topic": "Circulation and the Central Nervous System",
+      "topic_n": 3
+    },
+    {
+      "question": "Meningitis is an inflammation of the meninges that can have severe effects on neurological function. Why is infection of this structure potentially so dangerous?",
+      "choices": [
+        "The meninges produce cerebrospinal fluid, so infection stops fluid production and the ventricles collapse",
+        "The meninges enclose the entire brain and spinal cord and define the space where cerebrospinal fluid circulates, so an infection can spread through that fluid around the whole CNS and directly threaten the tissue the meninges protect",
+        "The meninges carry the motor commands from the cerebrum to the spinal cord, so inflammation immediately interrupts movement",
+        "Infection of the meninges blocks the vessels of the circle of Willis, cutting off all blood flow to the brain"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review describes the meninges as the protective covering of the brain and spinal cord, with cerebrospinal fluid circulating through the ventricles and into the surrounding space defined by the meninges.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Critical Thinking Questions (converted)",
+      "topic": "Circulation and the Central Nervous System",
+      "topic_n": 3
+    },
+    {
+      "question": "Why are ganglia and nerves not surrounded by protective structures like the meninges of the CNS?",
+      "choices": [
+        "Ganglia and nerves are protected by the blood-brain barrier, so they do not need any other kind of covering",
+        "The meninges would block the exchange of materials between nerves and the blood, so peripheral structures rely on the choroid plexus instead",
+        "The meninges cover the CNS where it sits inside the cranial and vertebral cavities, whereas ganglia and nerves lie out in the body among other tissues and are instead wrapped in their own connective tissue layers, such as the epineurium around a nerve",
+        "Ganglia and nerves are actually part of the CNS, so they are covered by the pia mater alone"
+      ],
+      "answer": 2,
+      "explanation": "The chapter describes the dura mater as anchored to the inner surface of the cranial and vertebral cavities around the CNS, while nerves in the periphery have connective tissues invested in their structure, with the epineurium as the outer layer.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Critical Thinking Questions (converted)",
+      "topic": "The Peripheral Nervous System",
+      "topic_n": 4
+    },
+    {
+      "question": "Testing for neurological function involves a series of tests of functions associated with the cranial nerves. What functions, and therefore which nerves, are being tested by asking a patient to follow the tip of a pen with their eyes?",
+      "choices": [
+        "Eye movement, testing the oculomotor (CN III), trochlear (CN IV), and abducens (CN VI) nerves",
+        "Vision, testing the optic nerve (CN II) alone",
+        "Cutaneous sensation of the face, testing the trigeminal nerve (CN V)",
+        "Movement of the muscles of facial expression, testing the facial nerve (CN VII)"
+      ],
+      "answer": 0,
+      "explanation": "The chapter states that the oculomotor, trochlear, and abducens nerves are all responsible for eye movement by controlling different extraocular muscles.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 13 — Critical Thinking Questions (converted)",
+      "topic": "The Peripheral Nervous System",
+      "topic_n": 4
     }
   ]
 }

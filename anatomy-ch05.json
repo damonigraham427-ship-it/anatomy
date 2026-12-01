@@ -279,6 +279,118 @@
       "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Review Questions",
       "topic": "Diseases, Disorders, and Injuries of the Integumentary System",
       "topic_n": 4
+    },
+    {
+      "question": "What determines the color of skin, and what is the process that darkens skin when it is exposed to UV light?",
+      "choices": [
+        "Skin color is set by the thickness of the stratum corneum, and UV light darkens skin by thickening that outer layer.",
+        "Skin color is determined mainly by the amount of melanin produced by melanocytes (with carotene and hemoglobin also contributing), and UV exposure stimulates melanocytes to manufacture more melanin, which builds up in keratinocytes and darkens the skin.",
+        "Skin color comes from carotene stored in the hypodermis, and tanning occurs when UV light converts that carotene into melanin.",
+        "Skin color is determined by blood flow in the dermis alone, and a tan is simply an increase in hemoglobin in surface vessels."
+      ],
+      "answer": 1,
+      "explanation": "Melanin produced by melanocytes in the stratum basale is the pigment primarily responsible for skin color, and UV exposure stimulates melanocytes to build up melanin in keratinocytes, producing a tan.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Critical Thinking Questions (converted)",
+      "topic": "Layers of the Skin",
+      "topic_n": 1
+    },
+    {
+      "question": "Cells of the epidermis derive from stem cells of the stratum basale. Describe how the cells change as they become integrated into the different layers of the epidermis.",
+      "choices": [
+        "Basal stem cells divide and push keratinocytes upward; in the stratum spinosum they begin making keratin, in the stratum granulosum they flatten, fill with keratin and keratohyalin, and die, and in the stratum corneum they are dead, flattened cells that are shed and replaced.",
+        "Cells move downward from the stratum corneum and gradually become stem cells again when they reach the stratum basale.",
+        "Keratinocytes stay alive and unchanged in every layer and are shed only from the stratum basale.",
+        "Cells are produced in the stratum granulosum, gain nuclei as they rise, and become melanocytes in the stratum corneum."
+      ],
+      "answer": 0,
+      "explanation": "All keratinocytes are produced by stem cells in the stratum basale and change as they are pushed upward, accumulating keratin, dying in the stratum granulosum, and shedding from the stratum corneum.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Critical Thinking Questions (converted)",
+      "topic": "Layers of the Skin",
+      "topic_n": 1
+    },
+    {
+      "question": "Explain the differences between eccrine and apocrine sweat glands.",
+      "choices": [
+        "Eccrine glands empty into hair follicles in the armpits, while apocrine glands open to the surface everywhere and produce watery sweat.",
+        "Eccrine glands secrete sebum onto the skin, while apocrine glands secrete only water and salt.",
+        "Eccrine glands are found all over the body, open through ducts directly to the skin surface, and release a watery, hypotonic sweat for thermoregulation, whereas apocrine glands are found in armpits and genital regions, empty into hair follicles, and release a thicker sweat containing organic compounds that can develop an odor.",
+        "The two glands are identical in location and secretion and differ only in size."
+      ],
+      "answer": 2,
+      "explanation": "Eccrine glands produce watery sweat released onto the skin surface throughout the body, while apocrine glands in hairy regions such as the armpits empty thicker sweat into hair follicles.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Critical Thinking Questions (converted)",
+      "topic": "Accessory Structures of the Skin",
+      "topic_n": 2
+    },
+    {
+      "question": "Describe the structure and composition of nails.",
+      "choices": [
+        "A nail is a plate of living cartilage cells that grows from the lunula and is nourished by the hyponychium.",
+        "A nail is composed of collagen fibers produced by the dermis and is anchored only by the eponychium.",
+        "A nail consists of a shaft, root, and bulb of keratinized cells, like a hair, and grows from a hair matrix.",
+        "A nail consists of a nail body made of densely packed dead keratinocytes (keratin) formed at the nail root over the nail bed, with the eponychium (cuticle) at its proximal end, the lunula at its base, and the hyponychium beneath the free edge."
+      ],
+      "answer": 3,
+      "explanation": "The nail body is composed of densely packed dead keratinocytes formed on the nail bed at the nail root, which enables nails to grow continuously.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Critical Thinking Questions (converted)",
+      "topic": "Accessory Structures of the Skin",
+      "topic_n": 2
+    },
+    {
+      "question": "Why do people sweat excessively when exercising outside on a hot day?",
+      "choices": [
+        "Exercise makes muscles generate extra heat and raises core temperature, and the hot environment limits heat loss, so sweat glands are strongly activated and the evaporation of abundant sweat is needed to cool the body surface.",
+        "Sweating increases because exercise dehydrates the blood, and sweat is produced only to excrete excess salt.",
+        "The body sweats more because hot air melts sebum on the skin, which is then released as sweat.",
+        "Excess sweating occurs because blood vessels in the skin constrict during exercise, trapping heat that the hypodermis must remove."
+      ],
+      "answer": 0,
+      "explanation": "Sweat glands allow the skin surface to cool when the body gets overheated, and exercise in hot surroundings overheats the body far more than either factor alone.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Critical Thinking Questions (converted)",
+      "topic": "Functions of the Integumentary System",
+      "topic_n": 3
+    },
+    {
+      "question": "Explain your skin’s response to a drop in body core temperature.",
+      "choices": [
+        "Blood vessels in the skin dilate and sweat glands increase secretion so the skin can radiate more heat.",
+        "Blood vessels in the skin constrict to reduce blood flow near the surface and conserve heat, sweating stops, and the arrector pili muscles contract, raising the hair (goose bumps) to trap a layer of insulating air.",
+        "The hypodermis releases stored fat into the blood, and melanocytes increase melanin production to absorb heat.",
+        "The stratum corneum thickens immediately, and sebaceous glands release extra sebum to seal in heat."
+      ],
+      "answer": 1,
+      "explanation": "Thermoregulation is accomplished by the dilation or constriction of heat-carrying blood vessels in the skin, so a falling core temperature triggers constriction that conserves body heat.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Critical Thinking Questions (converted)",
+      "topic": "Functions of the Integumentary System",
+      "topic_n": 3
+    },
+    {
+      "question": "Why do teenagers often experience acne?",
+      "choices": [
+        "Teenagers produce less sebum than children, so dry follicles crack and become infected.",
+        "Acne results from eccrine sweat glands becoming clogged with salt during puberty.",
+        "At puberty, hormones activate the sebaceous glands and greatly increase sebum production; excess sebum and shed skin cells clog hair follicles, and bacterial infection of the clogged gland leads to inflammation.",
+        "Acne is caused by melanocytes overproducing melanin in response to teenage hormones."
+      ],
+      "answer": 2,
+      "explanation": "Sebum secretion is stimulated by hormones that become active at puberty, and acne results from clogged sebaceous glands.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Critical Thinking Questions (converted)",
+      "topic": "Diseases, Disorders, and Injuries of the Integumentary System",
+      "topic_n": 4
+    },
+    {
+      "question": "Why do scars look different from surrounding skin?",
+      "choices": [
+        "Scars are made of extra melanin deposited by melanocytes during healing, which changes their color and texture.",
+        "Scars consist of new stratum corneum that grows thicker than the dermis it replaces.",
+        "Scars look different because the epidermis regrows without a stratum basale over the wound.",
+        "Scar tissue is collagen laid down by fibroblasts in a basket-weave pattern rather than the normal arrangement, and it lacks the accessory structures and normal organization of uninjured skin, so it looks different."
+      ],
+      "answer": 3,
+      "explanation": "Scars occur when fibroblasts generate scar tissue in the form of collagen, which forms a basket-weave pattern that looks different from normal skin.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 5 — Critical Thinking Questions (converted)",
+      "topic": "Diseases, Disorders, and Injuries of the Integumentary System",
+      "topic_n": 4
     }
   ]
 }

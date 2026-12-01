@@ -279,6 +279,230 @@
    "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Review Questions",
    "topic": "Embryonic Development of the Axial Skeleton",
    "topic_n": 5
+  },
+  {
+   "question": "Define the two divisions of the skeleton.",
+   "choices": [
+    "The axial skeleton consists of the limb bones and girdles (126 bones), and the appendicular skeleton forms the vertical axis of the head, neck, back, and chest (80 bones).",
+    "The axial skeleton forms the body's vertical axis and consists of the skull, vertebral column, and thoracic cage (80 bones), while the appendicular skeleton consists of the limb bones plus the girdle bones that anchor each limb to the axial skeleton (126 bones).",
+    "The axial skeleton includes all bones of the upper limbs and shoulder girdle, and the appendicular skeleton includes all bones of the lower limbs and pelvic girdle.",
+    "The axial skeleton is made up of the 22 skull bones only, and the appendicular skeleton includes every remaining bone of the body."
+   ],
+   "answer": 1,
+   "explanation": "The skeleton is subdivided into the axial skeleton, which forms the vertical axis with 80 bones, and the appendicular skeleton, which includes the limbs and their anchor (girdle) bones with 126 bones.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "Divisions of the Skeletal System",
+   "topic_n": 1
+  },
+  {
+   "question": "Discuss the functions of the axial skeleton.",
+   "choices": [
+    "It supports the head, neck, and trunk, protects the brain, spinal cord, and thoracic organs such as the heart and lungs, and provides a rigid structure on which muscles can pull.",
+    "Its main functions are to allow movement of the wrist and hand and to protect the nerves and blood vessels at the elbow.",
+    "It serves only to store fat and produce blood cells, with no role in support or protection.",
+    "It anchors the upper and lower limbs to the trunk so the limb bones can generate most body movements."
+   ],
+   "answer": 0,
+   "explanation": "The axial skeleton supports the trunk of the body and protects the brain and other internal organs, while providing the rigid vertical axis of the body.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "Divisions of the Skeletal System",
+   "topic_n": 1
+  },
+  {
+   "question": "Define and list the bones that form the brain case or support the facial structures.",
+   "choices": [
+    "The brain case is formed by the maxillary, zygomatic, nasal, and lacrimal bones, while the frontal, parietal, and occipital bones support the facial structures.",
+    "The brain case consists of 14 bones, including the vomer and mandible, and the face is supported by the eight cranial bones.",
+    "The brain case is formed by eight bones—the paired parietal and temporal bones plus the unpaired frontal, occipital, sphenoid, and ethmoid bones—while the facial structures are supported by 14 facial bones, including the maxillae, zygomatic bones, and mandible.",
+    "The brain case and face are formed by the same eight bones, with the mandible as the only additional bone of the skull."
+   ],
+   "answer": 2,
+   "explanation": "The brain case is formed by eight bones (paired parietal and temporal; unpaired frontal, occipital, sphenoid, and ethmoid), and the facial structures are supported by 14 facial bones.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "The Skull",
+   "topic_n": 2
+  },
+  {
+   "question": "Identify the major sutures of the skull, their locations, and the bones united by each.",
+   "choices": [
+    "The coronal suture joins the two parietal bones, the sagittal suture joins the frontal bone to the parietal bones, the lambdoid suture joins the parietal bones to the temporal bone, and the squamous suture joins the parietal bones to the occipital bone.",
+    "The sagittal suture joins the parietal bones to the occipital bone, and the lambdoid suture joins the right and left parietal bones at the top of the skull.",
+    "The squamous suture joins the frontal bone to the sphenoid bone, and the coronal suture joins the temporal bones to the occipital bone.",
+    "The coronal suture joins the frontal bone to the parietal bones, the sagittal suture joins the right and left parietal bones, the lambdoid suture joins the parietal bones to the occipital bone, and the squamous suture joins each parietal bone to the temporal bone."
+   ],
+   "answer": 3,
+   "explanation": "The four major sutures are the coronal (frontal–parietal), sagittal (parietal–parietal), lambdoid (parietal–occipital), and squamous (parietal–temporal) sutures.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "The Skull",
+   "topic_n": 2
+  },
+  {
+   "question": "Describe the anterior, middle, and posterior cranial fossae and their boundaries, and give the midline structure that divides each into right and left areas.",
+   "choices": [
+    "The anterior fossa runs from the frontal bone to the lesser wing of the sphenoid bone and is divided at the midline by the crista galli; the middle fossa runs from the lesser wing of the sphenoid to the petrous ridge and is divided by the sella turcica; the posterior fossa runs from the petrous ridge to the occipital bone and is divided by the foramen magnum.",
+    "The anterior fossa is divided at the midline by the sella turcica, the middle fossa is divided by the crista galli, and the posterior fossa is divided by the cribriform plates.",
+    "The anterior fossa extends from the petrous ridge to the occipital bone and is divided by the foramen magnum, while the posterior fossa is the shallow space overlying the orbits.",
+    "All three fossae are bounded by the lesser wing of the sphenoid bone and are divided at the midline by the cribriform plates."
+   ],
+   "answer": 0,
+   "explanation": "The fossae deepen from front to back: anterior (frontal bone to lesser wing of sphenoid, divided by the crista galli), middle (lesser wing to petrous ridge, divided by the sella turcica), and posterior (petrous ridge to occipital bone, divided by the foramen magnum).",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "The Skull",
+   "topic_n": 2
+  },
+  {
+   "question": "Describe the parts of the nasal septum in both the dry and living skull.",
+   "choices": [
+    "In the dry skull the septum includes the septal cartilage, and this cartilage is absent in the living skull.",
+    "In the dry skull the septum is bony only, formed by the perpendicular plate of the ethmoid bone above and the vomer bone below; in the living skull, septal cartilage fills in the anterior portion to complete the septum.",
+    "The septum is formed entirely by the vomer in the dry skull and entirely by the ethmoid bone in the living skull.",
+    "The septum is formed by the nasal bones and the maxilla in both the dry and the living skull."
+   ],
+   "answer": 1,
+   "explanation": "The bony nasal septum of the dry skull consists of the perpendicular plate of the ethmoid bone and the vomer, and in life the septal cartilage completes the septum anteriorly.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "The Skull",
+   "topic_n": 2
+  },
+  {
+   "question": "Describe the vertebral column and define each region.",
+   "choices": [
+    "The adult column consists of 24 vertebrae plus the sacrum and coccyx, divided into the cervical region (C1–C12), thoracic region (T1–T7), and lumbar region (L1–L5).",
+    "The adult column consists of 33 separate vertebrae, with no fused bones at its base.",
+    "The adult column consists of 24 vertebrae plus the sacrum and coccyx, divided into the cervical region (C1–C7), thoracic region (T1–T12), lumbar region (L1–L5), the sacrum formed from five fused sacral vertebrae, and the coccyx formed from four fused coccygeal vertebrae.",
+    "The regions are cervical (C1–C5), thoracic (T1–T10), and lumbar (L1–L7), followed by the sacrum and coccyx."
+   ],
+   "answer": 2,
+   "explanation": "The vertebral column is divided into the cervical (C1–C7), thoracic (T1–T12), and lumbar (L1–L5) regions, plus the sacrum and coccyx formed by fused vertebrae.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "The Vertebral Column",
+   "topic_n": 3
+  },
+  {
+   "question": "Describe a typical vertebra.",
+   "choices": [
+    "It consists of a small posterior body and an anterior vertebral arch, with the spinal cord passing through a foramen in the body.",
+    "It is a flat bone with no foramen, made up of a head, neck, and tubercle.",
+    "It consists only of the body and the spinous process; the vertebral foramen is formed between the bodies of adjacent vertebrae.",
+    "It consists of an enlarged anterior body that provides weight-bearing support and a posterior vertebral arch (pedicles and laminae) that surrounds the vertebral foramen, with transverse processes projecting laterally, a spinous process projecting posteriorly, and articular processes that join adjacent vertebrae."
+   ],
+   "answer": 3,
+   "explanation": "A typical vertebra has a weight-bearing body anteriorly and a vertebral arch posteriorly that defines the vertebral foramen, together with transverse, spinous, and articular processes.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "The Vertebral Column",
+   "topic_n": 3
+  },
+  {
+   "question": "Describe the sacrum.",
+   "choices": [
+    "The sacrum is a triangular bone formed by the fusion of five sacral vertebrae; its median sacral crest comes from the fused spinous processes, its lateral sacral crest from the fused transverse processes, its sacral foramina let sacral spinal nerves exit, and its auricular surfaces anchor it to the hipbones to form the pelvis.",
+    "The sacrum is formed by the fusion of four small vertebrae and sits below the coccyx.",
+    "The sacrum is a single vertebra that articulates with the atlas to support the skull.",
+    "The sacrum consists of five separate, unfused vertebrae that give the lower column its greatest flexibility."
+   ],
+   "answer": 0,
+   "explanation": "The sacrum is a triangular bone arising from the fusion of five sacral vertebrae, with auricular surfaces that anchor it to the hipbones to form the pelvis.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "The Vertebral Column",
+   "topic_n": 3
+  },
+  {
+   "question": "Describe the structure and function of an intervertebral disc.",
+   "choices": [
+    "Each disc has a gel-like outer layer, the nucleus pulposus, surrounding a fibrous center, the anulus fibrosus, and it fuses adjacent vertebrae so that no movement occurs between them.",
+    "Each disc has an outer fibrous layer, the anulus fibrosus, surrounding a gel-like interior, the nucleus pulposus; the discs provide strong attachments and padding between the vertebrae and can change shape to allow movement between vertebrae.",
+    "The disc is a solid plate of bone that separates the vertebral bodies and prevents all motion between them.",
+    "The disc consists of the pedicles and laminae and serves as the passage for the spinal cord between vertebrae."
+   ],
+   "answer": 1,
+   "explanation": "An intervertebral disc consists of an outer anulus fibrosus and an inner, gel-like nucleus pulposus, providing padding between the vertebrae and allowing movement between them.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "The Vertebral Column",
+   "topic_n": 3
+  },
+  {
+   "question": "Define the ligaments of the vertebral column.",
+   "choices": [
+    "The anterior longitudinal ligament unites the laminae of adjacent vertebrae, the ligamentum flavum runs along the anterior vertebral bodies, and the posterior longitudinal ligament interconnects the spinous processes.",
+    "The only ligament of the vertebral column is the nuchal ligament, which runs the full length of the back.",
+    "The anterior longitudinal ligament unites the vertebral bodies along the anterior column, the posterior longitudinal ligament unites the posterior sides of the bodies within the vertebral canal, the ligamentum flavum unites the laminae of adjacent vertebrae, and the supraspinous ligament interconnects the spinous processes, expanding in the neck as the nuchal ligament.",
+    "The supraspinous ligament runs within the vertebral canal uniting the posterior vertebral bodies, and the posterior longitudinal ligament connects the tips of the spinous processes."
+   ],
+   "answer": 2,
+   "explanation": "The vertebral column is united by the anterior and posterior longitudinal ligaments along the vertebral bodies, the ligamentum flavum between the laminae, and the supraspinous ligament between the spinous processes.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "The Vertebral Column",
+   "topic_n": 3
+  },
+  {
+   "question": "Define the parts and functions of the thoracic cage.",
+   "choices": [
+    "The cage is formed by the sternum and the clavicles, and its function is to anchor the upper limbs to the trunk.",
+    "The cage consists of 12 pairs of ribs anchored posteriorly to the lumbar vertebrae, and it protects the liver and spleen.",
+    "The cage is formed by the thoracic vertebrae alone, and it serves as the site of blood cell production for the trunk.",
+    "The cage is formed by 12 pairs of ribs with their costal cartilages and the sternum, with the ribs anchored posteriorly to the 12 thoracic vertebrae, and it protects the heart and lungs."
+   ],
+   "answer": 3,
+   "explanation": "The thoracic cage is composed of 12 pairs of ribs with their costal cartilages and the sternum, and it protects the heart and lungs.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "The Thoracic Cage",
+   "topic_n": 4
+  },
+  {
+   "question": "Discuss the parts of a typical rib.",
+   "choices": [
+    "Posteriorly, the head of the rib articulates with the bodies of thoracic vertebrae and the tubercle articulates with the facet on a vertebral transverse process; the angle forms the most posterior portion of the cage, the shaft bears a costal groove along its inferior margin that carries blood vessels and a nerve, and anteriorly the rib ends in a costal cartilage.",
+    "The head of the rib articulates with a transverse process and the tubercle with the vertebral body, and the costal groove runs along the superior margin of the shaft.",
+    "A typical rib consists of the manubrium, body, and xiphoid process, and it ends anteriorly at the sternal angle.",
+    "The angle of the rib articulates directly with the sternum, and the costal cartilage is located at the posterior end of the rib."
+   ],
+   "answer": 0,
+   "explanation": "A typical rib has a head and tubercle that articulate with the thoracic vertebrae, an angle, a shaft with an inferior costal groove, and an anterior costal cartilage.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "The Thoracic Cage",
+   "topic_n": 4
+  },
+  {
+   "question": "Define the classes of ribs.",
+   "choices": [
+    "True ribs (8–12) attach to the cartilage of the next higher rib, and floating ribs (1–7) attach directly to the sternum.",
+    "True ribs (1–7) attach directly to the sternum via their own costal cartilage; false ribs (8–12) attach to the sternum indirectly or not at all, with ribs 8–10 joining the cartilage of the next higher rib; floating ribs (11–12) are short and attach to neither the sternum nor another rib.",
+    "All 12 pairs of ribs are true ribs, because each rib's costal cartilage reaches the sternum.",
+    "False ribs (11–12) attach directly to the sternum, while true ribs (1–7) have no costal cartilage."
+   ],
+   "answer": 1,
+   "explanation": "Ribs are classed as true ribs (1–7) with a direct sternal attachment, false ribs (8–12) with an indirect or no attachment, and floating ribs (11–12) with no anterior attachment.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "The Thoracic Cage",
+   "topic_n": 4
+  },
+  {
+   "question": "Discuss the processes by which the brain-case bones of the skull are formed and grow during skull enlargement.",
+   "choices": [
+    "The brain-case bones form by endochondral ossification, in which mesenchyme first produces hyaline cartilage models that are gradually converted into bone over many years.",
+    "The brain-case bones form directly from the notochord, which ossifies into the flat bones of the skull.",
+    "The brain-case bones form by intramembranous ossification, in which embryonic mesenchyme converts directly into bone; at birth the bones are separated by fontanelles, and as the bones grow the fontanelles are reduced to sutures, which allow continued growth of the skull throughout childhood.",
+    "The brain-case bones are fully fused at birth, and the skull enlarges only through growth of the facial bones."
+   ],
+   "answer": 2,
+   "explanation": "The bones of the brain case arise via intramembranous ossification, and the fontanelles present at birth are reduced to sutures that allow continued growth of the skull throughout childhood.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "Embryonic Development of the Axial Skeleton",
+   "topic_n": 5
+  },
+  {
+   "question": "Discuss the process that gives rise to the base and facial bones of the skull.",
+   "choices": [
+    "They form by intramembranous ossification, in which mesenchyme converts directly into bone without a cartilage model.",
+    "They form from the sclerotome portions of the somites that develop alongside the notochord.",
+    "They arise from the fontanelles, which ossify outward to produce the cranial base and face.",
+    "They form by endochondral ossification: mesenchyme first produces a hyaline cartilage model of the future bone, which allows for growth of the bone and is gradually converted into bone over a period of many years."
+   ],
+   "answer": 3,
+   "explanation": "In contrast to the brain case, the cranial base and facial bones are produced by endochondral ossification from hyaline cartilage models.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 7 — Critical Thinking Questions (converted)",
+   "topic": "Embryonic Development of the Axial Skeleton",
+   "topic_n": 5
   }
  ]
 }

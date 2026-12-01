@@ -209,6 +209,90 @@
       "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Review Questions",
       "topic": "Central Processing",
       "topic_n": 2
+    },
+    {
+      "question": "The sweetener known as stevia can replace glucose in food. What does the molecular similarity of stevia to glucose mean for the gustatory sense?",
+      "choices": [
+        "Stevia must be broken down into glucose by enzymes in saliva before taste buds can detect it.",
+        "Because its molecules resemble glucose, stevia can bind to and activate the sweet taste receptors, so it is perceived as sweet.",
+        "Stevia binds to the sour receptors because it lowers the pH of saliva.",
+        "Stevia is detected by mechanoreceptors in the tongue rather than by chemoreceptors."
+      ],
+      "answer": 1,
+      "explanation": "Sweet taste is transduced by chemoreceptors that respond to glucose-like molecules, so a molecule shaped like glucose activates the sweet receptors and tastes sweet.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Critical Thinking Questions (converted)",
+      "topic": "Sensory Perception",
+      "topic_n": 1
+    },
+    {
+      "question": "Why does the blind spot from the optic disc in either eye not result in a blind spot in the visual field?",
+      "choices": [
+        "The lens bends light around the optic disc so that every part of the visual field lands on photoreceptors.",
+        "The optic disc contains a small number of photoreceptors that fill in that part of the image.",
+        "Axons from the two optic discs are rerouted through the optic chiasm to the opposite retinas.",
+        "The blind spot of each eye falls at a different place in the visual field, so the other eye supplies the information for the region that one eye misses."
+      ],
+      "answer": 3,
+      "explanation": "The optic disc has no photoreceptors, but the two eyes' blind spots fall at different locations in the visual field, so each eye covers the region the other one misses.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Critical Thinking Questions (converted)",
+      "topic": "Sensory Perception",
+      "topic_n": 1
+    },
+    {
+      "question": "Following a motorcycle accident, the victim loses the ability to move the right leg but has normal control over the left one, suggesting a hemisection somewhere in the thoracic region of the spinal cord. What sensory deficits would be expected in terms of touch versus pain? Explain your answer.",
+      "choices": [
+        "Touch and proprioception will be lost on the right side below the lesion because the dorsal column system crosses in the medulla, while pain and temperature will be lost on the left side because the spinothalamic tract crosses in the spinal cord at the level of entry.",
+        "Both touch and pain will be lost on the right side, because all somatosensory tracts cross the midline in the medulla.",
+        "Touch will be lost on the left side and pain on the right side, because the dorsal column system crosses in the spinal cord and the spinothalamic tract crosses in the medulla.",
+        "No sensory deficits are expected, because sensory pathways descend through the ventral horn along with the motor neurons."
+      ],
+      "answer": 0,
+      "explanation": "The dorsal column system carries touch and crosses in the medulla, so its loss appears on the same side as the lesion, while the spinothalamic tract carries pain and crosses in the spinal cord, so its loss appears on the opposite side.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Critical Thinking Questions (converted)",
+      "topic": "Central Processing",
+      "topic_n": 2
+    },
+    {
+      "question": "A pituitary tumor can cause perceptual losses in the lateral visual field. The pituitary gland is located directly inferior to the hypothalamus. Why would this happen?",
+      "choices": [
+        "The tumor presses directly on the optic nerves, destroying ganglion cell axons from the temporal halves of both retinas.",
+        "The tumor compresses the ventral posterior thalamus, which is the relay nucleus for the lateral visual field.",
+        "The pituitary gland sits just below the optic chiasm, so an enlarging tumor presses on the crossing fibers from the nasal halves of the retinas, which carry information from the lateral visual fields.",
+        "The tumor pushes the hypothalamus upward into the optic radiations that carry the lateral visual field to the cortex."
+      ],
+      "answer": 2,
+      "explanation": "The pituitary gland lies directly inferior to the optic chiasm, where axons from the nasal retinas cross; those axons carry the lateral (temporal) visual field, so pressure there causes lateral field loss in both eyes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Critical Thinking Questions (converted)",
+      "topic": "Central Processing",
+      "topic_n": 2
+    },
+    {
+      "question": "The prefrontal lobotomy is a drastic—and largely out-of-practice—procedure used to disconnect that portion of the cerebral cortex from the rest of the frontal lobe and the diencephalon as a psychiatric therapy. Why would this have been thought necessary for someone with a potentially uncontrollable behavior?",
+      "choices": [
+        "The prefrontal cortex gives rise to the Betz cells of the corticospinal tract, so cutting it off stopped abnormal movements at their source.",
+        "The prefrontal cortex is responsible for higher functions that shape personality and behavior and feeds into the motor areas, so disconnecting it was expected to blunt the drive behind uncontrollable behavior.",
+        "All sensory pathways pass through the prefrontal cortex before reaching the cerebral cortex, so disconnecting it removed the triggers for the behavior.",
+        "The prefrontal cortex is the main relay of the extrapyramidal system, so disconnecting it eliminated the muscle tone behind agitation."
+      ],
+      "answer": 1,
+      "explanation": "The prefrontal cortex carries out higher integrative functions such as working memory and the regulation of behavior and feeds into the secondary motor areas, so disconnecting it was intended to change behavior by removing that influence.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Critical Thinking Questions (converted)",
+      "topic": "Motor Responses",
+      "topic_n": 3
+    },
+    {
+      "question": "If a reflex is a limited circuit within the somatic system, why do physical and neurological exams include them to test the health of an individual?",
+      "choices": [
+        "Reflexes are initiated by the primary motor cortex, so they directly measure the health of the cerebral cortex.",
+        "Reflexes travel only through cranial nerves, so they test the brain stem in isolation from the spinal cord.",
+        "A reflex arc runs from a sensory receptor through the spinal cord to a motor neuron and its muscle, so an abnormal reflex can reveal damage to the sensory fiber, the cord segment, or the motor output of that circuit.",
+        "Reflexes depend on the thalamus to relay their sensory input, so they test the health of the diencephalon."
+      ],
+      "answer": 2,
+      "explanation": "Even a simple reflex requires a sensory fiber, a connection within the spinal cord, and a motor neuron acting on a muscle, so testing reflexes checks the integrity of every part of that circuit.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 14 — Critical Thinking Questions (converted)",
+      "topic": "Motor Responses",
+      "topic_n": 3
     }
   ]
 }

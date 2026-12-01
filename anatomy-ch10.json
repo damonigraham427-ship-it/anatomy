@@ -363,6 +363,286 @@
    "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Review Questions",
    "topic": "Development and Regeneration of Muscle Tissue",
    "topic_n": 9
+  },
+  {
+   "question": "Why is elasticity an important quality of muscle tissue?",
+   "choices": [
+    "It allows muscle tissue to respond to stimulation by a motor neuron.",
+    "It allows muscle tissue to shorten forcefully when it is stimulated.",
+    "It allows muscle tissue to return to its original length after being stretched or contracted.",
+    "It allows muscle tissue to conduct an electrical impulse along its membrane."
+   ],
+   "answer": 2,
+   "explanation": "Elasticity is one of the properties shared by all muscle tissues; elastic fibers let the tissue recoil back to its resting length after a contraction or stretch.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Overview of Muscle Tissues",
+   "topic_n": 1
+  },
+  {
+   "question": "What would happen to skeletal muscle if the epimysium were destroyed?",
+   "choices": [
+    "The muscle would lose the protective outer layer that holds it together and separates it from surrounding tissues, compromising its structural integrity.",
+    "The muscle fibers would no longer be able to produce action potentials.",
+    "The fascicles inside the muscle would immediately fuse into a single giant fiber.",
+    "Each muscle fiber would lose its individual membrane, the sarcolemma."
+   ],
+   "answer": 0,
+   "explanation": "The epimysium is the outermost of the three connective tissue layers, surrounding the whole muscle; it protects the muscle and maintains its structural integrity while it contracts.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Skeletal Muscle",
+   "topic_n": 2
+  },
+  {
+   "question": "Describe how tendons facilitate body movement.",
+   "choices": [
+    "Tendons store calcium ions and release them to trigger contraction in nearby bones.",
+    "Tendons connect muscle to bone, so when a muscle contracts, the tendon transfers the pulling force to the bone and moves it.",
+    "Tendons carry action potentials from the muscle to the bone so the bone can contract.",
+    "Tendons produce ATP that powers the sliding of filaments inside bones."
+   ],
+   "answer": 1,
+   "explanation": "The review states that skeletal muscles attach to bones directly or through tendons or aponeuroses, so the force of contraction is transmitted through the tendon to move the bone.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Skeletal Muscle",
+   "topic_n": 2
+  },
+  {
+   "question": "What are the five primary functions of skeletal muscle?",
+   "choices": [
+    "Produce movement of the body, maintain posture, stabilize bones and joints, control internal movement, and pump blood through the body.",
+    "Produce movement of the body, maintain posture, store calcium and phosphate, control internal movement, and generate heat.",
+    "Produce movement of the body, filter wastes from the blood, stabilize bones and joints, control internal movement, and generate heat.",
+    "Produce movement of the body, maintain posture, stabilize bones and joints, control internal movement, and generate heat."
+   ],
+   "answer": 3,
+   "explanation": "The review of skeletal muscle lists its functions as producing movement, maintaining posture, stabilizing bones and joints, controlling internal movement, and generating heat.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Skeletal Muscle",
+   "topic_n": 2
+  },
+  {
+   "question": "What are the opposite roles of voltage-gated sodium channels and voltage-gated potassium channels?",
+   "choices": [
+    "Sodium channels open to let Na+ flow into the cell and depolarize the membrane, while potassium channels open to let K+ flow out and repolarize the membrane.",
+    "Sodium channels open to let Na+ flow out and repolarize the membrane, while potassium channels open to let K+ flow in and depolarize it.",
+    "Sodium channels trigger the release of calcium from the SR, while potassium channels pump calcium back into the SR.",
+    "Both channels open at the same time to let Na+ and K+ flow in, raising the membrane potential together."
+   ],
+   "answer": 0,
+   "explanation": "Depolarization is the inside of the membrane becoming less negative as sodium ions accumulate, and the resting negative charge is restored as potassium ions leave the cell, so the two channels play opposite roles.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Muscle Fiber Contraction and Relaxation",
+   "topic_n": 3
+  },
+  {
+   "question": "How would muscle contractions be affected if skeletal muscle fibers did not have T-tubules?",
+   "choices": [
+    "Contractions would become stronger, because the action potential would stay concentrated at the fiber's surface.",
+    "Contractions would be unaffected, because the sarcolemma alone releases all the calcium a fiber needs.",
+    "The action potential could not spread deep into the fiber, so calcium release would reach only the outer myofibrils and contractions would be weak and uneven.",
+    "The fibers would lock into continuous tetanus, because T-tubules are what allow a fiber to relax."
+   ],
+   "answer": 2,
+   "explanation": "T-tubules conduct the action potential into the interior of the fiber so the SR releases Ca++ throughout the cell; without them, the myofibrils deep inside the fiber would not be activated evenly.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Muscle Fiber Contraction and Relaxation",
+   "topic_n": 3
+  },
+  {
+   "question": "What causes the striated appearance of skeletal muscle tissue?",
+   "choices": [
+    "Alternating layers of epimysium, perimysium, and endomysium wrap the fibers in visible stripes.",
+    "The regular, repeating organization of actin and myosin filaments within the myofibrils creates alternating light and dark bands.",
+    "The T-tubules encircle each myofibril at regular intervals, casting the striped pattern.",
+    "Bands of myoglobin-rich and myoglobin-poor fibers alternate along the length of the muscle."
+   ],
+   "answer": 1,
+   "explanation": "The review states that the striations are created by the organization of actin and myosin, resulting in the banding pattern of the myofibrils.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Skeletal Muscle",
+   "topic_n": 2
+  },
+  {
+   "question": "How would muscle contractions be affected if ATP was completely depleted in a muscle fiber?",
+   "choices": [
+    "The fiber would keep contracting indefinitely, powered by calcium ions alone.",
+    "The fiber would relax completely and become limp, because no cross-bridges could ever form.",
+    "The fiber would switch to using ADP directly as its energy source and contract normally.",
+    "Contraction would stop and the myosin heads could not detach from actin, leaving the fiber locked in a rigid state, as in rigor mortis."
+   ],
+   "answer": 3,
+   "explanation": "ATP powers the cross-bridge cycle and is required for myosin heads to detach from actin, so with no ATP the cross-bridges stay attached and the fiber cannot contract or relax.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Muscle Fiber Contraction and Relaxation",
+   "topic_n": 3
+  },
+  {
+   "question": "Why does a motor unit of the eye have few muscle fibers compared to a motor unit of the leg?",
+   "choices": [
+    "Few fibers per motor unit allow very fine, precise control of movement, which the eye requires, while the leg's large motor units produce greater force.",
+    "Eye muscle fibers fatigue faster, so each motor neuron can only supply a few of them.",
+    "The eye moves so rarely that it does not need the tension produced by larger motor units.",
+    "Leg motor units have few fibers so that each leg movement can be finely graded."
+   ],
+   "answer": 0,
+   "explanation": "A motor unit is a motor neuron and all the fibers it innervates; activating a unit with few fibers adds only a small, precise increment of tension, while large motor units generate powerful contractions.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Nervous System Control of Muscle Tension",
+   "topic_n": 4
+  },
+  {
+   "question": "What factors contribute to the amount of tension produced in an individual muscle fiber?",
+   "choices": [
+    "The diameter of the motor neuron's axon and the amount of myoglobin stored in the fiber.",
+    "The number of cross-bridges formed between actin and myosin, which depends on the sarcomere's length (zone of overlap) and the frequency of stimulation.",
+    "The amount of creatine phosphate in the fiber and the thickness of its epimysium.",
+    "The number of nuclei in the fiber and the speed of its ATPase, regardless of filament overlap."
+   ],
+   "answer": 1,
+   "explanation": "The review states that the number of cross-bridges formed between actin and myosin determines the amount of tension, and that a sarcomere produces the most tension when its zone of overlap is optimal.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Nervous System Control of Muscle Tension",
+   "topic_n": 4
+  },
+  {
+   "question": "Why do muscle cells use creatine phosphate instead of glycolysis to supply ATP for the first few seconds of muscle contraction?",
+   "choices": [
+    "Creatine phosphate produces far more ATP per molecule than glycolysis does.",
+    "Glycolysis cannot begin until all of the cell's creatine phosphate has been used up.",
+    "Creatine phosphate can donate its phosphate group to ADP in a single, immediate step, regenerating ATP faster than glycolysis can ramp up.",
+    "Creatine phosphate requires neither oxygen nor enzymes, while glycolysis requires both."
+   ],
+   "answer": 2,
+   "explanation": "The review notes that creatine phosphate provides about the first 15 seconds of ATP at the beginning of contraction, because its phosphate transfer to ADP is immediate while glycolysis takes longer to begin producing ATP.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Types of Muscle Fibers",
+   "topic_n": 5
+  },
+  {
+   "question": "Is aerobic respiration more or less efficient than glycolysis? Explain your answer.",
+   "choices": [
+    "More efficient: aerobic metabolism produces much more ATP from each glucose molecule, while glycolysis produces only a small amount of ATP per glucose.",
+    "Less efficient: glycolysis produces more ATP per glucose because it does not waste energy using oxygen.",
+    "Equally efficient: both pathways produce the same amount of ATP per glucose and differ only in speed.",
+    "More efficient: glycolysis produces much more ATP per glucose, while aerobic metabolism serves only as a backup pathway."
+   ],
+   "answer": 0,
+   "explanation": "The review states that aerobic metabolism produces much more ATP, allowing a muscle to work for longer periods, while anaerobic glycolysis produces only small amounts of ATP for a short period.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Types of Muscle Fibers",
+   "topic_n": 5
+  },
+  {
+   "question": "What changes occur at the cellular level in response to endurance training?",
+   "choices": [
+    "Muscle fibers undergo hypertrophy, adding large amounts of structural protein and increasing greatly in diameter.",
+    "Fast glycolytic fibers multiply in number until they replace most slow oxidative fibers.",
+    "Fibers lose mitochondria and capillaries so that more room is available for myofibrils.",
+    "Slow oxidative fibers increase their mitochondria, myoglobin content, and capillary networks, improving their ability to produce ATP aerobically."
+   ],
+   "answer": 3,
+   "explanation": "The review states that endurance exercise causes an increase in cellular mitochondria, myoglobin, and capillary networks in slow oxidative fibers.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Exercise and Muscle Performance",
+   "topic_n": 6
+  },
+  {
+   "question": "What changes occur at the cellular level in response to resistance training?",
+   "choices": [
+    "Muscle fibers increase greatly in number through hyperplasia, each new fiber adding to the muscle's power.",
+    "Muscle fibers undergo hypertrophy, adding structural proteins and myofibrils so the fibers increase in size and mass.",
+    "Slow oxidative fibers gain mitochondria, myoglobin, and capillary networks.",
+    "Fibers convert their myosin to the fast glycolytic type and shed their mitochondria."
+   ],
+   "answer": 1,
+   "explanation": "The review states that resistance exercise causes hypertrophy, an increase in muscle mass due to the addition of structural proteins.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Exercise and Muscle Performance",
+   "topic_n": 6
+  },
+  {
+   "question": "What would be the drawback of cardiac contractions being the same duration as skeletal muscle contractions?",
+   "choices": [
+    "The heart would beat too slowly, because skeletal muscle contractions rest for long periods between twitches.",
+    "Cardiac cells would run out of calcium, since skeletal muscle contractions use no calcium at all.",
+    "The heart would not sustain contraction long enough to eject blood properly and could be re-stimulated into tetanus, preventing the chambers from refilling and stopping effective pumping.",
+    "The heart would pump too much blood, because shorter contractions always move more fluid."
+   ],
+   "answer": 2,
+   "explanation": "Cardiac fibers have long action potentials with a sustained plateau that lengthens their contraction, ensuring the heart ejects blood and cannot be driven into tetanus between fills.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Cardiac Muscle Tissue",
+   "topic_n": 7
+  },
+  {
+   "question": "How are cardiac muscle cells similar to and different from skeletal muscle cells?",
+   "choices": [
+    "Both are striated and contract by Ca++-triggered sliding filaments, but cardiac cells are branched, have a single nucleus, and are joined by intercalated discs so they contract as a syncytium.",
+    "Both are nonstriated and multinucleated, but cardiac cells are voluntary while skeletal cells are involuntary.",
+    "They are identical in structure; the only difference is that cardiac cells are found in the heart.",
+    "Cardiac cells are striated like skeletal cells, but they lack actin and myosin and contract using calmodulin instead."
+   ],
+   "answer": 0,
+   "explanation": "The review notes that cardiac muscle is striated like skeletal muscle and contraction is triggered by Ca++ in a similar manner, but its fibers are branched with a single nucleus and are joined by intercalated discs containing gap junctions and desmosomes.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Cardiac Muscle Tissue",
+   "topic_n": 7
+  },
+  {
+   "question": "Why can smooth muscles contract over a wider range of resting lengths than skeletal and cardiac muscle?",
+   "choices": [
+    "Smooth muscle fibers contain far more ATP than other muscle types, so their length does not affect tension.",
+    "Its actin and myosin are anchored to dense bodies rather than arranged in sarcomeres with a fixed optimal overlap, and its stress-relaxation response lets it stretch and still contract.",
+    "Smooth muscle has no actin or myosin, so its filaments can slide without limit.",
+    "Smooth muscle cells are multinucleated, which lets each cell shorten over any length."
+   ],
+   "answer": 1,
+   "explanation": "The review explains that smooth muscle sarcoplasm is filled with actin and myosin anchored to dense bodies rather than organized into sarcomeres, and that visceral smooth muscle has a stress-relaxation response that permits it to stretch, contract, and relax as an organ expands.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Smooth Muscle",
+   "topic_n": 8
+  },
+  {
+   "question": "Describe the differences between single-unit smooth muscle and multiunit smooth muscle.",
+   "choices": [
+    "Single-unit smooth muscle cells lack gap junctions and contract independently, while multiunit cells are linked by gap junctions and contract as one unit.",
+    "Single-unit smooth muscle is found only in the iris and airways, while multiunit smooth muscle forms the walls of the viscera.",
+    "Single-unit smooth muscle is under voluntary control, while multiunit smooth muscle is controlled only by hormones.",
+    "Single-unit smooth muscle cells are linked by gap junctions and contract together as one unit, while multiunit smooth muscle cells lack gap junctions and contract independently of one another."
+   ],
+   "answer": 3,
+   "explanation": "The review states that single-unit smooth muscle contains gap junctions to synchronize membrane depolarization so the muscle contracts as a single unit, while multiunit smooth muscle cells do not possess gap junctions and contraction does not spread from cell to cell.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Smooth Muscle",
+   "topic_n": 8
+  },
+  {
+   "question": "Why is muscle that has sustained significant damage unable to produce the same amount of power as it could before being damaged?",
+   "choices": [
+    "Damaged muscle permanently loses its blood supply, so its surviving fibers receive no oxygen at all.",
+    "Satellite cells replace damaged fibers with fast glycolytic fibers, which produce less tension than the originals.",
+    "Dead and severely damaged fibers are replaced by noncontractile scar and connective tissue, so fewer contractile fibers remain to generate tension.",
+    "Damage destroys the epimysium, and without it the surviving fibers cannot form cross-bridges."
+   ],
+   "answer": 2,
+   "explanation": "The review notes that muscle fibers lost to damage or aging are replaced by noncontractile connective tissue, and dead cardiac tissue by scar tissue, reducing the contractile tissue available to produce power.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Development and Regeneration of Muscle Tissue",
+   "topic_n": 9
+  },
+  {
+   "question": "Which muscle type(s) (skeletal, smooth, or cardiac) can regenerate new muscle cells/fibers? Explain your answer.",
+   "choices": [
+    "Smooth muscle regenerates best, since its cells can divide by hyperplasia and it can regrow from pericyte stem cells; skeletal muscle has only limited repair through satellite cells, and cardiac muscle cannot regenerate, so dead cardiac tissue is replaced by scar tissue.",
+    "All three types regenerate equally well, because all contain satellite cells that rebuild damaged fibers.",
+    "Only cardiac muscle regenerates, because its pacemaker cells can divide to replace dead fibers.",
+    "Only skeletal muscle regenerates, because its multinucleated fibers can undergo mitosis to produce new fibers."
+   ],
+   "answer": 0,
+   "explanation": "The review states that smooth muscle cells can undergo hyperplasia and that smooth muscle tissue can regenerate from stem cells called pericytes, while satellite cells help repair skeletal muscle and dead cardiac muscle tissue is replaced by scar tissue.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 10 — Critical Thinking Questions (converted)",
+   "topic": "Development and Regeneration of Muscle Tissue",
+   "topic_n": 9
   }
  ]
 }

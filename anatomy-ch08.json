@@ -321,6 +321,118 @@
       "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Review Questions",
       "topic": "Development of the Appendicular Skeleton",
       "topic_n": 5
+    },
+    {
+      "question": "Describe the shape and palpable line formed by the clavicle and scapula.",
+      "choices": [
+        "The straight clavicle and the coracoid process form a U-shaped line across the front of the shoulder.",
+        "The S-shaped clavicle joins the acromion and the spine of the scapula to form a V-shaped bony line across the shoulder.",
+        "The clavicle and the glenoid cavity form a straight palpable line along the superior border of the scapula.",
+        "The C-shaped clavicle and the medial border of the scapula form an S-shaped line down the back."
+      ],
+      "answer": 1,
+      "explanation": "The clavicle is an S-shaped bone, and together the clavicle, acromion, and spine of the scapula form a V-shaped bony line that provides attachment for neck and back muscles.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Critical Thinking Questions (converted)",
+      "topic": "The Pectoral Girdle",
+      "topic_n": 1
+    },
+    {
+      "question": "Discuss two possible injuries of the pectoral girdle that may occur following a strong blow to the shoulder or a hard fall onto an outstretched hand.",
+      "choices": [
+        "A fractured scapula and a dislocation of the sternoclavicular joint",
+        "A fractured humerus and a dislocation of the glenohumeral joint",
+        "A fractured clavicle and a shoulder separation (dislocation of the acromioclavicular joint)",
+        "A fractured clavicle and a dislocation of the glenohumeral (shoulder) joint"
+      ],
+      "answer": 2,
+      "explanation": "The clavicle is the most commonly fractured bone, typically breaking between its middle and lateral portions after a fall on an outstretched hand or a blow to the shoulder, and a strong blow can also dislocate the acromioclavicular joint, producing a shoulder separation.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Critical Thinking Questions (converted)",
+      "topic": "The Pectoral Girdle",
+      "topic_n": 1
+    },
+    {
+      "question": "Your friend runs out of gas and you have to help push their car. Discuss the sequence of bones and joints that convey the forces passing from your hand, through your upper limb and your pectoral girdle, and to your axial skeleton.",
+      "choices": [
+        "Metacarpals and carpals, then radius and ulna, then humerus, then scapula, then clavicle, and finally the sternum",
+        "Metacarpals and carpals, then humerus, then radius and ulna, then clavicle, then scapula, and finally the sternum",
+        "Carpals, then radius and ulna, then humerus, then clavicle, then scapula, and finally the sternum",
+        "Phalanges and metacarpals, then humerus, then scapula, then clavicle, and finally the first rib"
+      ],
+      "answer": 0,
+      "explanation": "Force passes from the hand through the carpals and the forearm bones to the humerus, across the glenohumeral joint to the scapula, then across the acromioclavicular joint to the clavicle, which transmits it through the sternoclavicular joint to the sternum and axial skeleton.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Critical Thinking Questions (converted)",
+      "topic": "Bones of the Upper Limb",
+      "topic_n": 2
+    },
+    {
+      "question": "Name the bones in the wrist and hand, and describe or sketch out their locations and articulations.",
+      "choices": [
+        "Seven carpal bones in two rows, followed by five metacarpal bones and 15 phalanges",
+        "Eight carpal bones in a single row, followed by five metacarpal bones and 14 phalanges",
+        "Eight carpal bones in two rows (proximal: scaphoid, lunate, capitate, hamate; distal: trapezium, trapezoid, triquetrum, pisiform), followed by five metacarpal bones and 14 phalanges",
+        "Eight carpal bones in two rows (proximal: scaphoid, lunate, triquetrum, pisiform; distal: trapezium, trapezoid, capitate, hamate), followed by five metacarpal bones and 14 phalanges"
+      ],
+      "answer": 3,
+      "explanation": "The wrist is formed by eight carpal bones united into proximal and distal rows, and the hand is completed by five metacarpal bones forming the palm and 14 phalanges, three in each finger and two in the thumb.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Critical Thinking Questions (converted)",
+      "topic": "Bones of the Upper Limb",
+      "topic_n": 2
+    },
+    {
+      "question": "Describe the articulations and ligaments that unite the four bones of the pelvis to each other.",
+      "choices": [
+        "The hip bones join the sacrum at the pubic symphysis and join each other at the sacroiliac joints, reinforced by the sacrospinous ligament",
+        "The hip bones join the sacrum at the sacroiliac joints, reinforced by the anterior and posterior sacroiliac, sacrospinous, and sacrotuberous ligaments, and join each other at the pubic symphysis",
+        "The hip bones join the sacrum by the sacrospinous ligament alone and join each other at the acetabulum",
+        "The four bones of the pelvis are united only by the interosseous membrane and the pubic symphysis"
+      ],
+      "answer": 1,
+      "explanation": "Posteriorly, each hip bone articulates with the sacrum at the sacroiliac joint, which is supported by the anterior and posterior sacroiliac ligaments plus the sacrospinous and sacrotuberous ligaments, while the two hip bones converge anteriorly at the pubic symphysis.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Critical Thinking Questions (converted)",
+      "topic": "The Pelvic Girdle and Pelvis",
+      "topic_n": 3
+    },
+    {
+      "question": "Define the regions of the lower limb, name the bones found in each region, and describe the bony landmarks that articulate together to form the hip, knee, and ankle joints.",
+      "choices": [
+        "Thigh (femur and patella), leg (tibia and fibula), and foot (tarsals, metatarsals, and phalanges); the ankle joint is formed by the calcaneus with the distal tibia and fibula",
+        "Thigh (femur and patella), leg (tibia only), and foot (tarsals and phalanges); the knee joint is formed by the patella articulating with the tibial condyles",
+        "Thigh (femur and patella), leg (tibia and fibula), and foot (tarsals, metatarsals, and phalanges); the hip joint is the femoral head in the acetabulum, the knee joint is the femoral condyles on the tibial condyles, and the ankle joint is the talus with the distal tibia and the medial and lateral malleoli",
+        "Thigh (femur), leg (fibula and patella), and foot (metatarsals and phalanges); the hip joint is formed by the femoral neck seated in the acetabulum"
+      ],
+      "answer": 2,
+      "explanation": "The lower limb is divided into the thigh, leg, and foot regions containing 30 bones, and its hip, knee, and ankle joints are formed by the head of the femur with the acetabulum, the condyles of the femur with the condyles of the tibia, and the talus with the distal tibia and fibula, respectively.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Critical Thinking Questions (converted)",
+      "topic": "Bones of the Lower Limb",
+      "topic_n": 4
+    },
+    {
+      "question": "The talus bone of the foot receives the weight of the body from the tibia. The talus bone then distributes this weight toward the ground in two directions: one-half of the body weight is passed in a posterior direction and one-half of the weight is passed in an anterior direction. Describe the arrangement of the tarsal and metatarsal bones that are involved in both the posterior and anterior distribution of body weight.",
+      "choices": [
+        "Posteriorly, weight passes from the talus into the calcaneus, which rests on the ground at the heel; anteriorly, it passes from the talus to the navicular and cuneiform bones (and from the calcaneus to the cuboid) and on into the metatarsal bones toward the ball of the foot",
+        "Posteriorly, weight passes from the talus into the navicular bone; anteriorly, it passes into the calcaneus and then the cuboid bone",
+        "Posteriorly, weight passes from the talus into the cuboid bone; anteriorly, it passes into the calcaneus alone",
+        "The talus passes all of the body weight anteriorly through the cuneiform bones to the metatarsals, and the calcaneus receives none of it"
+      ],
+      "answer": 0,
+      "explanation": "The talus articulates inferiorly with the calcaneus, so body weight is transferred from the tibia to the talus to the calcaneus at the heel, while anteriorly the talus articulates with the navicular, which leads through the cuneiform and cuboid bones into the metatarsals.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Critical Thinking Questions (converted)",
+      "topic": "Bones of the Lower Limb",
+      "topic_n": 4
+    },
+    {
+      "question": "How can a radiograph of a child’s femur be used to determine the approximate age of that child?",
+      "choices": [
+        "The radiograph shows the linea aspera, whose roughness increases steadily and can be matched against the child's age",
+        "The radiograph reveals whether the femur has finished converting its hyaline cartilage model into bone, an event that occurs at one set age",
+        "The radiograph shows the medullary cavity, whose width doubles at each birthday during childhood",
+        "The radiograph reveals the secondary ossification centers and epiphyseal plates of the femur, whose appearance and eventual fusion occur at known ages, so their state indicates the child's approximate age"
+      ],
+      "answer": 3,
+      "explanation": "During development, each epiphysis of a long bone is separated from the diaphysis by an epiphyseal plate, and the appearance of secondary ossification centers followed by disappearance of the plate and fusion of the bone follows a known timetable that can be read on a radiograph.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 8 — Critical Thinking Questions (converted)",
+      "topic": "Development of the Appendicular Skeleton",
+      "topic_n": 5
     }
   ]
 }

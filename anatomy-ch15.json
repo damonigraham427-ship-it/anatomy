@@ -279,6 +279,118 @@
       "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Review Questions",
       "topic": "Drugs that Affect the Autonomic System",
       "topic_n": 4
+    },
+    {
+      "question": "In the context of a lioness hunting on the savannah, why would the sympathetic system not activate the digestive system?",
+      "choices": [
+        "Digestion is a rest-and-digest activity that can wait; during fight-or-flight, the body's resources are directed to the heart, lungs, and skeletal muscles needed for the hunt",
+        "The sympathetic system has no connections to the digestive system, so it cannot influence digestive activity at all",
+        "Digestive activity would raise the lioness's body temperature too much during the hunt",
+        "The parasympathetic system permanently overrides the sympathetic system in the digestive tract"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review contrasts the sympathetic fight-or-flight response with the parasympathetic restful mode in which the digestive system is more active, so during a hunt sympathetic activation favors the systems needed for action over digestion.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Critical Thinking Questions (converted)",
+      "topic": "Divisions of the Autonomic Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "A target effector, such as the heart, receives input from the sympathetic and parasympathetic systems. What is the actual difference between the sympathetic and parasympathetic divisions at the level of those connections (i.e., at the synapse)?",
+      "choices": [
+        "The sympathetic postganglionic fiber releases acetylcholine, whereas the parasympathetic postganglionic fiber releases norepinephrine",
+        "The sympathetic postganglionic fiber releases norepinephrine onto adrenergic receptors, whereas the parasympathetic postganglionic fiber releases acetylcholine onto muscarinic receptors",
+        "Sympathetic fibers synapse directly on the effector, whereas parasympathetic fibers always synapse on another neuron inside the effector first",
+        "There is no difference at the synapse; the two divisions differ only in where their fibers originate in the CNS"
+      ],
+      "answer": 1,
+      "explanation": "Section 15.2 states that at the target effector the signal of which division is exerting control is strictly chemical: postganglionic sympathetic fibers release norepinephrine onto adrenergic receptors, and postganglionic parasympathetic fibers release ACh onto muscarinic receptors.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Critical Thinking Questions (converted)",
+      "topic": "Divisions of the Autonomic Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "Damage to internal organs will present as pain associated with a particular surface area of the body. Why would something like irritation to the diaphragm, which is between the thoracic and abdominal cavities, feel like pain in the shoulder or neck?",
+      "choices": [
+        "The diaphragm and the shoulder share the same blood vessels, so the pain travels through the circulation",
+        "Pain signals from the diaphragm travel up the vagus nerve directly to the part of the somatosensory cortex devoted to the shoulder",
+        "Visceral sensory fibers from the diaphragm travel in the phrenic nerve and enter the spinal cord at cervical levels 3 to 5, the same levels as somatosensory fibers from the neck and shoulder, so the brain misinterprets the signal as coming from the shoulder or neck",
+        "Irritation of the diaphragm causes the shoulder and neck muscles to contract reflexively, and the pain is actually in those muscles"
+      ],
+      "answer": 2,
+      "explanation": "Section 15.2 explains referred pain by visceral sensory fibers entering the spinal cord at the same level as somatosensory fibers from the referred location, and the diaphragm's fibers enter via the phrenic nerve at cervical levels 3 to 5, matching the neck and shoulder.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Critical Thinking Questions (converted)",
+      "topic": "Autonomic Reflexes and Homeostasis",
+      "topic_n": 2
+    },
+    {
+      "question": "Medical practice is paying more attention to the autonomic system in considering disease states. Why would autonomic tone be important in considering cardiovascular disease?",
+      "choices": [
+        "Autonomic tone determines the thickness of the heart muscle, which is the main cause of cardiovascular disease",
+        "Cardiovascular disease develops only when nicotine blocks the autonomic ganglia",
+        "Autonomic tone matters only during exercise, so measuring it reveals cardiovascular disease before symptoms appear at rest",
+        "The cardiovascular system rests under autonomic tone — parasympathetic tone slows the heart and sympathetic tone keeps blood vessels slightly constricted — so an imbalance such as excessive sympathetic tone raises blood pressure and contributes to cardiovascular disease"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that heart rate is normally under parasympathetic tone and blood pressure is normally under sympathetic tone, so abnormal autonomic tone directly changes resting heart rate and blood pressure.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Critical Thinking Questions (converted)",
+      "topic": "Autonomic Reflexes and Homeostasis",
+      "topic_n": 2
+    },
+    {
+      "question": "Horner’s syndrome is a condition that presents with changes in one eye, such as pupillary constriction and dropping of eyelids, as well as decreased sweating in the face. Why could a tumor in the thoracic cavity have an effect on these autonomic functions?",
+      "choices": [
+        "Sympathetic fibers for the head leave the upper thoracic spinal cord and ascend the sympathetic chain, which runs through the thoracic cavity, on their way to the superior cervical ganglion, so a thoracic tumor can interrupt them and remove sympathetic input to the eye and face on that side",
+        "A tumor in the thoracic cavity would press on the vagus nerve and block parasympathetic input to the eye",
+        "The superior cervical ganglion itself is located in the thoracic cavity, where the tumor destroys it",
+        "Thoracic tumors release norepinephrine that overstimulates the adrenergic receptors of the eye"
+      ],
+      "answer": 0,
+      "explanation": "The chapter describes sympathetic output arising from the thoracolumbar cord and passing through the sympathetic chain ganglia, with the signal for the pupil traveling out of the upper thoracic spinal cord to the superior cervical ganglion, so interrupting that pathway in the thorax removes sympathetic effects such as pupil dilation and sweating on that side of the head.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Critical Thinking Questions (converted)",
+      "topic": "Divisions of the Autonomic Nervous System",
+      "topic_n": 1
+    },
+    {
+      "question": "The cardiovascular center is responsible for regulating the heart and blood vessels through homeostatic mechanisms. What tone does each component of the cardiovascular system have? What connections does the cardiovascular center invoke to keep these two systems in their resting tone?",
+      "choices": [
+        "The heart is under sympathetic tone maintained by the vagus nerve, and the blood vessels are under parasympathetic tone maintained by the vasomotor nerves",
+        "The heart is under parasympathetic tone, maintained by vagus nerve fibers from the cardiovascular center that slow the heart rate, while the blood vessels are under sympathetic tone, maintained by vasomotor nerves that keep them slightly constricted",
+        "Both the heart and the blood vessels are under parasympathetic tone maintained by the vagus nerve",
+        "Neither the heart nor the blood vessels has a resting tone; the cardiovascular center acts only during exercise"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review states that heart rate is normally under parasympathetic tone whereas blood pressure is normally under sympathetic tone, and section 15.3 describes the cardiovascular center acting through the vagus nerve on the heart and through the cardiac accelerator and vasomotor nerves for sympathetic output.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Critical Thinking Questions (converted)",
+      "topic": "Central Control",
+      "topic_n": 3
+    },
+    {
+      "question": "Why does smoking increase the risk of heart disease? Provide two reasons based on autonomic function.",
+      "choices": [
+        "Nicotine blocks muscarinic receptors in the heart, which removes parasympathetic slowing entirely, and it directly damages the heart valves",
+        "Nicotine stimulates only the parasympathetic ganglia, slowing the heart until its rhythm fails",
+        "Nicotine stimulates both autonomic ganglia, but because blood pressure has essentially no parasympathetic regulation, sympathetic activity raises blood pressure; and the intrinsically active heart receives conflicting autonomic signals that disturb its rhythm and can cause arrhythmias",
+        "Nicotine prevents the adrenal medulla from releasing epinephrine, so the heart cannot respond to stress"
+      ],
+      "answer": 2,
+      "explanation": "Section 15.4 states that nicotine increases blood pressure because there is essentially no parasympathetic influence on blood pressure for the entire body, and that the conflicting signals to the intrinsically active heart alter the regularity of the heart rate and can cause arrhythmias, both of which are risk factors for heart disease.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Critical Thinking Questions (converted)",
+      "topic": "Drugs that Affect the Autonomic System",
+      "topic_n": 4
+    },
+    {
+      "question": "Why might topical, cosmetic application of atropine or scopolamine from the belladonna plant not cause fatal poisoning, as would occur with ingestion of the plant?",
+      "choices": [
+        "Atropine and scopolamine are destroyed by the tissues of the eye before they can act on any receptors",
+        "Topical application blocks only nicotinic receptors, whereas ingestion blocks muscarinic receptors",
+        "The cosmetic extract contains no active drug; only the berries of the plant are toxic",
+        "Applied cosmetically to the eye, the drug acts locally on the iris in a small amount and does not enter the bloodstream in quantities large enough to suppress parasympathetic function throughout the body, whereas ingestion absorbs it systemically"
+      ],
+      "answer": 3,
+      "explanation": "Section 15.4 notes that belladonna extracts were used cosmetically to dilate the pupil by blocking muscarinic receptors in the iris, but that suppression of parasympathetic function, especially when it becomes systemic, can be fatal.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 15 — Critical Thinking Questions (converted)",
+      "topic": "Drugs that Affect the Autonomic System",
+      "topic_n": 4
     }
   ]
 }

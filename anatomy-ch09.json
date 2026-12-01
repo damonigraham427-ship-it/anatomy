@@ -461,6 +461,188 @@
       "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Review Questions",
       "topic": "Development of Joints",
       "topic_n": 7
+    },
+    {
+      "question": "Define how joints are classified based on function. Describe and give an example for each functional type of joint.",
+      "choices": [
+        "Functionally, joints are classified by the tissue that connects the bones: a synarthrosis is united by fibrous connective tissue, an amphiarthrosis by cartilage, and a diarthrosis by a fluid-filled joint cavity.",
+        "Functionally, joints are classified by the amount of movement they allow: a synarthrosis is essentially immobile (for example, a skull suture), an amphiarthrosis allows slight movement (for example, the pubic symphysis), and a diarthrosis is freely moveable (for example, the shoulder joint).",
+        "A synarthrosis allows slight movement (for example, the pubic symphysis), an amphiarthrosis is freely moveable (for example, the elbow), and a diarthrosis is essentially immobile (for example, a skull suture).",
+        "A synarthrosis is a freely moveable joint (for example, the hip joint), an amphiarthrosis is essentially immobile (for example, the manubriosternal joint), and a diarthrosis allows slight movement (for example, an intervertebral disc)."
+      ],
+      "answer": 1,
+      "explanation": "The chapter review states that the functional classification of body joints is based on the degree of movement found at each joint: a synarthrosis is essentially immobile, an amphiarthrosis allows for limited movement, and a diarthrosis is a freely moveable joint.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Classification of Joints",
+      "topic_n": 1
+    },
+    {
+      "question": "Explain the reasons for why joints differ in their degree of mobility.",
+      "choices": [
+        "Joints differ in mobility only because of their location in the body: joints of the upper limb are freely moveable, while all joints of the lower limb and trunk are immobile.",
+        "All joints are built the same way, but joints that are used more often gradually wear away their cartilage and so become more mobile over time.",
+        "Joints differ in mobility because of how their bones are connected and supported: joints united directly by fibrous connective tissue or cartilage gain strength and stability but allow little or no movement, while at synovial joints the bones are not directly connected and meet within a fluid-filled cavity that permits free movement, with the shape of the articulating surfaces and the ligaments and muscles crossing the joint further limiting the range of motion.",
+        "Joints surrounded by more synovial fluid are less mobile, because the fluid fills the joint cavity and prevents the bones from moving against each other."
+      ],
+      "answer": 2,
+      "explanation": "The chapter review explains that fibrous and cartilaginous joints strongly unite the adjacent bones and are functionally classified as a synarthrosis or amphiarthrosis, whereas synovial joints, whose articulating surfaces are not directly united, are freely moveable diarthroses, and the ligaments and muscles that support a joint may restrict its total range of motion.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Classification of Joints",
+      "topic_n": 1
+    },
+    {
+      "question": "Distinguish between a narrow and wide fibrous joint and give an example of each.",
+      "choices": [
+        "At a narrow fibrous joint the bones are separated by a narrow gap of fibrous connective tissue, as at a suture between skull bones, whereas at a wide fibrous joint the gap between the bones is wider and may be filled by a broad fibrous interosseous membrane, as in the syndesmosis between the radius and ulna of the forearm.",
+        "A narrow fibrous joint has a wide gap filled by an interosseous membrane, as between the tibia and fibula, whereas a wide fibrous joint has the bones almost touching each other, as at a skull suture.",
+        "Narrow fibrous joints are united by hyaline cartilage, as at the first sternocostal joint, whereas wide fibrous joints are united by fibrocartilage, as at the pubic symphysis.",
+        "A narrow fibrous joint allows a large range of motion, as at the shoulder joint, whereas a wide fibrous joint is completely immobile, as at a gomphosis."
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that the gap filled by connective tissue at a fibrous joint may be narrow or wide: a suture is the narrow fibrous joint that unites most bones of the skull, while at a syndesmosis the gap between the bones may be wide and filled with a fibrous interosseous membrane.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Fibrous Joints",
+      "topic_n": 2
+    },
+    {
+      "question": "The periodontal ligaments are made of collagen fibers and are responsible for connecting the roots of the teeth to the jaws. Describe how scurvy, a disease that inhibits collagen production, can affect the teeth.",
+      "choices": [
+        "Scurvy causes the periodontal ligaments to be replaced by bone, fusing each tooth permanently into its socket so that the teeth can never move.",
+        "Without collagen, the enamel covering the teeth dissolves, so the teeth crumble even though the periodontal ligaments remain strong.",
+        "Scurvy makes the periodontal ligaments overproduce collagen, gripping the teeth so tightly that the jaw bones fracture.",
+        "Because scurvy inhibits collagen production, the collagen fibers of the periodontal ligaments weaken and can no longer anchor the tooth roots firmly to the walls of their sockets, so the teeth become loose in the jaws and may fall out."
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that at a gomphosis, the root of a tooth is anchored across a narrow gap by periodontal ligaments to the walls of its socket in the bony jaw, so weakening of these collagen ligaments loosens the anchorage of the teeth.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Fibrous Joints",
+      "topic_n": 2
+    },
+    {
+      "question": "Describe the two types of cartilaginous joints and give examples of each.",
+      "choices": [
+        "The two types are the suture, where bones are united by fibrous connective tissue (for example, between the bones of the skull), and the syndesmosis, where parallel bones are joined by ligaments (for example, between the tibia and fibula).",
+        "The two types are the synchondrosis, where the bones are joined by fibrocartilage (for example, the pubic symphysis), and the symphysis, where the bones are united by hyaline cartilage (for example, the first sternocostal joint).",
+        "The two types are the synchondrosis, where the adjacent bones are united by hyaline cartilage (for example, the first sternocostal joint, or the epiphyseal plate of a growing long bone), and the symphysis, where the bones are joined by fibrocartilage (for example, the pubic symphysis, or the intervertebral discs between adjacent vertebrae).",
+        "The two types are the gomphosis, where a tooth is anchored into its socket in the jaw, and the synostosis, where two bones fuse together into a single bone (for example, the fused bones of the adult skull)."
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that a synchondrosis is formed when the adjacent bones are united by hyaline cartilage, while a symphysis is where the bones are joined by fibrocartilage.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Cartilaginous Joints",
+      "topic_n": 3
+    },
+    {
+      "question": "Both functional and structural classifications can be used to describe an individual joint. Define the first sternocostal joint and the pubic symphysis using both functional and structural characteristics.",
+      "choices": [
+        "The first sternocostal joint is structurally a symphysis and functionally an amphiarthrosis, while the pubic symphysis is structurally a synchondrosis and functionally a synarthrosis.",
+        "The first sternocostal joint is structurally a synchondrosis, a cartilaginous joint in which the bones are united by hyaline cartilage, and functionally a synarthrosis, while the pubic symphysis is structurally a symphysis, a cartilaginous joint in which the bones are joined by fibrocartilage, and functionally an amphiarthrosis.",
+        "Both joints are structurally synovial joints and functionally diarthroses, because both contain a fluid-filled joint cavity between the bones.",
+        "The first sternocostal joint is structurally a fibrous suture and functionally a diarthrosis, while the pubic symphysis is structurally a synchondrosis and functionally a synarthrosis."
+      ],
+      "answer": 1,
+      "explanation": "The chapter review identifies the first sternocostal joint as a permanent synchondrosis and the pubic symphysis as a narrow symphysis, and gives the pubic symphysis as an example of an amphiarthrosis, a joint that allows for limited movement.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Cartilaginous Joints",
+      "topic_n": 3
+    },
+    {
+      "question": "Describe the characteristic structures found at all synovial joints.",
+      "choices": [
+        "All synovial joints have a joint cavity inside of which the bones articulate, walls formed by an articular capsule, a synovial membrane that secretes lubricating synovial fluid, and articular cartilage covering the articulating surfaces of the bones.",
+        "All synovial joints have an articular disc (meniscus) between the bones, intracapsular ligaments located inside the capsule, and a tendon sheath surrounding the joint.",
+        "All synovial joints have the articulating bones directly united to each other by fibrocartilage, with a layer of periosteum crossing the joint.",
+        "All synovial joints have a joint cavity that is completely empty of fluid, bones fused to the articular capsule, and cartilage covering the entire surface of each bone."
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that synovial joints are characterized by the presence of a joint cavity whose walls are formed by the articular capsule, with friction between the bones reduced by a thin layer of articular cartilage covering the bone surfaces and by a lubricating synovial fluid secreted by the synovial membrane.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Synovial Joints",
+      "topic_n": 4
+    },
+    {
+      "question": "Describe the structures that provide direct and indirect support for a synovial joint.",
+      "choices": [
+        "Direct support comes from the synovial fluid that lubricates the joint, while indirect support comes from the articular cartilage covering the ends of the bones.",
+        "Direct support comes from the muscles and their tendons that cross the joint, while indirect support comes from the ligaments located outside of the articular capsule.",
+        "Direct support comes from bursae and tendon sheaths reducing friction around the joint, while indirect support comes from the articular discs that provide padding between the bones.",
+        "Direct support comes from ligaments — classified as extrinsic, intrinsic, or intracapsular — which hold the bones together and resist excessive or abnormal movements of the joint, while indirect support comes from the muscles and their tendons acting across the joint, which can increase their contractile strength when needed."
+      ],
+      "answer": 3,
+      "explanation": "The chapter review states that synovial joints are strengthened by ligaments, which hold the bones together and resist excessive or abnormal movements, and that muscles and their tendons acting across a joint can also increase their contractile strength when needed, thus providing indirect support for the joint.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Synovial Joints",
+      "topic_n": 4
+    },
+    {
+      "question": "Briefly define the types of joint movements available at a ball-and-socket joint.",
+      "choices": [
+        "A ball-and-socket joint allows only flexion and extension, because it is a uniaxial hinge joint.",
+        "A ball-and-socket joint allows flexion and extension and abduction and adduction, but rotation is impossible because the rounded head of the bone is locked into the socket.",
+        "As a multiaxial joint, a ball-and-socket joint allows flexion and extension, abduction and adduction, circumduction, and medial (internal) and lateral (external) rotation.",
+        "A ball-and-socket joint allows only rotation around a single axis, in the same way as a pivot joint."
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that the multiaxial ball-and-socket joints allow for flexion-extension, abduction-adduction, and circumduction, and in addition allow for medial (internal) and lateral (external) rotation, giving them the greatest range of motion of all synovial joints.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Types of Body Movements",
+      "topic_n": 5
+    },
+    {
+      "question": "Discuss the joints involved and movements required for you to cross your arms together in front of your chest.",
+      "choices": [
+        "Crossing the arms requires abduction and lateral rotation of the humerus at the shoulder joint, together with extension of the forearm at the elbow joint.",
+        "Crossing the arms requires flexion, adduction, and medial rotation of the humerus at the glenohumeral (shoulder) joint, together with flexion of the forearm at the elbow joint, to bring the arms across the front of the chest.",
+        "Crossing the arms requires only circumduction at the wrist and pronation at the radioulnar joints, with no movement occurring at the shoulder joint.",
+        "Crossing the arms requires flexion and extension of the vertebral column at the intervertebral joints, while the shoulder and elbow joints remain locked in place."
+      ],
+      "answer": 1,
+      "explanation": "The chapter review notes that the movements of synovial joints allow you to medially rotate and adduct your arms and flex your elbows to hold a heavy object against your chest, motions produced at the shoulder (glenohumeral) and elbow joints.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Types of Body Movements",
+      "topic_n": 5
+    },
+    {
+      "question": "Discuss the structures that contribute to support of the shoulder joint.",
+      "choices": [
+        "The shoulder joint is supported by the glenoid labrum, which deepens the glenoid cavity, by intrinsic ligaments such as the coracohumeral ligament and the glenohumeral ligaments that strengthen the articular capsule, and primarily by the rotator cuff muscles, whose tendons encircle the head of the humerus and fuse to the articular capsule to hold it in position.",
+        "The shoulder joint is supported mainly by a deep bony socket and three strong spiral ligaments — the iliofemoral, pubofemoral, and ischiofemoral ligaments — that lock the head of the humerus tightly in place.",
+        "The shoulder joint is supported primarily by the subacromial bursa, which holds the head of the humerus in the glenoid cavity, while the rotator cuff muscles play no supporting role.",
+        "The shoulder joint is supported by the annular ligament surrounding the head of the humerus and by an articular disc that strongly unites the humerus to the scapula."
+      ],
+      "answer": 0,
+      "explanation": "The chapter review states that the glenoid labrum extends around the margin of the glenoid cavity and intrinsic ligaments provide some support for the shoulder joint, but the primary support comes from muscles crossing the joint whose tendons form the rotator cuff.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Anatomy of Selected Synovial Joints",
+      "topic_n": 6
+    },
+    {
+      "question": "Describe the sequence of injuries that may occur if the extended, weight-bearing knee receives a very strong blow to the lateral side of the knee.",
+      "choices": [
+        "The blow first ruptures the fibular collateral ligament on the side that was struck, then tears the lateral meniscus, and finally breaks the posterior cruciate ligament.",
+        "The blow first ruptures the anterior cruciate ligament, then tears the tibial collateral ligament, and the menisci are not injured by this type of blow.",
+        "The blow first damages the articular cartilage of the patella, then dislocates the femoropatellar joint, and finally tears the fibular collateral ligament.",
+        "The blow first tears the tibial collateral ligament as the medial side of the joint is forced open, then damages the medial meniscus, which is attached to the tibial collateral ligament, and finally ruptures the anterior cruciate ligament."
+      ],
+      "answer": 3,
+      "explanation": "The chapter states that a strong blow to the lateral side of the extended knee will cause three injuries, in sequence: tearing of the tibial collateral ligament, damage to the medial meniscus, and rupture of the anterior cruciate ligament.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Anatomy of Selected Synovial Joints",
+      "topic_n": 6
+    },
+    {
+      "question": "Describe how synovial joints develop within the embryonic limb.",
+      "choices": [
+        "Synovial joints develop when the fontanelles between the skull bones narrow after birth and are replaced by a fluid-filled joint cavity.",
+        "The limb bones first form by intramembranous ossification, and the joint cavity appears later when osteoclasts hollow out the solid bone between them.",
+        "Within the growing limb bud, mesenchyme accumulations become hyaline cartilage models of the future limb bones and a joint interzone develops between these areas of cartilage; mesenchyme cells at the margins of the interzone give rise to the articular capsule, while cell death at the center of the interzone forms the space that becomes the joint cavity of the future synovial joint.",
+        "A synovial joint develops from a synchondrosis whose hyaline cartilage is replaced by synovial fluid once the epiphyseal plate ossifies."
+      ],
+      "answer": 2,
+      "explanation": "The chapter review states that in the limbs, a joint interzone develops between the areas of cartilage, and mesenchyme at the interzone gives rise to the articular capsule and the space that becomes the joint cavity of the future synovial joint.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 9 — Critical Thinking Questions (converted)",
+      "topic": "Development of Joints",
+      "topic_n": 7
     }
   ]
 }
