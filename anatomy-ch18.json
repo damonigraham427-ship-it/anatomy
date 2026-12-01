@@ -1,3 +1,494 @@
 {
- "questions": []
+  "questions": [
+    {
+      "question": "Which of the following statements about blood is true?",
+      "choices": [
+        "Blood is about 92 percent water.",
+        "Blood is slightly more acidic than water.",
+        "Blood is slightly more viscous than water.",
+        "Blood is slightly more salty than seawater."
+      ],
+      "answer": 2,
+      "explanation": "Because of its formed elements, plasma proteins, and other solutes, blood is sticky and more viscous than water.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "An Overview of Blood",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following statements about albumin is true?",
+      "choices": [
+        "It draws water out of the blood vessels and into the body’s tissues.",
+        "It is the most abundant plasma protein.",
+        "It is produced by specialized leukocytes called plasma cells.",
+        "All of the above are true."
+      ],
+      "answer": 1,
+      "explanation": "Plasma is composed mostly of plasma proteins—mainly albumin, globulins, and fibrinogen—with albumin the most abundant of them.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "An Overview of Blood",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following plasma proteins is not produced by the liver?",
+      "choices": [
+        "fibrinogen",
+        "alpha globulin",
+        "beta globulin",
+        "immunoglobulin"
+      ],
+      "answer": 3,
+      "explanation": "The plasma proteins named in the chapter review—albumin, globulins such as the alpha and beta globulins, and fibrinogen—are liver products, whereas immunoglobulins (antibodies) are produced by plasma cells, not the liver.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "An Overview of Blood",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the formed elements arise from myeloid stem cells?",
+      "choices": [
+        "B cells",
+        "natural killer cells",
+        "platelets",
+        "all of the above"
+      ],
+      "answer": 2,
+      "explanation": "Myeloid stem cells give rise to most of the formed elements, including platelets, while lymphoid stem cells give rise only to B cells, T cells, and NK cells.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Production of the Formed Elements",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following statements about erythropoietin is true?",
+      "choices": [
+        "It facilitates the proliferation and differentiation of the erythrocyte lineage.",
+        "It is a hormone produced by the thyroid gland.",
+        "It is a hemopoietic growth factor that prompts lymphoid stem cells to leave the bone marrow.",
+        "Both a and b are true."
+      ],
+      "answer": 0,
+      "explanation": "Erythropoietin is one of the hemopoietic growth factors that promote the proliferation and differentiation of formed elements, acting on the erythrocyte lineage.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Production of the Formed Elements",
+      "topic_n": 2
+    },
+    {
+      "question": "Interleukins are associated primarily with which of the following?",
+      "choices": [
+        "production of various lymphocytes",
+        "immune responses",
+        "inflammation",
+        "all of the above"
+      ],
+      "answer": 3,
+      "explanation": "Interleukins are hemopoietic growth factors that promote the proliferation and differentiation of formed elements, and they participate in lymphocyte production, immune responses, and inflammation.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Production of the Formed Elements",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following statements about mature, circulating erythrocytes is true?",
+      "choices": [
+        "They have no nucleus.",
+        "They are packed with mitochondria.",
+        "They survive for an average of 4 days.",
+        "All of the above"
+      ],
+      "answer": 0,
+      "explanation": "Mature erythrocytes are red, biconcave disks packed with hemoglobin that circulate without a nucleus and live only about 120 days on average.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Erythrocytes",
+      "topic_n": 3
+    },
+    {
+      "question": "A molecule of hemoglobin ________.",
+      "choices": [
+        "is shaped like a biconcave disk packed almost entirely with iron",
+        "contains four glycoprotein units studded with oxygen",
+        "consists of four globin proteins, each bound to a molecule of heme",
+        "can carry up to 120 molecules of oxygen"
+      ],
+      "answer": 2,
+      "explanation": "The hemoglobin molecule contains four globin proteins bound to a pigment molecule called heme, which contains an ion of iron.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Erythrocytes",
+      "topic_n": 3
+    },
+    {
+      "question": "The production of healthy erythrocytes depends upon the availability of ________.",
+      "choices": [
+        "copper",
+        "zinc",
+        "vitamin B12",
+        "copper, zinc, and vitamin B12"
+      ],
+      "answer": 3,
+      "explanation": "Healthy erythrocyte production depends on nutrients the chapter lists together—including copper, zinc, and vitamin B12—so all three are required.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Erythrocytes",
+      "topic_n": 3
+    },
+    {
+      "question": "Aging and damaged erythrocytes are removed from the circulation by ________.",
+      "choices": [
+        "myeoblasts",
+        "monocytes",
+        "macrophages",
+        "mast cells"
+      ],
+      "answer": 2,
+      "explanation": "Worn-out erythrocytes are phagocytized by macrophages and their hemoglobin is broken down for recycling or removal as waste.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Erythrocytes",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient has been suffering for 2 months with a chronic, watery diarrhea. A blood test is likely to reveal ________.",
+      "choices": [
+        "a hematocrit below 30 percent",
+        "hypoxemia",
+        "anemia",
+        "polycythemia"
+      ],
+      "answer": 3,
+      "explanation": "Chronic fluid loss concentrates the blood, producing the relative excess of RBCs the chapter defines as polycythemia, the opposite of anemia, a deficiency of RBCs or hemoglobin.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Erythrocytes",
+      "topic_n": 3
+    },
+    {
+      "question": "The process by which leukocytes squeeze through adjacent cells in a blood vessel wall is called ________.",
+      "choices": [
+        "leukocytosis",
+        "positive chemotaxis",
+        "emigration",
+        "cytoplasmic extending"
+      ],
+      "answer": 2,
+      "explanation": "Leukocytes squeeze out of the walls of blood vessels through emigration or diapedesis before moving through tissue fluid to fight threats.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Leukocytes and Platelets",
+      "topic_n": 4
+    },
+    {
+      "question": "Which of the following describes a neutrophil?",
+      "choices": [
+        "abundant, agranular, especially effective against cancer cells",
+        "abundant, granular, especially effective against bacteria",
+        "rare, agranular, releases antimicrobial defensins",
+        "rare, granular, contains multiple granules packed with histamine"
+      ],
+      "answer": 1,
+      "explanation": "The most abundant leukocytes are the neutrophils, granular leukocytes that are first responders to infections, especially with bacteria.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Leukocytes and Platelets",
+      "topic_n": 4
+    },
+    {
+      "question": "T and B lymphocytes ________.",
+      "choices": [
+        "are polymorphonuclear",
+        "are involved with specific immune function",
+        "proliferate excessively in leukopenia",
+        "are most active against parasitic worms"
+      ],
+      "answer": 1,
+      "explanation": "About 20–30 percent of all leukocytes are lymphocytes, which are critical to the body’s defense against specific threats.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Leukocytes and Platelets",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient has been experiencing severe, persistent allergy symptoms that are reduced when she takes an antihistamine. Before the treatment, this patient was likely to have had increased activity of which leukocyte?",
+      "choices": [
+        "basophils",
+        "neutrophils",
+        "monocytes",
+        "natural killer cells"
+      ],
+      "answer": 0,
+      "explanation": "Basophils are granular leukocytes whose granules release histamine, so their increased activity drives the allergy symptoms that an antihistamine relieves.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Leukocytes and Platelets",
+      "topic_n": 4
+    },
+    {
+      "question": "Thrombocytes are more accurately called ________.",
+      "choices": [
+        "clotting factors",
+        "megakaryoblasts",
+        "megakaryocytes",
+        "platelets"
+      ],
+      "answer": 3,
+      "explanation": "Platelets—the cell fragments also called thrombocytes—are fragments of cells known as megakaryocytes that dwell within the bone marrow.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Leukocytes and Platelets",
+      "topic_n": 4
+    },
+    {
+      "question": "The first step in hemostasis is ________.",
+      "choices": [
+        "vascular spasm",
+        "conversion of fibrinogen to fibrin",
+        "activation of the intrinsic pathway",
+        "activation of the common pathway"
+      ],
+      "answer": 0,
+      "explanation": "Hemostasis involves three basic steps: vascular spasm, the formation of a platelet plug, and coagulation.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Hemostasis",
+      "topic_n": 5
+    },
+    {
+      "question": "Prothrombin is converted to thrombin during the ________.",
+      "choices": [
+        "intrinsic pathway",
+        "extrinsic pathway",
+        "common pathway",
+        "formation of the platelet plug"
+      ],
+      "answer": 2,
+      "explanation": "Prothrombin is converted to thrombin in the common pathway, where the intrinsic and extrinsic pathways converge before fibrin formation.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Hemostasis",
+      "topic_n": 5
+    },
+    {
+      "question": "Hemophilia is characterized by ________.",
+      "choices": [
+        "inadequate production of heparin",
+        "inadequate production of clotting factors",
+        "excessive production of fibrinogen",
+        "excessive production of platelets"
+      ],
+      "answer": 1,
+      "explanation": "Inadequate clotting can result from inadequate production of clotting factors, for instance, in the genetic disorder hemophilia.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Hemostasis",
+      "topic_n": 5
+    },
+    {
+      "question": "The process in which antibodies attach to antigens, causing the formation of masses of linked cells, is called ________.",
+      "choices": [
+        "sensitization",
+        "coagulation",
+        "agglutination",
+        "hemolysis"
+      ],
+      "answer": 2,
+      "explanation": "In transfusion reactions, antibodies attach to antigens on the surfaces of erythrocytes and cause agglutination and hemolysis.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Blood Typing",
+      "topic_n": 6
+    },
+    {
+      "question": "People with ABO blood type O ________.",
+      "choices": [
+        "have both antigens A and B on their erythrocytes",
+        "lack both antigens A and B on their erythrocytes",
+        "have neither anti-A nor anti-B antibodies circulating in their blood plasma",
+        "are considered universal recipients"
+      ],
+      "answer": 1,
+      "explanation": "Those with type O blood have neither A nor B antigens on their erythrocytes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Blood Typing",
+      "topic_n": 6
+    },
+    {
+      "question": "Hemolytic disease of the newborn is a risk during a subsequent pregnancy in which ________.",
+      "choices": [
+        "a type AB person is carrying a type O fetus",
+        "a type O person is carrying a type AB fetus",
+        "an Rh+ person is carrying an Rh− fetus",
+        "an Rh− person is carrying a second Rh+ fetus"
+      ],
+      "answer": 3,
+      "explanation": "If a person who is Rh− subsequently becomes pregnant with a second Rh+ fetus and is not treated preventively with RhoGAM, the fetus will be at risk for hemolytic disease of the newborn.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Review Questions",
+      "topic": "Blood Typing",
+      "topic_n": 6
+    },
+    {
+      "question": "A patient’s hematocrit is 42 percent. Approximately what percentage of the patient’s blood is plasma?",
+      "choices": [
+        "About 42 percent",
+        "About 58 percent",
+        "About 55 percent",
+        "About 99 percent"
+      ],
+      "answer": 1,
+      "explanation": "The hematocrit measures the percentage of erythrocytes, so with a hematocrit of 42 percent, the remaining roughly 58 percent of the blood (minus the tiny buffy coat) is plasma.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "An Overview of Blood",
+      "topic_n": 1
+    },
+    {
+      "question": "Why would it be incorrect to refer to the formed elements as cells?",
+      "choices": [
+        "Because erythrocytes are too small to be considered true cells",
+        "Because leukocytes lack a nucleus and organelles",
+        "Because platelets are fragments of megakaryocyte cytoplasm rather than complete cells, and mature erythrocytes also lack a nucleus",
+        "Because formed elements are suspended in plasma rather than in tissue"
+      ],
+      "answer": 2,
+      "explanation": "Leukocytes are the only formed elements that are complete cells; platelets are merely fragments of megakaryocytes, so 'formed elements' is the accurate term.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "An Overview of Blood",
+      "topic_n": 1
+    },
+    {
+      "question": "True or false: The buffy coat is the portion of a blood sample that is made up of its proteins.",
+      "choices": [
+        "False; the buffy coat is made up of leukocytes and platelets, not proteins",
+        "True; the buffy coat is a layer of concentrated plasma proteins",
+        "False; the buffy coat is made up of erythrocytes that have settled",
+        "True; the buffy coat forms when fibrinogen is removed from plasma"
+      ],
+      "answer": 0,
+      "explanation": "In a centrifuged blood sample, the buffy coat is the thin layer of leukocytes and platelets between the plasma and the erythrocytes; the proteins remain dissolved in the plasma.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "An Overview of Blood",
+      "topic_n": 1
+    },
+    {
+      "question": "Myelofibrosis is a disorder in which inflammation and scar tissue formation in the bone marrow impair hemopoiesis. One sign is an enlarged spleen. Why?",
+      "choices": [
+        "The spleen enlarges because it stores the excess platelets the damaged marrow produces",
+        "The spleen enlarges as scar tissue spreads from the marrow into the spleen",
+        "The spleen enlarges because it filters out the abnormal erythrocytes produced by the scarred marrow",
+        "The spleen enlarges because it resumes producing formed elements (extramedullary hemopoiesis) to compensate for the failing bone marrow"
+      ],
+      "answer": 3,
+      "explanation": "The liver and spleen retain the ability to generate formed elements, so when marrow hemopoiesis fails, the spleen takes over production and enlarges.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "Production of the Formed Elements",
+      "topic_n": 2
+    },
+    {
+      "question": "Would you expect a patient with a form of cancer called acute myelogenous leukemia to experience impaired production of erythrocytes, or impaired production of lymphocytes? Explain your choice.",
+      "choices": [
+        "Impaired lymphocyte production, because leukemia cells arise from lymphoid stem cells",
+        "Impaired erythrocyte production, because erythrocytes arise from the myeloid lineage that this cancer disrupts",
+        "Impaired lymphocyte production, because myeloid cells develop into lymphocytes",
+        "Neither, because leukemia affects only leukocytes and not other formed elements"
+      ],
+      "answer": 1,
+      "explanation": "Acute myelogenous leukemia involves the myeloid line, from which erythrocytes arise, whereas lymphocytes arise from the separate lymphoid line.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "Production of the Formed Elements",
+      "topic_n": 2
+    },
+    {
+      "question": "A young person has been experiencing unusually heavy menstrual bleeding for several years. They follow a strict vegan diet (no animal foods). They are is at risk for what disorder, and why?",
+      "choices": [
+        "Pernicious anemia, because a vegan diet lacks vitamin B12 needed for erythrocyte production",
+        "Aplastic anemia, because chronic blood loss destroys the bone marrow",
+        "Iron deficiency anemia, because chronic blood loss depletes iron and a vegan diet provides little iron for hemoglobin synthesis",
+        "Polycythemia, because the body overproduces erythrocytes to replace those lost"
+      ],
+      "answer": 2,
+      "explanation": "Iron is essential for heme synthesis, and chronic menstrual blood loss combined with low dietary iron intake leads to iron deficiency anemia.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "Erythrocytes",
+      "topic_n": 3
+    },
+    {
+      "question": "A patient has thalassemia, a genetic disorder characterized by abnormal synthesis of globin proteins and excessive destruction of erythrocytes. This patient is jaundiced and is found to have an excessive level of bilirubin in their blood. Explain the connection.",
+      "choices": [
+        "Excessive erythrocyte destruction releases more heme, which is converted to bilirubin faster than the liver can process it, so bilirubin accumulates and yellows the tissues",
+        "Abnormal globin proteins are converted directly into bilirubin in the spleen",
+        "The liver produces extra bilirubin to compensate for the defective globin",
+        "Bilirubin rises because damaged erythrocytes can no longer transport it to the kidneys"
+      ],
+      "answer": 0,
+      "explanation": "Worn-out or destroyed erythrocytes have their heme converted into bilirubin, so excessive hemolysis produces bilirubin faster than the liver can clear it, causing jaundice.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "Erythrocytes",
+      "topic_n": 3
+    },
+    {
+      "question": "One of the more common adverse effects of cancer chemotherapy is the destruction of leukocytes. Before his next scheduled chemotherapy treatment, a patient undergoes a blood test called an absolute neutrophil count (ANC), which reveals that his neutrophil count is 1900 cells per microliter. Would his healthcare team be likely to proceed with his chemotherapy treatment? Why?",
+      "choices": [
+        "Yes; an ANC of 1900 is well above the normal range, so his immune defenses are strong",
+        "Yes; neutrophil counts are unrelated to chemotherapy decisions",
+        "No; his neutrophils are elevated, and chemotherapy is delayed to let inflammation subside",
+        "No; 1900 is below the normal range of about 3000–7000 cells per microliter, and chemotherapy would suppress neutrophils further, raising his infection risk"
+      ],
+      "answer": 3,
+      "explanation": "Neutrophils normally number about 3000–7000 per microliter, so a count of 1900 signals neutropenia, and proceeding with leukocyte-destroying chemotherapy would further increase infection risk.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "Leukocytes and Platelets",
+      "topic_n": 4
+    },
+    {
+      "question": "A patient was admitted to the burn unit the previous evening suffering from a severe burn involving their left upper extremity and shoulder. A blood test reveals that they are experiencing leukocytosis. Why is this an expected finding?",
+      "choices": [
+        "Leukocytosis occurs because the burn causes the bone marrow to release stored erythrocytes",
+        "Leukocytosis is expected because damaged tissue and the loss of the skin barrier increase infection risk and inflammation, stimulating leukocyte production",
+        "Leukocytosis is a sign that the burn has caused leukemia",
+        "Leukocytosis occurs because leukocytes leave the tissues and re-enter the blood from the burn wound"
+      ],
+      "answer": 1,
+      "explanation": "Burns destroy the skin barrier and damage tissue, so leukocyte counts rise—neutrophil proliferation in particular—to fight the resulting infection risk and inflammation.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "Leukocytes and Platelets",
+      "topic_n": 4
+    },
+    {
+      "question": "A lab technician collects a blood sample in a glass tube. After about an hour, she harvests serum to continue her blood analysis. Explain what has happened during the hour that the sample was in the glass tube.",
+      "choices": [
+        "The plasma evaporated, leaving behind concentrated serum",
+        "Anticoagulants in the glass activated, dissolving the clot",
+        "The blood clotted in the tube: coagulation converted fibrinogen to fibrin, trapping cells in a clot, and the remaining fluid—plasma without its clotting factors—is serum",
+        "The erythrocytes settled by gravity, and the upper layer is pure plasma"
+      ],
+      "answer": 2,
+      "explanation": "Without an anticoagulant, blood in the tube undergoes coagulation, and serum is the fluid that remains after the clot forms and the clotting factors are consumed.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "Hemostasis",
+      "topic_n": 5
+    },
+    {
+      "question": "Explain why administration of a thrombolytic agent is a first intervention for someone who has suffered a thrombotic stroke.",
+      "choices": [
+        "A thrombolytic agent dissolves the fibrin clot blocking the cerebral vessel, restoring blood flow to the affected brain tissue",
+        "A thrombolytic agent prevents platelets from aggregating at the site of injury",
+        "A thrombolytic agent strengthens the vessel wall so the clot cannot break free",
+        "A thrombolytic agent lowers blood pressure so the clot is flushed out of the vessel"
+      ],
+      "answer": 0,
+      "explanation": "A thrombotic stroke is caused by a clot obstructing a cerebral vessel, and thrombolytic agents break down the fibrin of the clot, restoring circulation.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "Hemostasis",
+      "topic_n": 5
+    },
+    {
+      "question": "Following a motor vehicle accident, a patient is rushed to the emergency department with multiple traumatic injuries, causing severe bleeding. The patient’s condition is critical, and there is no time for determining their blood type. What type of blood is transfused, and why?",
+      "choices": [
+        "Type AB+ blood, because it contains all of the common antigens",
+        "Type O+ blood, because it lacks A and B antigens",
+        "Type A− blood, because it is the most common type available",
+        "Type O− blood, because its erythrocytes carry no A, B, or Rh antigens that the patient’s antibodies could attack"
+      ],
+      "answer": 3,
+      "explanation": "In a life-threatening hemorrhage with no time for cross matching, type O− blood may be transfused because it lacks the antigens that would provoke agglutination and hemolysis.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "Blood Typing",
+      "topic_n": 6
+    },
+    {
+      "question": "In preparation for a scheduled surgery, a patient visits the hospital lab for a blood draw. The technician collects a blood sample and performs a test to determine its type. She places a sample of the patient’s blood in two wells. To the first well she adds anti-A antibody. To the second she adds anti-B antibody. Both samples visibly agglutinate. Has the technician made an error, or is this a normal response? If normal, what blood type does this indicate?",
+      "choices": [
+        "The technician made an error; agglutination in both wells is impossible",
+        "This is a normal response indicating type AB blood, whose erythrocytes carry both A and B antigens",
+        "This is a normal response indicating type O blood, whose plasma contains both antibodies",
+        "The technician made an error; she should have added antigens rather than antibodies"
+      ],
+      "answer": 1,
+      "explanation": "Agglutination with both anti-A and anti-B antibodies is expected when the erythrocytes bear both antigens, which is the case for type AB blood.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 18 — Critical Thinking Questions (converted)",
+      "topic": "Blood Typing",
+      "topic_n": 6
+    }
+  ]
 }

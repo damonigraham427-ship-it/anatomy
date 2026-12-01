@@ -1,3 +1,774 @@
 {
- "questions": []
+ "questions": [
+  {
+   "question": "Endocrine glands ________.",
+   "choices": [
+    "secrete hormones that travel through a duct to the target organs",
+    "release neurotransmitters into the synaptic cleft",
+    "secrete chemical messengers that travel in the bloodstream",
+    "include sebaceous glands and sweat glands"
+   ],
+   "answer": 2,
+   "explanation": "Endocrine glands are ductless glands that secrete hormones into the extracellular fluid, from which they diffuse into the bloodstream and may travel to distant body regions.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "An Overview of the Endocrine System",
+   "topic_n": 1
+  },
+  {
+   "question": "Chemical signaling that affects neighboring cells is called ________.",
+   "choices": [
+    "autocrine",
+    "paracrine",
+    "endocrine",
+    "neuron"
+   ],
+   "answer": 1,
+   "explanation": "Endocrine communication involves chemical signaling via hormones released into the extracellular fluid, whereas signaling that acts on neighboring cells is paracrine signaling.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "An Overview of the Endocrine System",
+   "topic_n": 1
+  },
+  {
+   "question": "A newly developed pesticide has been observed to bind to an intracellular hormone receptor. If ingested, residue from this pesticide could disrupt levels of ________.",
+   "choices": [
+    "melatonin",
+    "thyroid hormone",
+    "growth hormone",
+    "insulin"
+   ],
+   "answer": 1,
+   "explanation": "Steroid hormones and thyroid hormone are lipid soluble and able to diffuse through the membrane to interact with an intracellular receptor, while other amino acid–derived hormones act at membrane receptors.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "Hormones",
+   "topic_n": 2
+  },
+  {
+   "question": "A small molecule binds to a G protein, preventing its activation. What direct effect will this have on signaling that involves cAMP?",
+   "choices": [
+    "The hormone will not be able to bind to the hormone receptor.",
+    "Adenylyl cyclase will not be activated.",
+    "Excessive quantities of cAMP will be produced.",
+    "The phosphorylation cascade will be initiated."
+   ],
+   "answer": 1,
+   "explanation": "Membrane receptors for hydrophilic hormones are typically associated with a G protein that becomes activated when the hormone binds, initiating a cascade involving the second messenger cAMP, which is produced when adenylyl cyclase is activated.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "Hormones",
+   "topic_n": 2
+  },
+  {
+   "question": "A student is in a car accident, and although not hurt, immediately experiences pupil dilation, increased heart rate, and rapid breathing. What type of endocrine system stimulus did the student receive?",
+   "choices": [
+    "humoral",
+    "hormonal",
+    "neural",
+    "positive feedback"
+   ],
+   "answer": 2,
+   "explanation": "A neural stimulus occurs when a nerve impulse prompts the secretion or inhibition of a hormone, as when sympathetic activation triggers the stress response.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "Hormones",
+   "topic_n": 2
+  },
+  {
+   "question": "The hypothalamus is functionally and anatomically connected to the posterior pituitary lobe by a bridge of ________.",
+   "choices": [
+    "blood vessels",
+    "nerve axons",
+    "cartilage",
+    "bone"
+   ],
+   "answer": 1,
+   "explanation": "The infundibulum connecting the hypothalamus and pituitary contains vasculature and nerve axons, and the posterior lobe houses the axon terminals of hypothalamic neurons.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Pituitary Gland and Hypothalamus",
+   "topic_n": 3
+  },
+  {
+   "question": "Which of the following is an anterior pituitary hormone?",
+   "choices": [
+    "ADH",
+    "oxytocin",
+    "TSH",
+    "cortisol"
+   ],
+   "answer": 2,
+   "explanation": "The six anterior pituitary hormones are growth hormone (GH), thyroid-stimulating hormone (TSH), adrenocorticotropic hormone (ACTH), follicle-stimulating hormone (FSH), luteinizing hormone (LH), and prolactin (PRL).",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Pituitary Gland and Hypothalamus",
+   "topic_n": 3
+  },
+  {
+   "question": "How many hormones are produced by the posterior pituitary?",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "The posterior lobe stores and releases two hypothalamic hormones, oxytocin and antidiuretic hormone (ADH), but produces none itself.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Pituitary Gland and Hypothalamus",
+   "topic_n": 3
+  },
+  {
+   "question": "Which of the following hormones contributes to the regulation of the body’s fluid and electrolyte balance?",
+   "choices": [
+    "adrenocorticotropic hormone",
+    "antidiuretic hormone",
+    "luteinizing hormone",
+    "all of the above"
+   ],
+   "answer": 1,
+   "explanation": "The posterior pituitary stores and releases antidiuretic hormone (ADH), a hypothalamic hormone that regulates the body’s fluid balance.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Pituitary Gland and Hypothalamus",
+   "topic_n": 3
+  },
+  {
+   "question": "Which of the following statements about the thyroid gland is true?",
+   "choices": [
+    "It is located anterior to the trachea and inferior to the larynx.",
+    "The parathyroid glands are embedded within it.",
+    "It manufactures three hormones.",
+    "all of the above"
+   ],
+   "answer": 3,
+   "explanation": "The thyroid gland is a butterfly-shaped organ located in the neck anterior to the trachea, with the parathyroid glands on its posterior surface, and it produces the hormones T3, T4, and calcitonin.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Thyroid Gland",
+   "topic_n": 4
+  },
+  {
+   "question": "The secretion of thyroid hormones is controlled by ________.",
+   "choices": [
+    "TSH from the hypothalamus",
+    "TSH from the anterior pituitary",
+    "thyroxine from the anterior pituitary",
+    "thyroglobulin from the thyroid’s parafollicular cells"
+   ],
+   "answer": 1,
+   "explanation": "The thyroid hormones T3 and T4 are produced and secreted by the thyroid gland in response to thyroid-stimulating hormone (TSH) from the anterior pituitary.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Thyroid Gland",
+   "topic_n": 4
+  },
+  {
+   "question": "The development of a goiter indicates that ________.",
+   "choices": [
+    "the anterior pituitary is abnormally enlarged",
+    "there is hypertrophy of the thyroid’s follicle cells",
+    "there is an excessive accumulation of colloid in the thyroid follicles",
+    "the anterior pituitary is secreting excessive growth hormone"
+   ],
+   "answer": 2,
+   "explanation": "Synthesis of the thyroid hormones T3 and T4 requires iodine, and insufficient dietary iodine can lead to goiter as colloid accumulates in the thyroid follicles.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Thyroid Gland",
+   "topic_n": 4
+  },
+  {
+   "question": "Iodide ions cross from the bloodstream into follicle cells via ________.",
+   "choices": [
+    "simple diffusion",
+    "facilitated diffusion",
+    "active transport",
+    "osmosis"
+   ],
+   "answer": 2,
+   "explanation": "Because synthesis of the amino acid–derived T3 and T4 hormones requires iodine, iodide must be actively transported from the bloodstream into the thyroid follicle cells.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Thyroid Gland",
+   "topic_n": 4
+  },
+  {
+   "question": "When blood calcium levels are low, PTH stimulates ________.",
+   "choices": [
+    "urinary excretion of calcium by the kidneys",
+    "a reduction in calcium absorption from the intestines",
+    "the activity of osteoblasts",
+    "the activity of osteoclasts"
+   ],
+   "answer": 3,
+   "explanation": "Low blood calcium levels cause the production and secretion of PTH, which raises blood calcium in part by stimulating osteoclast activity that releases calcium from bone.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Parathyroid Glands",
+   "topic_n": 5
+  },
+  {
+   "question": "Which of the following can result from hyperparathyroidism?",
+   "choices": [
+    "increased bone deposition",
+    "fractures",
+    "convulsions",
+    "all of the above"
+   ],
+   "answer": 1,
+   "explanation": "Overproduction of PTH results in hyperparathyroidism, in which excessive calcium is removed from bone, weakening it and making fractures more likely.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Parathyroid Glands",
+   "topic_n": 5
+  },
+  {
+   "question": "The adrenal glands are attached superiorly to which organ?",
+   "choices": [
+    "thyroid",
+    "liver",
+    "kidneys",
+    "hypothalamus"
+   ],
+   "answer": 2,
+   "explanation": "The adrenal glands are located superior to each kidney.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Adrenal Glands",
+   "topic_n": 6
+  },
+  {
+   "question": "What secretory cell type is found in the adrenal medulla?",
+   "choices": [
+    "chromaffin cells",
+    "neuroglial cells",
+    "follicle cells",
+    "oxyphil cells"
+   ],
+   "answer": 0,
+   "explanation": "The adrenal medulla at the core of the gland, made up of chromaffin cells, produces epinephrine and norepinephrine.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Adrenal Glands",
+   "topic_n": 6
+  },
+  {
+   "question": "Cushing’s disease is a disorder caused by ________.",
+   "choices": [
+    "abnormally low levels of cortisol",
+    "abnormally high levels of cortisol",
+    "abnormally low levels of aldosterone",
+    "abnormally high levels of aldosterone"
+   ],
+   "answer": 1,
+   "explanation": "The adrenal cortex produces glucocorticoids such as cortisol, and abnormally high cortisol levels cause Cushing’s disease.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Adrenal Glands",
+   "topic_n": 6
+  },
+  {
+   "question": "Which of the following responses is not part of the fight-or-flight response?",
+   "choices": [
+    "pupil dilation",
+    "increased oxygen supply to the lungs",
+    "suppressed digestion",
+    "reduced mental activity"
+   ],
+   "answer": 3,
+   "explanation": "A perceived threat results in the secretion of epinephrine and norepinephrine from the adrenal medulla, which mediate the fight-or-flight response and heighten, rather than reduce, mental activity.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Adrenal Glands",
+   "topic_n": 6
+  },
+  {
+   "question": "What cells secrete melatonin?",
+   "choices": [
+    "melanocytes",
+    "pinealocytes",
+    "suprachiasmatic nucleus cells",
+    "retinal cells"
+   ],
+   "answer": 1,
+   "explanation": "The pineal gland is made up of pinealocytes, the cells that produce and secrete the hormone melatonin.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Pineal Gland",
+   "topic_n": 7
+  },
+  {
+   "question": "The production of melatonin is inhibited by ________.",
+   "choices": [
+    "declining levels of light",
+    "exposure to bright light",
+    "the secretion of serotonin",
+    "the activity of pinealocytes"
+   ],
+   "answer": 1,
+   "explanation": "Pinealocytes produce and secrete melatonin in response to low light levels, so exposure to bright light inhibits its production.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Pineal Gland",
+   "topic_n": 7
+  },
+  {
+   "question": "The gonads produce what class of hormones?",
+   "choices": [
+    "amine hormones",
+    "peptide hormones",
+    "steroid hormones",
+    "catecholamines"
+   ],
+   "answer": 2,
+   "explanation": "The gonads produce steroid sex hormones, such as the androgen testosterone and the estrogens and progesterone.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "Gonadal and Placental Hormones",
+   "topic_n": 8
+  },
+  {
+   "question": "The production of FSH by the anterior pituitary is reduced by which hormone?",
+   "choices": [
+    "estrogens",
+    "progesterone",
+    "relaxin",
+    "inhibin"
+   ],
+   "answer": 3,
+   "explanation": "FSH stimulates sperm maturation, which is inhibited by the hormone inhibin, reducing further FSH production.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "Gonadal and Placental Hormones",
+   "topic_n": 8
+  },
+  {
+   "question": "The function of the placental hormone human placental lactogen (hPL) is to ________.",
+   "choices": [
+    "prepare the breasts for lactation",
+    "nourish the placenta",
+    "regulate the menstrual cycle",
+    "all of the above"
+   ],
+   "answer": 0,
+   "explanation": "The placenta secretes several hormones important for maintaining pregnancy, and human placental lactogen prepares the breasts for lactation.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "Gonadal and Placental Hormones",
+   "topic_n": 8
+  },
+  {
+   "question": "If an autoimmune disorder targets the alpha cells, production of which hormone would be directly affected?",
+   "choices": [
+    "somatostatin",
+    "pancreatic polypeptide",
+    "insulin",
+    "glucagon"
+   ],
+   "answer": 3,
+   "explanation": "The pancreatic alpha cells produce glucagon, which is secreted in response to low blood glucose levels.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Endocrine Pancreas",
+   "topic_n": 9
+  },
+  {
+   "question": "Which of the following statements about insulin is true?",
+   "choices": [
+    "Insulin acts as a transport protein, carrying glucose across the cell membrane.",
+    "Insulin facilitates the movement of intracellular glucose transporters to the cell membrane.",
+    "Insulin stimulates the breakdown of stored glycogen into glucose.",
+    "Insulin stimulates the kidneys to reabsorb glucose into the bloodstream."
+   ],
+   "answer": 1,
+   "explanation": "Insulin, produced by the beta cells in response to high blood glucose, enhances glucose uptake and utilization by target cells by moving glucose transporters to the cell membrane.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "The Endocrine Pancreas",
+   "topic_n": 9
+  },
+  {
+   "question": "The walls of the atria produce which hormone?",
+   "choices": [
+    "cholecystokinin",
+    "atrial natriuretic peptide",
+    "renin",
+    "calcitriol"
+   ],
+   "answer": 1,
+   "explanation": "The walls of the atria of the heart produce the hormone atrial natriuretic peptide (ANP), an example of an organ with a secondary endocrine function.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "Organs with Secondary Endocrine Functions",
+   "topic_n": 10
+  },
+  {
+   "question": "The end result of the RAAS is to ________.",
+   "choices": [
+    "reduce blood volume",
+    "increase blood glucose",
+    "reduce blood pressure",
+    "increase blood pressure"
+   ],
+   "answer": 3,
+   "explanation": "The kidneys have a secondary endocrine function, and the renin–angiotensin–aldosterone system they initiate ends by increasing blood volume and blood pressure.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "Organs with Secondary Endocrine Functions",
+   "topic_n": 10
+  },
+  {
+   "question": "Athletes may take synthetic EPO to boost their ________.",
+   "choices": [
+    "blood calcium levels",
+    "secretion of growth hormone",
+    "blood oxygen levels",
+    "muscle mass"
+   ],
+   "answer": 2,
+   "explanation": "The kidneys produce erythropoietin (EPO), which stimulates the formation of red blood cells, thereby boosting the blood’s oxygen-carrying capacity.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "Organs with Secondary Endocrine Functions",
+   "topic_n": 10
+  },
+  {
+   "question": "Hormones produced by the thymus play a role in the ________.",
+   "choices": [
+    "development of T cells",
+    "preparation of the body for childbirth",
+    "regulation of appetite",
+    "release of hydrochloric acid in the stomach"
+   ],
+   "answer": 0,
+   "explanation": "The thymus is among the structures with endocrine functions, and its hormones (thymosins) play a role in the development of T cells of the immune system.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "Organs with Secondary Endocrine Functions",
+   "topic_n": 10
+  },
+  {
+   "question": "The anterior pituitary gland develops from which embryonic germ layer?",
+   "choices": [
+    "oral ectoderm",
+    "neural ectoderm",
+    "mesoderm",
+    "endoderm"
+   ],
+   "answer": 0,
+   "explanation": "The endocrine system originates from all three germ layers of the embryo, and the anterior pituitary develops from the oral ectoderm.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "Development and Aging of the Endocrine System",
+   "topic_n": 11
+  },
+  {
+   "question": "In the elderly, decreased thyroid function causes ________.",
+   "choices": [
+    "increased tolerance for cold",
+    "decreased basal metabolic rate",
+    "decreased body fat",
+    "osteoporosis"
+   ],
+   "answer": 1,
+   "explanation": "Aging affects the endocrine glands and hormone production decreases with age, so decreased thyroid function in the elderly lowers the basal metabolic rate.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Review Questions",
+   "topic": "Development and Aging of the Endocrine System",
+   "topic_n": 11
+  },
+  {
+   "question": "Describe several main differences in the communication methods used by the endocrine system and the nervous system.",
+   "choices": [
+    "The endocrine system sends hormones through the bloodstream to distant targets, producing slower but longer-lasting responses, while the nervous system sends electrical signals and neurotransmitters across synapses, producing rapid, short-lived, precisely targeted responses.",
+    "The endocrine system communicates electrically along axons, while the nervous system communicates chemically through the bloodstream.",
+    "Both systems use hormones as their primary chemical signal, but endocrine signals act within milliseconds and then cease immediately.",
+    "Neural signals travel long distances through the blood to reach their targets, while endocrine signals act only on neighboring cells."
+   ],
+   "answer": 0,
+   "explanation": "Neural communication uses electrical signals and neurotransmitters acting locally within milliseconds, whereas endocrine communication uses hormones carried in the bloodstream, producing slower but broader and longer-lasting responses.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "An Overview of the Endocrine System",
+   "topic_n": 1
+  },
+  {
+   "question": "Compare and contrast endocrine and exocrine glands.",
+   "choices": [
+    "Endocrine glands release their secretions through ducts, whereas exocrine glands are ductless.",
+    "Endocrine glands are ductless and release hormones into the surrounding fluid and bloodstream, whereas exocrine glands release their secretions through ducts onto a surface or into a cavity.",
+    "Endocrine glands secrete only enzymes, whereas exocrine glands secrete only hormones.",
+    "Exocrine glands release hormones into the bloodstream, whereas endocrine glands secrete only into the extracellular fluid of neighboring cells."
+   ],
+   "answer": 1,
+   "explanation": "Endocrine glands are ductless and secrete hormones directly into the surrounding fluid and blood, while exocrine glands such as the sebaceous and sweat glands release their secretions through ducts.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "An Overview of the Endocrine System",
+   "topic_n": 1
+  },
+  {
+   "question": "True or false: Neurotransmitters are a special class of paracrines. Explain your answer.",
+   "choices": [
+    "False — neurotransmitters travel through the bloodstream to distant target cells, like hormones.",
+    "False — neurotransmitters act only within the cell that releases them, making them autocrines.",
+    "True — neurotransmitters act only locally within the synaptic cleft on neighboring cells, which is the defining feature of paracrine signaling.",
+    "True — neurotransmitters are paracrines because they diffuse through the blood to reach distant tissues."
+   ],
+   "answer": 2,
+   "explanation": "The chapter gives neurotransmitters as an example of local signaling: they act only within the synaptic cleft on neighboring cells, which is paracrine signaling.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "An Overview of the Endocrine System",
+   "topic_n": 1
+  },
+  {
+   "question": "Compare and contrast the signaling events involved with the second messengers cAMP and IP3.",
+   "choices": [
+    "cAMP is generated when phospholipase C cleaves a membrane phospholipid, whereas IP3 is generated by adenylyl cyclase from ATP.",
+    "The cAMP system releases calcium ions from the smooth endoplasmic reticulum, whereas the IP3 system works by producing cAMP.",
+    "cAMP signaling begins at an intracellular receptor in the nucleus, whereas IP3 signaling begins when the hormone crosses the cell membrane.",
+    "Both begin with a G protein–coupled membrane receptor, but cAMP signaling activates adenylyl cyclase to produce cAMP, whereas IP3 signaling activates phospholipase C, which generates IP3 (and DAG) and triggers the release of calcium ions from intracellular storage."
+   ],
+   "answer": 3,
+   "explanation": "In the cAMP pathway a G protein activates adenylyl cyclase to make cAMP, while in the IP3 pathway a G protein activates phospholipase C, producing IP3 and DAG, with IP3 releasing calcium ions from storage sites in the cytosol.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "Hormones",
+   "topic_n": 2
+  },
+  {
+   "question": "Describe the mechanism of hormone response resulting from the binding of a hormone with an intracellular receptor.",
+   "choices": [
+    "The lipid-soluble hormone crosses the cell membrane and binds an intracellular receptor; the hormone–receptor complex then binds to DNA in the nucleus, triggering transcription of a target gene into mRNA, which directs synthesis of a new protein.",
+    "The hormone binds a membrane receptor, activating a G protein and a cAMP phosphorylation cascade that changes enzyme activity.",
+    "The hormone–receptor complex opens ion channels in the cell membrane, changing the cell's electrical activity.",
+    "The hormone is carried into the nucleus by a second messenger, which builds new proteins directly on the ribosomes."
+   ],
+   "answer": 0,
+   "explanation": "Lipid-soluble hormones diffuse through the membrane and bind intracellular receptors, and the resulting hormone–receptor complex binds DNA and triggers transcription of a target gene to mRNA, directing protein synthesis.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "Hormones",
+   "topic_n": 2
+  },
+  {
+   "question": "Compare and contrast the anatomical relationship of the anterior and posterior lobes of the pituitary gland to the hypothalamus.",
+   "choices": [
+    "The anterior lobe is connected to the hypothalamus by nerve axons and stores hypothalamic hormones, whereas the posterior lobe is connected by blood vessels and manufactures its own hormones.",
+    "The posterior lobe is neural tissue connected to the hypothalamus by nerve axons and merely stores hypothalamic hormones, whereas the anterior lobe is glandular tissue connected by blood vessels (the hypophyseal portal system) and manufactures its own hormones.",
+    "Both lobes are connected to the hypothalamus by the hypophyseal portal system, and both manufacture their own hormones.",
+    "Both lobes are extensions of hypothalamic neurons whose axon terminals release hormones into the blood."
+   ],
+   "answer": 1,
+   "explanation": "The posterior pituitary houses the axon terminals of hypothalamic neurons and stores oxytocin and ADH, whereas the anterior pituitary is connected to the hypothalamus by vasculature in the infundibulum and produces and secretes six hormones of its own.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Pituitary Gland and Hypothalamus",
+   "topic_n": 3
+  },
+  {
+   "question": "Name the target tissues for prolactin.",
+   "choices": [
+    "The thyroid gland, whose hormone release prolactin stimulates.",
+    "The adrenal cortex, whose corticosteroid secretion prolactin triggers.",
+    "The mammary glands, whose milk production prolactin promotes.",
+    "The gonads, whose gamete production prolactin stimulates."
+   ],
+   "answer": 2,
+   "explanation": "Prolactin (PRL) from the anterior pituitary promotes milk production from the mammary glands, which are its target tissue.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Pituitary Gland and Hypothalamus",
+   "topic_n": 3
+  },
+  {
+   "question": "Explain why maternal iodine deficiency might lead to neurological impairment in the fetus.",
+   "choices": [
+    "Iodine is needed to produce calcitonin, which controls the fetal calcium levels required for nerve growth.",
+    "Without iodine the thyroid cannot produce TSH, so the fetal pituitary gland fails to develop.",
+    "Iodine deficiency causes a goiter in the mother that compresses the fetal spinal cord.",
+    "Iodine is required to synthesize T3 and T4, and thyroid hormones are essential for maturation of the fetal nervous system, so deficiency impairs brain development (cretinism)."
+   ],
+   "answer": 3,
+   "explanation": "Synthesis of the thyroid hormones T3 and T4 requires iodine, and thyroid hormones contribute to maturation of the nervous system, so insufficient dietary iodine can lead to cretinism and impaired fetal neurological development.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Thyroid Gland",
+   "topic_n": 4
+  },
+  {
+   "question": "Define hyperthyroidism and explain why one of its symptoms is weight loss.",
+   "choices": [
+    "Excess thyroid hormone raises the basal metabolic rate and ATP production, so the body metabolizes nutrients faster than they are replaced, causing weight loss.",
+    "Excess thyroid hormone lowers the basal metabolic rate, so fewer calories are burned and stored fat is broken down.",
+    "Hyperthyroidism is an overproduction of calcitonin, which removes calcium and tissue from bone.",
+    "Excess thyroid hormone blocks insulin release, so glucose cannot enter cells and is lost in the urine."
+   ],
+   "answer": 0,
+   "explanation": "Thyroid hormones regulate basal metabolism, oxygen use, nutrient metabolism, and the production of ATP, so the excess hormone of hyperthyroidism speeds nutrient metabolism, producing weight loss.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Thyroid Gland",
+   "topic_n": 4
+  },
+  {
+   "question": "Describe the role of negative feedback in the function of the parathyroid gland.",
+   "choices": [
+    "Rising blood calcium stimulates more PTH release, which raises calcium further in a positive feedback loop.",
+    "When blood calcium falls, the parathyroid glands release PTH to raise it; as calcium levels rise back toward normal, the higher calcium inhibits further PTH secretion, shutting the loop off.",
+    "Low blood calcium triggers calcitonin release from the parathyroid glands, which restores calcium balance.",
+    "PTH secretion is controlled only by neural stimuli from the hypothalamus, not by blood calcium levels."
+   ],
+   "answer": 1,
+   "explanation": "PTH secretion is regulated by a negative feedback loop: low blood calcium levels cause the production and secretion of PTH, and rising blood calcium levels inhibit further release of PTH.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Parathyroid Glands",
+   "topic_n": 5
+  },
+  {
+   "question": "Explain why someone with a parathyroid gland tumor might develop kidney stones.",
+   "choices": [
+    "Excess PTH lowers blood calcium, and the kidneys form stones from calcium removed from the urine.",
+    "The tumor secretes calcitonin, which deposits calcium directly into the kidney tissue.",
+    "A parathyroid tumor can cause overproduction of PTH, raising blood calcium; the kidneys filter the excess calcium, which can collect as calcium deposits and form kidney stones.",
+    "Excess PTH blocks calcium absorption in the intestines, so unabsorbed calcium accumulates in the kidneys."
+   ],
+   "answer": 2,
+   "explanation": "Overproduction of PTH in hyperparathyroidism raises blood calcium levels, and as blood calcium rises, calcium deposits may collect in the body's tissues and organs, including forming stones in the kidneys.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Parathyroid Glands",
+   "topic_n": 5
+  },
+  {
+   "question": "What are the three regions of the adrenal cortex and what hormones do they produce?",
+   "choices": [
+    "Zona glomerulosa (glucocorticoids such as cortisol), zona fasciculata (androgens), and zona reticularis (mineralocorticoids such as aldosterone).",
+    "Zona glomerulosa (epinephrine), zona fasciculata (cortisol), and zona reticularis (aldosterone).",
+    "Zona reticularis (mineralocorticoids such as aldosterone), zona fasciculata (glucocorticoids such as cortisol), and zona glomerulosa (androgens).",
+    "Zona glomerulosa (mineralocorticoids such as aldosterone), zona fasciculata (glucocorticoids such as cortisol), and zona reticularis (androgens)."
+   ],
+   "answer": 3,
+   "explanation": "The adrenal cortex is divided into the zona glomerulosa, which produces mineralocorticoids; the zona fasciculata, which produces glucocorticoids; and the zona reticularis, which produces androgens.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Adrenal Glands",
+   "topic_n": 6
+  },
+  {
+   "question": "If innervation to the adrenal medulla were disrupted, what would be the physiological outcome?",
+   "choices": [
+    "The medulla would no longer release epinephrine and norepinephrine in response to stress, so the short-term fight-or-flight response would be blunted or lost.",
+    "The adrenal cortex would stop producing corticosteroids, eliminating the long-term stress response.",
+    "Blood glucose would rise uncontrollably, because the medulla could no longer secrete insulin.",
+    "Nothing would change, because the medulla is controlled entirely by hormonal stimuli from the pituitary gland."
+   ],
+   "answer": 0,
+   "explanation": "The adrenal medulla is neuroendocrine tissue stimulated through the SAM pathway by neurons from the thoracic spinal cord, so disrupting its innervation would prevent the stress-induced release of epinephrine and norepinephrine.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Adrenal Glands",
+   "topic_n": 6
+  },
+  {
+   "question": "Compare and contrast the short-term and long-term stress response.",
+   "choices": [
+    "The short-term response uses cortisol from the adrenal cortex, while the long-term response uses epinephrine from the adrenal medulla.",
+    "The short-term response is driven by the adrenal medulla's epinephrine and norepinephrine via the SAM pathway (fight-or-flight), while the long-term response is driven by the HPA axis, in which CRH triggers ACTH and corticosteroid release from the adrenal cortex.",
+    "Both responses are mediated by the adrenal medulla, differing only in how long the stress lasts.",
+    "The short-term response is hormonal, driven by ACTH, while the long-term response is neural, driven by sympathetic impulses."
+   ],
+   "answer": 1,
+   "explanation": "A perceived threat triggers the short-term fight-or-flight response through epinephrine and norepinephrine from the adrenal medulla, while the long-term stress response is mediated by CRH from the hypothalamus triggering ACTH and corticosteroid secretion from the adrenal cortex.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Adrenal Glands",
+   "topic_n": 6
+  },
+  {
+   "question": "Seasonal affective disorder (SAD) is a mood disorder characterized by, among other symptoms, increased appetite, sluggishness, and increased sleepiness. It occurs most commonly during the winter months, especially in regions with long winter nights. Propose a role for melatonin in SAD and a possible non-drug therapy.",
+   "choices": [
+    "Short winter days reduce melatonin production and cause insomnia, so the therapy is to nap in dark rooms.",
+    "Melatonin is produced by retinal cells in response to bright light, so winter light overstimulates it, and the therapy is to wear sunglasses.",
+    "Long winter nights extend the period of low light, so melatonin secretion rises and stays elevated longer, promoting sleepiness and sluggishness; exposure to bright light (light therapy) can suppress melatonin production.",
+    "SAD is caused by excess serotonin being converted to melatonin during summer, so the therapy is to avoid all light in winter."
+   ],
+   "answer": 2,
+   "explanation": "Pinealocytes produce and secrete melatonin in response to low light levels and exposure to bright light inhibits its production, so long winter nights prolong melatonin secretion and bright-light exposure is a logical non-drug therapy.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Pineal Gland",
+   "topic_n": 7
+  },
+  {
+   "question": "Retinitis pigmentosa (RP) is a disease that causes deterioration of the retinas of the eyes. Describe the impact RP would have on melatonin levels.",
+   "choices": [
+    "The pineal gland itself degenerates along with the retinas, so melatonin production stops entirely.",
+    "Damaged retinas produce excess melatonin, which they release directly into the bloodstream.",
+    "Melatonin production would increase because pinealocytes are located in the retina.",
+    "Because the deteriorating retinas detect less light, the pineal gland receives a weakened light signal, so melatonin production is less effectively inhibited and its normal circadian pattern is disrupted."
+   ],
+   "answer": 3,
+   "explanation": "Melatonin production is inhibited by exposure to bright light detected by the eyes, so retinal deterioration in retinitis pigmentosa weakens that light signal and disrupts normal melatonin regulation.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Pineal Gland",
+   "topic_n": 7
+  },
+  {
+   "question": "Compare and contrast the role of estrogens and progesterone.",
+   "choices": [
+    "Estrogens drive development of the reproductive system and secondary sex characteristics and regulate the menstrual cycle, whereas progesterone chiefly prepares the body for pregnancy and maintains pregnancy.",
+    "Estrogens maintain pregnancy, whereas progesterone develops secondary sex characteristics such as breast tissue.",
+    "Estrogens are produced only by the placenta, whereas progesterone is produced by the anterior pituitary.",
+    "Estrogens inhibit FSH secretion, whereas progesterone stimulates gamete production."
+   ],
+   "answer": 0,
+   "explanation": "Estrogens develop and maintain the ovarian reproductive system, regulate the menstrual cycle, and develop secondary sex characteristics, while progesterone prepares the body for pregnancy and maintains pregnancy.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "Gonadal and Placental Hormones",
+   "topic_n": 8
+  },
+  {
+   "question": "Describe the role of placental secretion of relaxin in preparation for childbirth.",
+   "choices": [
+    "Relaxin stimulates the uterine contractions that expel the fetus during labor.",
+    "Relaxin secreted by the placenta helps soften and widen the pubic symphysis, preparing the pelvis for childbirth.",
+    "Relaxin prepares the breasts for lactation during pregnancy.",
+    "Relaxin promotes progesterone synthesis so the pregnancy is maintained."
+   ],
+   "answer": 1,
+   "explanation": "The placenta secretes relaxin, which is thought to help soften and widen the pubic symphysis in preparation for childbirth.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "Gonadal and Placental Hormones",
+   "topic_n": 8
+  },
+  {
+   "question": "What would be the physiological consequence of a disease that destroyed the beta cells of the pancreas?",
+   "choices": [
+    "Glucagon production would stop, causing chronically low blood glucose.",
+    "Somatostatin would be overproduced, shutting down all pancreatic hormone release.",
+    "Without beta cells there is no insulin, so blood glucose stays high and diabetes mellitus (type 1) results, requiring insulin administration.",
+    "The pancreas would compensate by producing insulin from its alpha cells."
+   ],
+   "answer": 2,
+   "explanation": "Type 1 diabetes is an autoimmune disease affecting the beta cells of the pancreas, whose destruction leaves the body unable to produce insulin, so blood glucose remains high and synthetic insulin must be administered.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Endocrine Pancreas",
+   "topic_n": 9
+  },
+  {
+   "question": "Why is foot care extremely important for people with diabetes mellitus?",
+   "choices": [
+    "High blood glucose makes the bones of the feet grow faster, so shoes must be refitted frequently.",
+    "Insulin injections are given in the feet, so injection sites must be monitored for infection.",
+    "Diabetes increases sensation in the feet, making even minor pressure painful.",
+    "Diabetes damages blood vessels and nerves, reducing circulation and sensation in the feet, so injuries can go unnoticed and become infected, increasing the risk of tissue death and amputation."
+   ],
+   "answer": 3,
+   "explanation": "Persistently high blood glucose injures blood vessels and nerves, reducing circulation to the limbs and causing loss of sensation in the feet, which increases the risk of injury, infection, and tissue death (necrosis) and contributes to a high rate of foot amputations in people with diabetes.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "The Endocrine Pancreas",
+   "topic_n": 9
+  },
+  {
+   "question": "Summarize the role of GI tract hormones following a meal.",
+   "choices": [
+    "After a meal, gastrin stimulates hydrochloric acid release in the stomach, secretin triggers bicarbonate release to buffer acidic chyme, and cholecystokinin promotes pancreatic enzyme secretion and bile release, while other intestinal hormones stimulate insulin release.",
+    "GI hormones such as ANP reduce sodium reabsorption in the kidneys so that digestion can proceed.",
+    "Gastrin buffers acidic chyme, secretin releases bile from the gallbladder, and cholecystokinin stimulates hydrochloric acid release.",
+    "The GI tract secretes EPO and renin after meals to raise blood pressure for digestion."
+   ],
+   "answer": 0,
+   "explanation": "The GI tract produces the hormones gastrin, secretin, and cholecystokinin, which aid in digestion, and other intestinal hormones that stimulate the pancreatic beta cells to secrete insulin.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "Organs with Secondary Endocrine Functions",
+   "topic_n": 10
+  },
+  {
+   "question": "Compare and contrast the thymus gland in infancy and adulthood.",
+   "choices": [
+    "The thymus is small and inactive in infancy and grows larger and more active in adulthood.",
+    "In infancy the thymus is large and active, producing thymosins that develop T lymphocytes; with age it begins to atrophy and becomes less active.",
+    "In infancy the thymus produces insulin; in adulthood it switches to producing thymosins.",
+    "The thymus disappears entirely at puberty, so adults can produce no T lymphocytes at all."
+   ],
+   "answer": 1,
+   "explanation": "The thymus is larger and more active during infancy and early childhood, producing thymosins that contribute to the development of T lymphocytes, and it begins to atrophy as we age.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "Organs with Secondary Endocrine Functions",
+   "topic_n": 10
+  },
+  {
+   "question": "Distinguish between the effects of menopause and andropause on fertility.",
+   "choices": [
+    "Both menopause and andropause abruptly end fertility at about the same age.",
+    "Andropause ends fertility because testosterone production stops entirely, whereas menopause does not affect fertility.",
+    "Menopause ends fertility because declining ovarian function causes estrogen and progesterone levels to fall and reproduction becomes impossible, whereas andropause is a gradual testosterone decline that rarely affects sperm production until very old age, so males can keep producing offspring much longer.",
+    "Menopause is caused by declining testosterone, whereas andropause is caused by declining estrogen."
+   ],
+   "answer": 2,
+   "explanation": "With menopause, declining ovarian function leads to a decrease in estrogen and progesterone levels and the inability to reproduce, while the testosterone decline of andropause is much less dramatic and more gradual, rarely affecting sperm production until very old age.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 17 — Critical Thinking Questions (converted)",
+   "topic": "Development and Aging of the Endocrine System",
+   "topic_n": 11
+  }
+ ]
 }

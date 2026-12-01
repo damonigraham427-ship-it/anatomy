@@ -1,3 +1,606 @@
 {
- "questions": []
+  "questions": [
+    {
+      "question": "Which of these organs is not considered an accessory digestive structure?",
+      "choices": [
+        "mouth",
+        "salivary glands",
+        "pancreas",
+        "liver"
+      ],
+      "answer": 0,
+      "explanation": "The digestive system includes the organs of the alimentary canal and accessory structures, and the mouth is an organ of the alimentary canal, while the salivary glands, pancreas, and liver are accessory structures.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Overview of the Digestive System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following organs is supported by a layer of adventitia rather than serosa?",
+      "choices": [
+        "esophagus",
+        "stomach",
+        "small intestine",
+        "large intestine"
+      ],
+      "answer": 0,
+      "explanation": "The wall of the alimentary canal is composed of four basic tissue layers (mucosa, submucosa, muscularis, and serosa), but the esophagus is supported by adventitia rather than serosa.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Overview of the Digestive System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following membranes covers the stomach?",
+      "choices": [
+        "falciform ligament",
+        "mesocolon",
+        "parietal peritoneum",
+        "visceral peritoneum"
+      ],
+      "answer": 3,
+      "explanation": "The stomach is covered by the visceral peritoneum, the serosa layer of the alimentary canal wall that wraps the organ itself.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Overview of the Digestive System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of these processes occurs in the mouth?",
+      "choices": [
+        "ingestion",
+        "mechanical digestion",
+        "chemical digestion",
+        "all of the above"
+      ],
+      "answer": 3,
+      "explanation": "The digestive system ingests and digests food through ingestion, motility, mechanical digestion, chemical digestion, absorption, and defecation, and ingestion, mechanical digestion, and chemical digestion all occur in the mouth.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Digestive System Processes and Regulation",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of these processes occurs throughout most of the alimentary canal?",
+      "choices": [
+        "ingestion",
+        "propulsion",
+        "segmentation",
+        "absorption"
+      ],
+      "answer": 1,
+      "explanation": "Propulsion (motility) moves food throughout most of the alimentary canal, whereas ingestion occurs only in the mouth and segmentation is a localized small-intestine movement.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Digestive System Processes and Regulation",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following stimuli activates sensors in the walls of digestive organs?",
+      "choices": [
+        "breakdown products of digestion",
+        "distension",
+        "pH of chyme",
+        "all of the above"
+      ],
+      "answer": 3,
+      "explanation": "Digestive processes are regulated by neural and hormonal mechanisms, and sensors in the walls of digestive organs are activated by breakdown products of digestion, distension, and the pH of chyme.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Digestive System Processes and Regulation",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of these statements about reflexes in the GI tract is false?",
+      "choices": [
+        "Short reflexes are provoked by nerves near the GI tract.",
+        "Short reflexes are mediated by the enteric nervous system.",
+        "Food that distends the stomach initiates long reflexes.",
+        "Long reflexes can be provoked by stimuli originating outside the GI tract."
+      ],
+      "answer": 2,
+      "explanation": "Digestive processes are regulated by neural and hormonal mechanisms, and food that distends the stomach initiates short reflexes mediated by the enteric nervous system, not long reflexes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Digestive System Processes and Regulation",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of these ingredients in saliva is responsible for activating salivary amylase?",
+      "choices": [
+        "mucus",
+        "phosphate ions",
+        "chloride ions",
+        "urea"
+      ],
+      "answer": 2,
+      "explanation": "In the mouth, saliva begins chemical digestion, and the chloride ions in saliva are responsible for activating salivary amylase.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "The Mouth, Pharynx, and Esophagus",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of these statements about the pharynx is true?",
+      "choices": [
+        "It extends from the nasal and oral cavities superiorly to the esophagus anteriorly.",
+        "The oropharynx is continuous superiorly with the nasopharynx.",
+        "The nasopharynx is involved in digestion.",
+        "The laryngopharynx is composed partially of cartilage."
+      ],
+      "answer": 1,
+      "explanation": "The pharynx runs from the nasal and oral cavities superiorly to the esophagus inferiorly (for digestion) and to the larynx anteriorly (for respiration), and the oropharynx is continuous superiorly with the nasopharynx.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "The Mouth, Pharynx, and Esophagus",
+      "topic_n": 3
+    },
+    {
+      "question": "Which structure is located where the esophagus penetrates the diaphragm?",
+      "choices": [
+        "esophageal hiatus",
+        "cardiac orifice",
+        "upper esophageal sphincter",
+        "lower esophageal sphincter"
+      ],
+      "answer": 0,
+      "explanation": "The esophagus penetrates the diaphragm at the esophageal hiatus on its way to the stomach.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "The Mouth, Pharynx, and Esophagus",
+      "topic_n": 3
+    },
+    {
+      "question": "Which phase of deglutition involves contraction of the longitudinal muscle layer of the muscularis?",
+      "choices": [
+        "voluntary phase",
+        "buccal phase",
+        "pharyngeal phase",
+        "esophageal phase"
+      ],
+      "answer": 3,
+      "explanation": "During deglutition (swallowing), the esophageal phase involves contraction of the longitudinal muscle layer of the muscularis as the bolus moves through the esophagus.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "The Mouth, Pharynx, and Esophagus",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of these cells secrete hormones?",
+      "choices": [
+        "parietal cells",
+        "mucous neck cells",
+        "enteroendocrine cells",
+        "chief cells"
+      ],
+      "answer": 2,
+      "explanation": "The stomach secretes gastric juices that break down food, and its enteroendocrine cells are the gastric cells that secrete hormones.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "The Stomach",
+      "topic_n": 4
+    },
+    {
+      "question": "Where does the majority of chemical digestion in the stomach occur?",
+      "choices": [
+        "fundus and body",
+        "cardia and fundus",
+        "body and pylorus",
+        "body"
+      ],
+      "answer": 0,
+      "explanation": "The stomach vigorously churns food and secretes gastric juices that break down food, and the majority of chemical digestion in the stomach occurs in the fundus and body.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "The Stomach",
+      "topic_n": 4
+    },
+    {
+      "question": "During gastric emptying, chyme is released into the duodenum through the ________.",
+      "choices": [
+        "esophageal hiatus",
+        "pyloric antrum",
+        "pyloric canal",
+        "pyloric sphincter"
+      ],
+      "answer": 3,
+      "explanation": "The stomach stores food as an acidic liquid called chyme and releases it gradually into the small intestine through the pyloric sphincter.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "The Stomach",
+      "topic_n": 4
+    },
+    {
+      "question": "Parietal cells secrete ________.",
+      "choices": [
+        "gastrin",
+        "hydrochloric acid",
+        "pepsin",
+        "pepsinogen"
+      ],
+      "answer": 1,
+      "explanation": "Parietal cells secrete hydrochloric acid, a component of the gastric juices the stomach secretes to break down food.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "The Stomach",
+      "topic_n": 4
+    },
+    {
+      "question": "In which part of the alimentary canal does most digestion occur?",
+      "choices": [
+        "stomach",
+        "proximal small intestine",
+        "distal small intestine",
+        "ascending colon"
+      ],
+      "answer": 1,
+      "explanation": "The small intestine is where digestion is completed and virtually all absorption occurs, and most digestion occurs in the proximal small intestine.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "The Small and Large Intestines",
+      "topic_n": 5
+    },
+    {
+      "question": "Which of these is most associated with villi?",
+      "choices": [
+        "haustra",
+        "lacteals",
+        "bacterial flora",
+        "intestinal glands"
+      ],
+      "answer": 1,
+      "explanation": "Structural adaptations that increase the small intestine's mucosal surface area include circular folds, villi, and microvilli, and lacteals are the lymphatic vessels most associated with villi.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "The Small and Large Intestines",
+      "topic_n": 5
+    },
+    {
+      "question": "What is the role of the small intestine’s MALT?",
+      "choices": [
+        "secreting mucus",
+        "buffering acidic chyme",
+        "activating pepsin",
+        "preventing bacteria from entering the bloodstream"
+      ],
+      "answer": 3,
+      "explanation": "The small intestine's MALT (mucosa-associated lymphoid tissue) helps prevent bacteria from entering the bloodstream.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "The Small and Large Intestines",
+      "topic_n": 5
+    },
+    {
+      "question": "Which part of the large intestine attaches to the appendix?",
+      "choices": [
+        "cecum",
+        "ascending colon",
+        "transverse colon",
+        "descending colon"
+      ],
+      "answer": 0,
+      "explanation": "The main regions of the large intestine are the cecum, the colon, and the rectum, and the appendix attaches to the cecum.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "The Small and Large Intestines",
+      "topic_n": 5
+    },
+    {
+      "question": "Which of these statements about bile is true?",
+      "choices": [
+        "About 500 mL is secreted daily.",
+        "Its main function is the denaturation of proteins.",
+        "It is synthesized in the gallbladder.",
+        "Bile salts are recycled."
+      ],
+      "answer": 3,
+      "explanation": "The liver produces bile, which contains bile salts and phospholipids that emulsify large lipid globules, and bile salts are recycled through the enterohepatic circulation.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+      "topic_n": 6
+    },
+    {
+      "question": "Pancreatic juice ________.",
+      "choices": [
+        "deactivates bile.",
+        "is secreted by pancreatic islet cells.",
+        "buffers chyme.",
+        "is released into the cystic duct."
+      ],
+      "answer": 2,
+      "explanation": "The pancreas produces enzyme- and bicarbonate-rich pancreatic juice, and pancreatic juice buffers the acidic gastric juice in chyme.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+      "topic_n": 6
+    },
+    {
+      "question": "Where does the chemical digestion of starch begin?",
+      "choices": [
+        "mouth",
+        "esophagus",
+        "stomach",
+        "small intestine"
+      ],
+      "answer": 0,
+      "explanation": "Saliva in the mouth begins the chemical digestion of starch, even though the small intestine is the site of most chemical digestion.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Chemical Digestion and Absorption: A Closer Look",
+      "topic_n": 7
+    },
+    {
+      "question": "Which of these is involved in the chemical digestion of protein?",
+      "choices": [
+        "pancreatic amylase",
+        "trypsin",
+        "sucrase",
+        "pancreatic nuclease"
+      ],
+      "answer": 1,
+      "explanation": "Intestinal brush border enzymes and pancreatic enzymes are responsible for the majority of chemical digestion, and trypsin is a pancreatic enzyme involved in the chemical digestion of protein.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Chemical Digestion and Absorption: A Closer Look",
+      "topic_n": 7
+    },
+    {
+      "question": "Where are most fat-digesting enzymes produced?",
+      "choices": [
+        "small intestine",
+        "gallbladder",
+        "liver",
+        "pancreas"
+      ],
+      "answer": 3,
+      "explanation": "Most fat-digesting enzymes are produced in the pancreas, whose enzyme-rich pancreatic juice is responsible for the majority of chemical digestion, with bile required for the breakdown of fat.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Chemical Digestion and Absorption: A Closer Look",
+      "topic_n": 7
+    },
+    {
+      "question": "Which of these nutrients is absorbed mainly in the duodenum?",
+      "choices": [
+        "glucose",
+        "iron",
+        "sodium",
+        "water"
+      ],
+      "answer": 1,
+      "explanation": "Most nutrients are absorbed by transport mechanisms at the apical surface of enterocytes, and iron is absorbed mainly in the duodenum.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Review Questions",
+      "topic": "Chemical Digestion and Absorption: A Closer Look",
+      "topic_n": 7
+    },
+    {
+      "question": "Explain how the enteric nervous system supports the digestive system. What might occur that could result in the autonomic nervous system having a negative impact on digestion?",
+      "choices": [
+        "The enteric nervous system only relays sensory signals to the central nervous system and cannot act on its own, and parasympathetic activity shuts digestion down during stress.",
+        "The enteric nervous system controls digestion entirely by releasing hormones, and sympathetic activity speeds up peristalsis so food moves too fast to be absorbed.",
+        "The enteric nervous system, embedded in the wall of the alimentary canal, coordinates local peristalsis and digestive secretions through short reflexes on its own, while strong sympathetic activity from the autonomic nervous system can inhibit motility and secretion and so impair digestion.",
+        "The enteric nervous system is a part of the medulla oblongata, and autonomic input has no effect on digestive activity."
+      ],
+      "answer": 2,
+      "explanation": "The enteric nervous system provides intrinsic innervation that runs short reflexes coordinating local peristalsis and secretion, while extrinsic sympathetic stimulation reduces digestive activity, as when stress reduces salivation to produce dry mouth.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "Digestive System Processes and Regulation",
+      "topic_n": 2
+    },
+    {
+      "question": "What layer of the alimentary canal tissue is capable of helping to protect the body against disease, and through what mechanism?",
+      "choices": [
+        "The mucosa, whose lamina propria contains mucosa-associated lymphoid tissue (MALT) that keeps bacteria from entering the bloodstream.",
+        "The serosa, which secretes antibodies onto the outer surface of the alimentary canal.",
+        "The muscularis, whose contractions physically crush bacteria trapped in the food bolus.",
+        "The submucosa, whose glands secrete hydrochloric acid that sterilizes incoming food."
+      ],
+      "answer": 0,
+      "explanation": "The mucosa is the innermost layer of the alimentary canal wall, and the MALT in its lamina propria serves to keep bacteria from entering the bloodstream.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "Overview of the Digestive System",
+      "topic_n": 1
+    },
+    {
+      "question": "Offer a theory to explain why segmentation occurs and peristalsis slows in the small intestine.",
+      "choices": [
+        "Segmentation occurs to push chyme rapidly toward the large intestine before bacteria can colonize the small intestine.",
+        "Segmentation mixes chyme with digestive juices and repeatedly pushes it against the mucosa, and this back-and-forth movement slows transit so that digestion and absorption have time to be completed.",
+        "Peristalsis slows because segmentation exhausts the smooth muscle, which must rest before it can contract again.",
+        "Segmentation dilutes chyme with water so that osmotic pressure cannot damage the intestinal wall."
+      ],
+      "answer": 1,
+      "explanation": "Segmentation consists of localized contractions that move chyme back and forth, mixing it with digestive juices and facilitating absorption rather than forcing it quickly through the tract.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "The Small and Large Intestines",
+      "topic_n": 5
+    },
+    {
+      "question": "It has been several hours since you last ate. Walking past a bakery, you catch a whiff of freshly baked bread. What type of reflex is triggered, and what is the result?",
+      "choices": [
+        "A short reflex: receptors in the stomach wall detect the smell and trigger local secretion of gastric juice.",
+        "A short reflex mediated entirely by the enteric nervous system, resulting in segmentation in the small intestine.",
+        "A hormonal reflex in which the smell triggers gastrin release, which stops gastric emptying.",
+        "A long reflex: the smell, a stimulus from outside the GI tract, signals the medulla oblongata, and the autonomic response stimulates salivation and the secretion of gastric juices in preparation for incoming food."
+      ],
+      "answer": 3,
+      "explanation": "Long reflexes involve the central and autonomic nervous systems and respond to stimuli from outside the digestive system, as when the sight, smell, and taste of food stimulate the stomach to begin secreting digestive juices.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "Digestive System Processes and Regulation",
+      "topic_n": 2
+    },
+    {
+      "question": "The composition of saliva varies from gland to gland. Discuss how saliva produced by the parotid gland differs in action from saliva produced by the sublingual gland.",
+      "choices": [
+        "Parotid saliva is thick and mucus-rich for lubrication, whereas sublingual saliva is watery and supplies most of the salivary amylase.",
+        "Parotid saliva is a watery, serous secretion rich in salivary amylase that begins starch digestion, whereas sublingual saliva is the thickest saliva, made mostly of mucus with the least amylase, so it mainly lubricates food.",
+        "Both glands produce identical saliva; only the total amount secreted differs.",
+        "Parotid saliva contains lingual lipase that digests fats, whereas sublingual saliva contains bicarbonate that neutralizes stomach acid."
+      ],
+      "answer": 1,
+      "explanation": "The parotid glands secrete a watery solution containing salivary amylase, while the sublingual glands contain mostly mucous cells and secrete the thickest saliva with the least amount of salivary amylase.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "The Mouth, Pharynx, and Esophagus",
+      "topic_n": 3
+    },
+    {
+      "question": "During a hockey game, the puck hits a player in the mouth, knocking out all eight of their most anterior teeth. Which teeth did the player lose and how does this loss affect food ingestion?",
+      "choices": [
+        "The four cuspids (canines) and four premolars, so food can no longer be ground into a bolus.",
+        "The eight premolars, so food can no longer be torn and pierced before swallowing.",
+        "The eight incisors, four upper and four lower; without these sharp front teeth the player cannot bite into or cut off pieces of food, impairing the first mechanical step of ingestion.",
+        "The eight molars, so food can no longer be crushed and swallowing becomes impossible."
+      ],
+      "answer": 2,
+      "explanation": "The eight incisors, four top and four bottom, are the sharp front teeth used for biting into food.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "The Mouth, Pharynx, and Esophagus",
+      "topic_n": 3
+    },
+    {
+      "question": "What prevents swallowed food from entering the airways?",
+      "choices": [
+        "During swallowing the larynx is pulled upward and the epiglottis folds down over the glottis, blocking access to the trachea, while the soft palate and uvula rise to close off the nasopharynx.",
+        "The lower esophageal sphincter contracts tightly, sealing the entrance to the airway.",
+        "The upper esophageal sphincter closes off the trachea until the bolus has passed.",
+        "Mucus secreted in the esophagus traps any food that starts to enter the larynx."
+      ],
+      "answer": 0,
+      "explanation": "During deglutition the soft palate rises to close off the nasopharynx, the larynx elevates, and the epiglottis folds over the glottis, effectively blocking access to the trachea and bronchi.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "The Mouth, Pharynx, and Esophagus",
+      "topic_n": 3
+    },
+    {
+      "question": "Explain the mechanism responsible for gastroesophageal reflux.",
+      "choices": [
+        "The upper esophageal sphincter relaxes at the wrong time, letting chyme spill upward out of the stomach.",
+        "The lower esophageal sphincter does not completely close after food passes, so the stomach's contents reflux back into the esophagus, causing heartburn or gastroesophageal reflux disease (GERD).",
+        "Excessive peristalsis in the stomach pushes chyme through the pyloric sphincter too quickly.",
+        "The esophageal hiatus widens, allowing the stomach to slide up into the pharynx."
+      ],
+      "answer": 1,
+      "explanation": "When the lower esophageal sphincter does not completely close, the stomach's contents can reflux into the esophagus, causing heartburn or gastroesophageal reflux disease (GERD).",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "The Mouth, Pharynx, and Esophagus",
+      "topic_n": 3
+    },
+    {
+      "question": "Describe the three processes involved in the esophageal phase of deglutition.",
+      "choices": [
+        "The bolus falls through the esophagus by gravity, the upper esophageal sphincter reopens, and mixing waves in the stomach pull it through the cardiac orifice.",
+        "Skeletal muscle squeezes the entire esophagus at once, the epiglottis reopens the airway, and the pyloric sphincter relaxes to receive the bolus.",
+        "Segmentation mixes the bolus back and forth, haustral contractions move it onward, and the ileocecal valve relaxes.",
+        "Peristalsis propels the bolus as the circular muscle layer contracts and pinches the wall behind it while the longitudinal muscle layer contracts to shorten and widen the segment ahead, mucus secreted by esophageal glands lubricates the bolus, and the lower esophageal sphincter relaxes so the bolus can pass into the stomach."
+      ],
+      "answer": 3,
+      "explanation": "In the esophageal phase, peristalsis propels the bolus through coordinated circular and longitudinal muscle contractions, esophageal glands secrete lubricating mucus, and distention triggers a short reflex relaxation of the lower esophageal sphincter.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "The Mouth, Pharynx, and Esophagus",
+      "topic_n": 3
+    },
+    {
+      "question": "Explain how the stomach is protected from self-digestion and why this is necessary.",
+      "choices": [
+        "The stomach lining is made of an enamel-like tissue that acid cannot erode, and pepsin is never activated inside the stomach.",
+        "An inner serosa absorbs the excess acid, and chief cells secrete a hormone that permanently switches off pepsin.",
+        "The mucosal barrier: a thick coating of bicarbonate-rich mucus forms a physical barrier and neutralizes acid, tight junctions between epithelial cells block gastric juice from penetrating deeper layers, and stem cells replace the surface epithelium every 3 to 6 days — protection the stomach needs because its own acid and protein-digesting enzymes could digest the stomach wall itself.",
+        "Gastric juice is held inside the gastric glands and released only into the duodenum, so it never contacts the stomach wall."
+      ],
+      "answer": 2,
+      "explanation": "The stomach is protected from self-digestion by the mucosal barrier, made of a thick bicarbonate-rich mucus coating, tight junctions between epithelial cells, and rapid stem-cell replacement of the surface epithelium.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "The Stomach",
+      "topic_n": 4
+    },
+    {
+      "question": "Describe unique anatomical features that enable the stomach to perform digestive functions.",
+      "choices": [
+        "An inner oblique smooth muscle layer added to the muscularis lets the stomach vigorously churn and mix food, rugae let the empty stomach fold inward and then stretch to hold as much as 4 liters, and gastric pits lead to gastric glands that secrete gastric juice.",
+        "Circular folds, villi, and microvilli multiply its surface area more than 600-fold so it can absorb the products of digestion.",
+        "Teniae coli bunch its wall into haustra that slowly mix and store chyme for 12 to 24 hours.",
+        "A complete absence of smooth muscle lets it store food passively without any mixing."
+      ],
+      "answer": 0,
+      "explanation": "In addition to the typical circular and longitudinal layers, the stomach's muscularis has an inner oblique smooth muscle layer that lets it vigorously churn food, and its mucosa and submucosa fall into rugae when empty.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "The Stomach",
+      "topic_n": 4
+    },
+    {
+      "question": "Explain how nutrients absorbed in the small intestine pass into the general circulation.",
+      "choices": [
+        "All absorbed nutrients enter the lacteals first and are carried by lymph directly to the heart.",
+        "Most absorbed nutrients pass through the enterocytes into the blood capillaries of the villi and travel through the hepatic portal vein to the liver before entering the general circulation, while lipids packaged into chylomicrons enter the lacteals and reach the blood through the lymphatic vessels and the thoracic duct.",
+        "Nutrients diffuse straight through the intestinal wall into the inferior vena cava, bypassing the liver entirely.",
+        "Absorbed nutrients enter the hepatic artery, which carries them from the liver out to the rest of the body."
+      ],
+      "answer": 1,
+      "explanation": "Water-soluble nutrients enter the capillary blood in the villi and travel to the liver via the hepatic portal vein, whereas chylomicrons enter the lacteals and reach the systemic circulation through the lymphatic vessels and thoracic duct.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "Chemical Digestion and Absorption: A Closer Look",
+      "topic_n": 7
+    },
+    {
+      "question": "Why is it important that chyme from the stomach is delivered to the small intestine slowly and in small amounts?",
+      "choices": [
+        "Slow delivery is needed because the small intestine can contract only a few times per hour and would rupture if filled quickly.",
+        "Chyme must arrive slowly so the gallbladder has time to manufacture a fresh supply of bile for each batch.",
+        "Rapid delivery would let bacteria from the large intestine back up through the pyloric sphincter into the stomach.",
+        "Stomach chyme is hypertonic and highly acidic, so a large sudden load would draw water osmotically from the blood into the intestinal lumen, risking low blood volume, and would overwhelm the duodenum before the chyme's pH could be raised and it could be mixed with bile and pancreatic juices."
+      ],
+      "answer": 3,
+      "explanation": "For optimal chemical digestion chyme must be delivered from the stomach slowly and in small amounts, because hypertonic chyme in large quantities would cause osmotic water loss from the blood and because raising its pH and mixing it with bile and pancreatic juices takes time.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "The Small and Large Intestines",
+      "topic_n": 5
+    },
+    {
+      "question": "Describe three of the differences between the walls of the large and small intestines.",
+      "choices": [
+        "The large intestine has taller villi, fewer goblet cells, and a complete longitudinal muscle layer producing stronger peristalsis than the small intestine.",
+        "The two walls are identical except that the large intestine is wider and shorter.",
+        "The large intestine has no circular folds or villi, has far more intestinal glands containing a vast population of goblet cells that secrete mucus (and few enzyme-secreting cells), and its longitudinal muscle layer is reduced to the three teniae coli, whose contractions bunch the colon into haustra.",
+        "The large intestine lacks a mucosa entirely and absorbs water directly through its serosa."
+      ],
+      "answer": 2,
+      "explanation": "Notable differences between the walls include the large intestine's lack of circular folds and villi, its far more numerous mucus-secreting intestinal glands, and the teniae coli and haustra unique to it.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "The Small and Large Intestines",
+      "topic_n": 5
+    },
+    {
+      "question": "Why does the pancreas secrete some enzymes in their inactive forms, and where are these enzymes activated?",
+      "choices": [
+        "The pancreas produces its protein-digesting enzymes in inactive forms so they cannot digest the pancreas itself; they are activated in the duodenum, where the brush border enzyme enteropeptidase converts trypsinogen to trypsin, which in turn activates the other pancreatic enzymes.",
+        "Inactive enzymes are secreted because the pancreas cannot store active ones, and they are activated by hydrochloric acid in the stomach.",
+        "The enzymes are kept inactive so bile can carry them safely, and bile salts activate them in the ileum.",
+        "Inactive forms keep the enzymes from digesting food prematurely in the mouth, and salivary amylase activates them."
+      ],
+      "answer": 0,
+      "explanation": "The pancreas produces protein-digesting enzymes in their inactive forms because active enzymes would digest the pancreas itself, and they are activated in the duodenum when enteropeptidase activates trypsin from trypsinogen.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+      "topic_n": 6
+    },
+    {
+      "question": "Describe the location of hepatocytes in the liver and how this arrangement enhances their function.",
+      "choices": [
+        "Hepatocytes are clustered into islets surrounded by acini so that hormones can regulate their secretions.",
+        "Hepatocytes are arranged in plates called hepatic laminae that radiate outward from the central vein of each lobule and are tightly packed around the porous hepatic sinusoids, giving them easy access to the blood so they can process the nutrients, toxins, and wastes it carries.",
+        "Hepatocytes line the inside of the gallbladder, where their contact with stored bile lets them concentrate it.",
+        "Hepatocytes form a single layer around the common hepatic duct so that bile is the main fluid they handle."
+      ],
+      "answer": 1,
+      "explanation": "Plates of hepatocytes called hepatic laminae radiate outward from the central vein in each hepatic lobule, and hepatocytes packed around the fenestrated sinusoids have easy access to the blood arriving from the hepatic portal vein and hepatic artery.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+      "topic_n": 6
+    },
+    {
+      "question": "Explain the role of bile salts and lecithin in the emulsification of lipids (fats).",
+      "choices": [
+        "Bile salts chemically split triglycerides into fatty acids and glycerol, while lecithin neutralizes the acids produced.",
+        "Lecithin dissolves lipid globules in water the way a solvent does, and bile salts then digest them with enzymes.",
+        "Bile salts coat the lipid droplets to shield them from pancreatic lipase until they reach the ileum.",
+        "Bile salts and lecithin each have a hydrophobic region that interacts with the lipid and a hydrophilic region that interacts with the watery chyme, so together they pull large lipid globules apart into tiny droplets, dramatically increasing the surface area available for lipid-digesting enzymes."
+      ],
+      "answer": 3,
+      "explanation": "The components most critical to emulsification are bile salts and phospholipids such as lecithin, whose hydrophobic regions interact with the large lipid molecules while their hydrophilic regions interact with the watery chyme, pulling the globules apart into tiny fragments.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+      "topic_n": 6
+    },
+    {
+      "question": "How is vitamin B12 absorbed?",
+      "choices": [
+        "Vitamin B12 is absorbed by simple diffusion along with the other water-soluble vitamins throughout the jejunum.",
+        "Bile salts package vitamin B12 into micelles, which carry it into enterocytes like a fat-soluble vitamin.",
+        "Intrinsic factor secreted in the stomach binds vitamin B12, preventing its digestion, and the complex binds to mucosal receptors in the terminal ileum, where the vitamin is taken up by endocytosis.",
+        "Vitamin B12 is absorbed in the duodenum by active transport after pancreatic enzymes free it from food proteins."
+      ],
+      "answer": 2,
+      "explanation": "Intrinsic factor secreted in the stomach binds to vitamin B12, and the complex binds to mucosal receptors in the terminal ileum, where it is taken up by endocytosis.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 23 — Critical Thinking Questions (converted)",
+      "topic": "Chemical Digestion and Absorption: A Closer Look",
+      "topic_n": 7
+    }
+  ]
 }

@@ -1,3 +1,508 @@
 {
- "questions": []
+  "questions": [
+    {
+      "question": "Solute contributes to the movement of water between cells and the surrounding medium by ________.",
+      "choices": [
+        "osmotic pressure",
+        "hydrostatic pressure",
+        "Brownian movement",
+        "random motion"
+      ],
+      "answer": 0,
+      "explanation": "Fluid can move between compartments along an osmotic gradient, so solute concentration differences drive water movement by osmotic pressure.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Body Fluids and Fluid Compartments",
+      "topic_n": 1
+    },
+    {
+      "question": "A cation has a(n) ________ charge.",
+      "choices": [
+        "neutral",
+        "positive",
+        "alternating",
+        "negative"
+      ],
+      "answer": 1,
+      "explanation": "Body fluids are aqueous solutions of solutes that include ions, and a cation is an ion carrying a positive charge.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Body Fluids and Fluid Compartments",
+      "topic_n": 1
+    },
+    {
+      "question": "Interstitial fluid (IF) is ________.",
+      "choices": [
+        "the fluid in the cytosol of the cells",
+        "the fluid component of blood",
+        "the fluid that bathes all of the body’s cells except for blood cells",
+        "the intracellular fluids found between membranes"
+      ],
+      "answer": 2,
+      "explanation": "Interstitial fluid is the extracellular fluid surrounding the body's cells, distinct from both the cytosol inside cells and the plasma component of blood.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Body Fluids and Fluid Compartments",
+      "topic_n": 1
+    },
+    {
+      "question": "The largest amount of water comes into the body via ________.",
+      "choices": [
+        "metabolism",
+        "foods",
+        "liquids",
+        "humidified air"
+      ],
+      "answer": 2,
+      "explanation": "Most water intake comes through the digestive tract via liquids and food, with liquids providing the largest share.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Water Balance",
+      "topic_n": 2
+    },
+    {
+      "question": "The largest amount of water leaves the body via ________.",
+      "choices": [
+        "the GI tract",
+        "the skin as sweat",
+        "expiration",
+        "urine"
+      ],
+      "answer": 3,
+      "explanation": "Urine produced by the kidneys accounts for the largest amount of water leaving the body.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Water Balance",
+      "topic_n": 2
+    },
+    {
+      "question": "Insensible water loss is water lost via ________.",
+      "choices": [
+        "skin evaporation and in air from the lungs",
+        "urine",
+        "excessive sweating",
+        "vomiting or diarrhea"
+      ],
+      "answer": 0,
+      "explanation": "Insensible water loss is the unnoticed loss of water through evaporation from the skin and in exhaled air from the lungs.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Water Balance",
+      "topic_n": 2
+    },
+    {
+      "question": "How soon after drinking a large glass of water will a person start increasing their urine output?",
+      "choices": [
+        "5 minutes",
+        "30 minutes",
+        "1 hour",
+        "3 hours"
+      ],
+      "answer": 1,
+      "explanation": "The kidneys adjust urine concentration to reflect the body's water needs, and urine output begins to increase about 30 minutes after drinking a large glass of water.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Water Balance",
+      "topic_n": 2
+    },
+    {
+      "question": "Bone serves as a mineral reserve for which two ions?",
+      "choices": [
+        "sodium and potassium",
+        "calcium and phosphate",
+        "chloride and bicarbonate",
+        "calcium and bicarbonate"
+      ],
+      "answer": 1,
+      "explanation": "Calcium and phosphate are regulated by PTH, calcitriol, and calcitonin, and bone serves as the body's mineral reserve for these two ions.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Electrolyte Balance",
+      "topic_n": 3
+    },
+    {
+      "question": "Electrolytes are lost mostly through ________.",
+      "choices": [
+        "renal function",
+        "sweating",
+        "feces",
+        "respiration"
+      ],
+      "answer": 0,
+      "explanation": "Electrolyte concentrations are tightly regulated, and most electrolytes are lost from the body through renal function in the urine.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Electrolyte Balance",
+      "topic_n": 3
+    },
+    {
+      "question": "The major cation in extracellular fluid is ________.",
+      "choices": [
+        "sodium",
+        "potassium",
+        "chloride",
+        "bicarbonate"
+      ],
+      "answer": 0,
+      "explanation": "Sodium is the major positively charged ion (cation) in the extracellular fluid, where it contributes to the osmotic balance controlling water movement.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Electrolyte Balance",
+      "topic_n": 3
+    },
+    {
+      "question": "The major cation in intracellular fluid is ________.",
+      "choices": [
+        "sodium",
+        "potassium",
+        "chloride",
+        "bicarbonate"
+      ],
+      "answer": 1,
+      "explanation": "Potassium is the major cation inside cells, in contrast to sodium, which predominates in the extracellular fluid.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Electrolyte Balance",
+      "topic_n": 3
+    },
+    {
+      "question": "The major anion in extracellular fluid is ________.",
+      "choices": [
+        "sodium",
+        "potassium",
+        "chloride",
+        "bicarbonate"
+      ],
+      "answer": 2,
+      "explanation": "Chloride is the major negatively charged ion (anion) in the extracellular fluid, balancing the sodium cations there.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Electrolyte Balance",
+      "topic_n": 3
+    },
+    {
+      "question": "Most of the body’s calcium is found in ________.",
+      "choices": [
+        "teeth",
+        "bone",
+        "plasma",
+        "extracellular fluids"
+      ],
+      "answer": 1,
+      "explanation": "Most of the body's calcium is stored in bone, which serves as a mineral reserve that helps regulate plasma calcium levels.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Electrolyte Balance",
+      "topic_n": 3
+    },
+    {
+      "question": "Abnormally increased blood levels of sodium are termed ________.",
+      "choices": [
+        "hyperkalemia",
+        "hyperchloremia",
+        "hypernatremia",
+        "hypercalcemia"
+      ],
+      "answer": 2,
+      "explanation": "Because the chemical symbol for sodium gives rise to the prefix 'natr-,' an abnormally high blood sodium level is called hypernatremia.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Electrolyte Balance",
+      "topic_n": 3
+    },
+    {
+      "question": "The ion with the lowest blood level is ________.",
+      "choices": [
+        "sodium",
+        "potassium",
+        "chloride",
+        "bicarbonate"
+      ],
+      "answer": 1,
+      "explanation": "Potassium is present in plasma at a much lower concentration than sodium, chloride, or bicarbonate, making it the ion with the lowest blood level.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Electrolyte Balance",
+      "topic_n": 3
+    },
+    {
+      "question": "Which two ions are most affected by aldosterone?",
+      "choices": [
+        "sodium and potassium",
+        "chloride and bicarbonate",
+        "calcium and phosphate",
+        "sodium and phosphate"
+      ],
+      "answer": 0,
+      "explanation": "Aldosterone and angiotensin II control the exchange of sodium and potassium between the renal filtrate and the renal collecting tubule.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Electrolyte Balance",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of the following is the most important buffer inside red blood cells?",
+      "choices": [
+        "plasma proteins",
+        "hemoglobin",
+        "phosphate buffers",
+        "bicarbonate: carbonic acid buffer"
+      ],
+      "answer": 1,
+      "explanation": "Hemoglobin is one of the body's buffer substances and is the most important buffer inside red blood cells.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Acid-Base Balance",
+      "topic_n": 4
+    },
+    {
+      "question": "Which explanation best describes why plasma proteins can function as buffers?",
+      "choices": [
+        "Plasma proteins combine with bicarbonate to make a stronger buffer.",
+        "Plasma proteins are immune to damage from acids.",
+        "Proteins have both positive and negative charges on their surface.",
+        "Proteins are alkaline."
+      ],
+      "answer": 2,
+      "explanation": "Cell and plasma proteins serve as buffers because their molecules carry both positive and negative charges, letting them absorb excess hydrogen or hydroxyl ions.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Acid-Base Balance",
+      "topic_n": 4
+    },
+    {
+      "question": "The buffer that is adjusted to control acid-base balance is ________.",
+      "choices": [
+        "plasma protein",
+        "hemoglobin",
+        "phosphate buffer",
+        "bicarbonate: carbonic acid buffer"
+      ],
+      "answer": 3,
+      "explanation": "The bicarbonate buffer is the primary buffering system of the interstitial fluid, and its components are adjusted by the respiratory and renal systems to control acid-base balance.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Acid-Base Balance",
+      "topic_n": 4
+    },
+    {
+      "question": "Carbonic acid levels are controlled through the ________.",
+      "choices": [
+        "respiratory system",
+        "renal system",
+        "digestive system",
+        "metabolic rate of cells"
+      ],
+      "answer": 0,
+      "explanation": "The respiratory system plays a major role in acid-base homeostasis by removing CO2 from the body, which controls carbonic acid levels.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Acid-Base Balance",
+      "topic_n": 4
+    },
+    {
+      "question": "Bicarbonate ion concentrations in the blood are controlled through the ________.",
+      "choices": [
+        "respiratory system",
+        "renal system",
+        "digestive system",
+        "metabolic rate of cells"
+      ],
+      "answer": 1,
+      "explanation": "The renal system controls blood bicarbonate concentrations by conserving or excreting bicarbonate ions while removing hydrogen ions from the body.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Acid-Base Balance",
+      "topic_n": 4
+    },
+    {
+      "question": "Which reaction is catalyzed by carbonic anhydrase?",
+      "choices": [
+        "HPO₄²⁻ + H⁺ ↔ H₂PO₄⁻",
+        "CO₂ + H₂O ↔ H₂CO₃",
+        "H₂PO₄⁻ + OH⁻ ↔ HPO₄²⁻ + H₂O",
+        "H₂CO₃ ↔ HCO₃⁻ + H⁺"
+      ],
+      "answer": 1,
+      "explanation": "Carbonic anhydrase catalyzes the reversible reaction in which carbon dioxide and water form carbonic acid, the basis of the bicarbonate buffer system.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Acid-Base Balance",
+      "topic_n": 4
+    },
+    {
+      "question": "Which of the following is a cause of metabolic acidosis?",
+      "choices": [
+        "excessive HCl loss",
+        "increased aldosterone",
+        "diarrhea",
+        "prolonged use of diuretics"
+      ],
+      "answer": 2,
+      "explanation": "Metabolic acidosis arises from problems related to bicarbonate levels, and diarrhea causes a loss of bicarbonate from the body that lowers blood pH.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Disorders of Acid-Base Balance",
+      "topic_n": 5
+    },
+    {
+      "question": "Which of the following is a cause of respiratory acidosis?",
+      "choices": [
+        "emphysema",
+        "low blood K+",
+        "increased aldosterone",
+        "increased blood ketones"
+      ],
+      "answer": 0,
+      "explanation": "Respiratory acidosis is caused by problems related to carbonic acid and CO2 levels, such as the impaired ventilation of emphysema that lets CO2 accumulate.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Disorders of Acid-Base Balance",
+      "topic_n": 5
+    },
+    {
+      "question": "At a pH of 7.40, the carbonic acid ratio is ________.",
+      "choices": [
+        "35:1",
+        "4:1",
+        "20:1",
+        "3:1"
+      ],
+      "answer": 2,
+      "explanation": "At the normal blood pH of 7.40, bicarbonate and carbonic acid are present in a 20:1 ratio, the balance the respiratory and renal compensatory mechanisms work to maintain.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Disorders of Acid-Base Balance",
+      "topic_n": 5
+    },
+    {
+      "question": "Which of the following is characterized as metabolic alkalosis?",
+      "choices": [
+        "increased pH, decreased pCO2, decreased HCO3–",
+        "increased pH, increased pCO2, increased HCO3–",
+        "decreased pH, decreased pCO2, decreased HCO3–",
+        "decreased pH, increased pCO2, increased HCO3–"
+      ],
+      "answer": 1,
+      "explanation": "Alkalosis describes blood that is too alkaline (pH above 7.45), and metabolic alkalosis combines a raised pH and raised bicarbonate with a compensatory rise in pCO2.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Review Questions",
+      "topic": "Disorders of Acid-Base Balance",
+      "topic_n": 5
+    },
+    {
+      "question": "Plasma contains more sodium than chloride. How can this be if individual ions of sodium and chloride exactly balance each other out, and plasma is electrically neutral?",
+      "choices": [
+        "Plasma actually carries a slight positive charge because sodium ions outnumber chloride ions.",
+        "Sodium is balanced by all of the plasma anions together, including bicarbonate and the negatively charged plasma proteins, so total positive and negative charges remain equal.",
+        "Each chloride ion carries two negative charges, so fewer chloride ions are needed to balance sodium.",
+        "The excess sodium is electrically neutral because it is bound to albumin in the plasma."
+      ],
+      "answer": 1,
+      "explanation": "Body fluids are neutral in charge because cations and anions are balanced overall, and plasma contains anions besides chloride—notably bicarbonate and negatively charged plasma proteins—that balance the sodium not matched by chloride.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Critical Thinking Questions (converted)",
+      "topic": "Electrolyte Balance",
+      "topic_n": 3
+    },
+    {
+      "question": "How is fluid moved from compartment to compartment?",
+      "choices": [
+        "Fluid moves between compartments by hydrostatic pressure, the force of fluid against a wall, and along osmotic gradients, as water follows differences in solute concentration across semi-permeable membranes.",
+        "Fluid moves between compartments only by active transport, in which ATP-driven pumps carry water against its gradient.",
+        "Fluid moves between compartments only by osmosis, because hydrostatic pressure has no effect across capillary walls.",
+        "Fluid moves between compartments by Brownian motion, the random movement of water molecules."
+      ],
+      "answer": 0,
+      "explanation": "Hydrostatic pressure causes movement of fluid between compartments, and fluid can also move between compartments along an osmotic gradient produced by differences in solute concentration.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Critical Thinking Questions (converted)",
+      "topic": "Body Fluids and Fluid Compartments",
+      "topic_n": 1
+    },
+    {
+      "question": "Describe the effect of ADH on renal collecting tubules.",
+      "choices": [
+        "ADH removes aquaporins from collecting tubule cells, making them impermeable to water so urine output increases.",
+        "ADH increases sodium excretion by the collecting tubules, and water follows the sodium out of the body.",
+        "ADH causes epithelial cells lining the renal collecting tubules to insert aquaporin water channels into their apical membranes, greatly increasing water permeability and water reabsorption into the bloodstream.",
+        "ADH widens the collecting tubules so that urine passes through them more quickly and less water is reabsorbed."
+      ],
+      "answer": 2,
+      "explanation": "ADH causes the epithelial cells that line the renal collecting tubules to move aquaporins to the apical surface, increasing the water permeability of these cells and leading to more reabsorption of water into the bloodstream.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Critical Thinking Questions (converted)",
+      "topic": "Water Balance",
+      "topic_n": 2
+    },
+    {
+      "question": "Why is it important for the amount of water intake to equal the amount of water output?",
+      "choices": [
+        "Because the kidneys cannot adjust the concentration of urine, so any mismatch between intake and output immediately changes blood pH.",
+        "Because any water taken in beyond daily output is permanently stored in bone as a reserve.",
+        "Because water balance determines how much of each electrolyte the digestive tract can absorb.",
+        "Because homeostasis requires balanced intake and output to keep fluid volumes and solute concentrations stable; too little water concentrates the cytosol and impairs cell function, while too much dilutes body fluids and can damage or burst cells."
+      ],
+      "answer": 3,
+      "explanation": "Homeostasis requires that water intake and output be balanced, because if the cytosol becomes too concentrated due to water loss cell functions deteriorate, and if it becomes too dilute cell membranes can be damaged and the cell can burst.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Critical Thinking Questions (converted)",
+      "topic": "Water Balance",
+      "topic_n": 2
+    },
+    {
+      "question": "Explain how the CO2 generated by cells and exhaled in the lungs is carried as bicarbonate in the blood.",
+      "choices": [
+        "CO2 dissolves directly in plasma and is carried unchanged to the lungs, where it diffuses into the alveoli.",
+        "In red blood cells, carbonic anhydrase converts CO2 and water into carbonic acid, which dissociates into hydrogen ions—buffered by hemoglobin—and bicarbonate ions that are transported in the blood; in the lungs the reactions reverse and CO2 is regenerated for exhalation.",
+        "CO2 is converted into bicarbonate by the liver, which releases bicarbonate into the blood for transport to the lungs.",
+        "CO2 binds directly to hemoglobin for transport, and bicarbonate forms only as a waste product in the lungs."
+      ],
+      "answer": 1,
+      "explanation": "Over 90 percent of CO2 is converted into bicarbonate ions through reactions catalyzed by carbonic anhydrase in red blood cells, bicarbonate is transported in the blood, and in the lungs the reactions reverse so CO2 is regenerated and exhaled.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Critical Thinking Questions (converted)",
+      "topic": "Acid-Base Balance",
+      "topic_n": 4
+    },
+    {
+      "question": "How can one have an imbalance in a substance, but not actually have elevated or deficient levels of that substance in the body?",
+      "choices": [
+        "It cannot happen, because an imbalance is by definition an abnormal blood level of the substance.",
+        "Because blood tests measure only total body stores, never the concentration in any single compartment.",
+        "Because a substance can be redistributed between the body's fluid compartments—such as potassium shifting into cells—so its distribution or total amount is abnormal even though its measured blood concentration remains in the normal range.",
+        "Because imbalances affect only the urine, which concentrates substances the blood has already discarded."
+      ],
+      "answer": 2,
+      "explanation": "The chapter describes relative imbalances, such as potassium redistributed into cells when insulin is administered, which lowers blood and interstitial levels without any absolute loss, showing that distribution between compartments—not just blood concentration—defines balance.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Critical Thinking Questions (converted)",
+      "topic": "Electrolyte Balance",
+      "topic_n": 3
+    },
+    {
+      "question": "Describe the conservation of bicarbonate ions in the renal system.",
+      "choices": [
+        "Because tubule cells are not permeable to bicarbonate, hydrogen ions secreted into the filtrate in exchange for sodium combine with filtered bicarbonate to form CO2 and water; the CO2 enters the tubule cell, carbonic acid reforms and dissociates, and the resulting bicarbonate ion passes into the peritubular capillaries and returns to the blood.",
+        "Bicarbonate ions are reabsorbed directly from the filtrate through aquaporin channels in the collecting duct cells.",
+        "Bicarbonate is conserved by storing it in bone and releasing it into the blood whenever blood levels fall.",
+        "The kidneys conserve bicarbonate by excreting it into the urine and generating replacement bicarbonate in the liver."
+      ],
+      "answer": 0,
+      "explanation": "Bicarbonate is conserved rather than reabsorbed: sodium is reabsorbed from the filtrate in exchange for H+, CO2 drives formation of carbonic acid in the tubule cell, and the bicarbonate ion produced passes into the peritubular capillaries and returns to the blood.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Critical Thinking Questions (converted)",
+      "topic": "Acid-Base Balance",
+      "topic_n": 4
+    },
+    {
+      "question": "Describe the control of blood carbonic acid levels through the respiratory system.",
+      "choices": [
+        "The lungs store excess carbonic acid in the alveoli until the kidneys can excrete it.",
+        "Breathing controls carbonic acid by filtering bicarbonate directly out of the blood in the pulmonary capillaries.",
+        "Carbonic acid levels are controlled only by the renal system, which adjusts them by conserving or excreting bicarbonate.",
+        "Chemoreceptors that primarily use CO2 as a signal detect rising CO2 and falling pH and signal the respiratory center to increase the rate and depth of breathing, so more CO2 is exhaled, blood carbonic acid levels fall, and pH rises back toward normal."
+      ],
+      "answer": 3,
+      "explanation": "The body regulates the respiratory rate using chemoreceptors that primarily use CO2 as a signal, and increasing respiration exhales more CO2, which reduces blood levels of carbonic acid and adjusts pH upward toward normal.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Critical Thinking Questions (converted)",
+      "topic": "Acid-Base Balance",
+      "topic_n": 4
+    },
+    {
+      "question": "Case Study: Brooks is a 64-year-old admitted to the emergency room for asthma. Their laboratory results are as follows: pH 7.31, pCO2 higher than normal, and total HCO3– also higher than normal. Classify their acid-base balance as acidosis or alkalosis, and as metabolic or respiratory. Is there evidence of compensation? Propose the mechanism by which asthma contributed to the lab results seen.",
+      "choices": [
+        "Metabolic acidosis with respiratory compensation: asthma triggered excess acid production, and the low pH reflects bicarbonate consumed in buffering it.",
+        "Respiratory acidosis with compensation: asthma obstructed the airways and impaired ventilation, so CO2 was retained, carbonic acid rose, and pH fell; the elevated bicarbonate shows the kidneys compensating by conserving bicarbonate.",
+        "Respiratory alkalosis without compensation: asthma caused hyperventilation that drove off CO2 and raised the pH.",
+        "Metabolic alkalosis with compensation: asthma raised bicarbonate levels, and the elevated pCO2 is the lungs compensating by retaining CO2."
+      ],
+      "answer": 1,
+      "explanation": "Respiratory acidosis is caused by problems related to carbonic acid and CO2 levels, such as impaired ventilation, and the raised bicarbonate alongside the low pH shows renal compensation conserving bicarbonate.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Critical Thinking Questions (converted)",
+      "topic": "Disorders of Acid-Base Balance",
+      "topic_n": 5
+    },
+    {
+      "question": "Case Study: Kim is a 38-year-old woman admitted to the hospital for bulimia. Her laboratory results are as follows: pH 7.48, pCO2 in the normal range, and total HCO3– higher than normal. Classify her acid-base balance as acidosis or alkalosis, and as metabolic or respiratory. Is there evidence of compensation? Propose the mechanism by which bulimia contributed to the lab results seen.",
+      "choices": [
+        "Respiratory alkalosis with metabolic compensation: vomiting made her breathe faster, driving off CO2 and raising the pH.",
+        "Metabolic acidosis without compensation: repeated vomiting caused a loss of bicarbonate that lowered the pH.",
+        "Metabolic alkalosis without evident compensation: repeated vomiting lost hydrochloric acid from the stomach, leaving excess bicarbonate that raised the pH, while the normal pCO2 shows respiratory compensation has not occurred.",
+        "Respiratory acidosis with compensation: vomiting depressed her breathing, retaining CO2 and raising bicarbonate."
+      ],
+      "answer": 2,
+      "explanation": "Alkalosis describes blood that is too alkaline (pH above 7.45) and metabolic alkalosis combines a raised pH and raised bicarbonate; loss of stomach acid through vomiting raises bicarbonate, and a normal pCO2 indicates the respiratory system has not compensated.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 26 — Critical Thinking Questions (converted)",
+      "topic": "Disorders of Acid-Base Balance",
+      "topic_n": 5
+    }
+  ]
 }

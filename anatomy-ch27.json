@@ -1,3 +1,354 @@
 {
- "questions": []
+ "questions": [
+  {
+   "question": "What are male gametes called?",
+   "choices": [
+    "ova",
+    "sperm",
+    "testes",
+    "testosterone"
+   ],
+   "answer": 1,
+   "explanation": "Gametes are the reproductive cells that combine to form offspring, and the male gametes are called sperm.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Anatomy and Physiology of the Testicular Reproductive System",
+   "topic_n": 1
+  },
+  {
+   "question": "Leydig cells ________.",
+   "choices": [
+    "secrete testosterone",
+    "activate the sperm flagellum",
+    "support spermatogenesis",
+    "secrete seminal fluid"
+   ],
+   "answer": 0,
+   "explanation": "Leydig cells produce testosterone, the hormone that regulates and maintains the sex organs and sex drive.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Anatomy and Physiology of the Testicular Reproductive System",
+   "topic_n": 1
+  },
+  {
+   "question": "Which hypothalamic hormone contributes to the regulation of the male reproductive system?",
+   "choices": [
+    "luteinizing hormone",
+    "gonadotropin-releasing hormone",
+    "follicle-stimulating hormone",
+    "androgens"
+   ],
+   "answer": 1,
+   "explanation": "The hypothalamus releases gonadotropin-releasing hormone, which drives the interplay between the testes and the endocrine system that controls testosterone production with a negative feedback loop.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Anatomy and Physiology of the Testicular Reproductive System",
+   "topic_n": 1
+  },
+  {
+   "question": "What is the function of the epididymis?",
+   "choices": [
+    "sperm maturation and storage",
+    "produces the bulk of seminal fluid",
+    "provides nitric oxide needed for erections",
+    "spermatogenesis"
+   ],
+   "answer": 0,
+   "explanation": "Upon release from the seminiferous tubules, sperm are moved to the epididymis where they continue to mature and are stored.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Anatomy and Physiology of the Testicular Reproductive System",
+   "topic_n": 1
+  },
+  {
+   "question": "Spermatogenesis takes place in the ________.",
+   "choices": [
+    "prostate gland",
+    "glans penis",
+    "seminiferous tubules",
+    "ejaculatory duct"
+   ],
+   "answer": 2,
+   "explanation": "Spermatogenesis, the production of sperm, occurs within the seminiferous tubules that make up most of the testis.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Anatomy and Physiology of the Testicular Reproductive System",
+   "topic_n": 1
+  },
+  {
+   "question": "What are the female gonads called?",
+   "choices": [
+    "oocytes",
+    "ova",
+    "oviducts",
+    "ovaries"
+   ],
+   "answer": 3,
+   "explanation": "Organs called gonads produce the gametes, and the ovaries are the female gonads, producing oocytes in a process called oogenesis.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Anatomy and Physiology of the Ovarian Reproductive System",
+   "topic_n": 2
+  },
+  {
+   "question": "When do the oogonia undergo mitosis?",
+   "choices": [
+    "before birth",
+    "at puberty",
+    "at the beginning of each menstrual cycle",
+    "during fertilization"
+   ],
+   "answer": 0,
+   "explanation": "Oogonia divide by mitosis during fetal development, so their mitotic divisions are completed before birth.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Anatomy and Physiology of the Ovarian Reproductive System",
+   "topic_n": 2
+  },
+  {
+   "question": "From what structure does the corpus luteum originate?",
+   "choices": [
+    "uterine corpus",
+    "dominant follicle",
+    "fallopian tube",
+    "corpus albicans"
+   ],
+   "answer": 1,
+   "explanation": "Following ovulation, the granulosa cells of the empty dominant follicle luteinize and transform into the progesterone-producing corpus luteum.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Anatomy and Physiology of the Ovarian Reproductive System",
+   "topic_n": 2
+  },
+  {
+   "question": "Where does fertilization of the egg by the sperm typically occur?",
+   "choices": [
+    "vagina",
+    "uterus",
+    "uterine tube",
+    "ovary"
+   ],
+   "answer": 2,
+   "explanation": "The ovulated oocyte is transported through the uterine tube toward the uterus, and fertilization occurs within the uterine tube.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Anatomy and Physiology of the Ovarian Reproductive System",
+   "topic_n": 2
+  },
+  {
+   "question": "Why do estrogen levels fall after menopause?",
+   "choices": [
+    "The ovaries degrade.",
+    "There are no follicles left to produce estrogen.",
+    "The pituitary secretes a menopause-specific hormone.",
+    "The cells of the endometrium degenerate."
+   ],
+   "answer": 1,
+   "explanation": "Estrogens are produced by the granulosa and theca cells of the growing follicles, so when no follicles remain after menopause, estrogen production falls.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Anatomy and Physiology of the Ovarian Reproductive System",
+   "topic_n": 2
+  },
+  {
+   "question": "The vulva includes the ________.",
+   "choices": [
+    "lactiferous duct, rugae, and hymen",
+    "lactiferous duct, endometrium, and bulbourethral glands",
+    "mons pubis, endometrium, and hymen",
+    "mons pubis, labia majora, and Bartholin’s glands"
+   ],
+   "answer": 3,
+   "explanation": "The external female genitalia are collectively called the vulva, which includes the mons pubis, labia majora, and Bartholin’s glands.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Anatomy and Physiology of the Ovarian Reproductive System",
+   "topic_n": 2
+  },
+  {
+   "question": "What controls whether an embryo will develop testes or ovaries?",
+   "choices": [
+    "pituitary gland",
+    "hypothalamus",
+    "Y chromosome",
+    "presence or absence of estrogen"
+   ],
+   "answer": 2,
+   "explanation": "A gene on the Y chromosome called SRY is critical in stimulating a cascade of events that simultaneously stimulate testis development and repress the development of female structures.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Development of the Male and Female Reproductive Systems",
+   "topic_n": 3
+  },
+  {
+   "question": "Without SRY expression, an embryo will develop ________.",
+   "choices": [
+    "male reproductive structures",
+    "female reproductive structures",
+    "no reproductive structures",
+    "male reproductive structures 50 percent of the time and female reproductive structures 50 percent of the time"
+   ],
+   "answer": 1,
+   "explanation": "Without SRY expression, testis development is not stimulated and testosterone is not produced, so female sexual organs will develop.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Development of the Male and Female Reproductive Systems",
+   "topic_n": 3
+  },
+  {
+   "question": "The timing of puberty can be influenced by which of the following?",
+   "choices": [
+    "genes",
+    "stress",
+    "amount of body fat",
+    "all of the above"
+   ],
+   "answer": 3,
+   "explanation": "The timing of puberty can be influenced by genetic factors, stress, and the amount of body fat.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Review Questions",
+   "topic": "Development of the Male and Female Reproductive Systems",
+   "topic_n": 3
+  },
+  {
+   "question": "Briefly explain why mature gametes carry only one set of chromosomes.",
+   "choices": [
+    "Because gametes are produced by mitosis, which naturally yields cells with a single set of chromosomes",
+    "Meiosis halves the chromosome number, so when two gametes fuse at fertilization the normal two-set (diploid) number is restored instead of doubled",
+    "So that the offspring inherits its full set of chromosomes from only one parent",
+    "Because the second set of chromosomes is discarded as polar bodies in both males and females"
+   ],
+   "answer": 1,
+   "explanation": "Spermatogenesis and oogenesis use the two divisions of meiosis to produce haploid gametes, so fertilization restores the diploid chromosome number.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Critical Thinking Questions (converted)",
+   "topic": "Anatomy and Physiology of the Testicular Reproductive System",
+   "topic_n": 1
+  },
+  {
+   "question": "What special features are evident in sperm cells but not in somatic cells, and how do these specializations function?",
+   "choices": [
+    "A large nutrient-filled cytoplasm, several nuclei, and cilia that sweep it through the tract",
+    "An acrosome that secretes testosterone, a midpiece that stores fructose, and a tail used to anchor the cell in the epididymis",
+    "A streamlined head holding the haploid nucleus and capped by an enzyme-filled acrosome for penetrating the oocyte, a midpiece packed with mitochondria to power movement, and a flagellum that propels the cell",
+    "A thick cell wall for protection, extra chromosome sets for genetic diversity, and lysosomes that digest the oocyte's outer layer"
+   ],
+   "answer": 2,
+   "explanation": "During spermiogenesis, spermatids are transformed into streamlined spermatozoa whose acrosome, mitochondria-rich midpiece, and flagellum are specialized for reaching and penetrating the oocyte.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Critical Thinking Questions (converted)",
+   "topic": "Anatomy and Physiology of the Testicular Reproductive System",
+   "topic_n": 1
+  },
+  {
+   "question": "What do each of the three male accessory glands contribute to the semen?",
+   "choices": [
+    "The seminal vesicles contribute fructose and proteins; the prostate adds secretions that help sperm travel through the urethra and into the female reproductive tract; the bulbourethral glands secrete fluid that protects sperm and cleanses and lubricates the penile urethra",
+    "The prostate contributes fructose and proteins; the bulbourethral glands produce the bulk of the semen; the seminal vesicles cleanse and lubricate the penile urethra",
+    "The bulbourethral glands contribute fructose; the seminal vesicles add the enzymes that mature sperm; the prostate produces the mucus that protects sperm in the urethra",
+    "All three glands contribute the same mixture of fructose, proteins, and lubricating mucus in equal proportions"
+   ],
+   "answer": 0,
+   "explanation": "The chapter review assigns fructose and proteins to the seminal vesicles, travel-aiding secretions to the prostate, and sperm-protecting, urethra-lubricating secretions to the bulbourethral glands.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Critical Thinking Questions (converted)",
+   "topic": "Anatomy and Physiology of the Testicular Reproductive System",
+   "topic_n": 1
+  },
+  {
+   "question": "Describe how penile erection occurs.",
+   "choices": [
+    "Testosterone released during arousal causes the erectile tissue to contract and trap blood in the penis",
+    "Sympathetic stimulation constricts the penile veins while skeletal muscles pump blood into the corpus spongiosum",
+    "Ejaculatory pressure forces semen backward into the corpora cavernosa, stiffening the penis",
+    "Sexual arousal activates parasympathetic signaling and nitric oxide release, dilating the penile arteries so the corpora cavernosa and corpus spongiosum fill with blood and the penis becomes erect"
+   ],
+   "answer": 3,
+   "explanation": "The chapter states that the columns of erectile tissue—the corpora cavernosa and corpus spongiosum—fill with blood when sexual arousal activates vasodilatation in the blood vessels of the penis.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Critical Thinking Questions (converted)",
+   "topic": "Anatomy and Physiology of the Testicular Reproductive System",
+   "topic_n": 1
+  },
+  {
+   "question": "While anabolic steroids (synthetic testosterone) bulk up muscles, they can also affect testosterone production in the testis. Using what you know about negative feedback, describe what would happen to testosterone production in the testis if a male takes large amounts of synthetic testosterone.",
+   "choices": [
+    "The testes would increase their own testosterone production to match the added hormone, raising total levels still further",
+    "The high hormone level strengthens negative feedback on the hypothalamus and pituitary, reducing GnRH, LH, and FSH release, so the testes cut back their own testosterone production",
+    "Positive feedback would raise LH secretion, stimulating the Leydig cells to produce even more testosterone",
+    "The synthetic hormone bypasses the feedback loop entirely, so testicular testosterone production would be unchanged"
+   ],
+   "answer": 1,
+   "explanation": "Testosterone production is controlled by a negative feedback loop between the testes and the endocrine system, so abundant exogenous testosterone suppresses the gonadotropin signals that drive the testes.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Critical Thinking Questions (converted)",
+   "topic": "Anatomy and Physiology of the Testicular Reproductive System",
+   "topic_n": 1
+  },
+  {
+   "question": "Follow the path of ejaculated sperm from the vagina to the oocyte. Include all structures of the female reproductive tract that the sperm must travel through to reach the egg.",
+   "choices": [
+    "Vagina, then uterus, then ovary, and finally into the uterine tube where the oocyte waits",
+    "Vagina, then cervix, then uterine tube, and finally into the uterus where fertilization occurs",
+    "Vagina, then through the cervix into the uterus, and then into the uterine tube, where the oocyte is typically fertilized",
+    "Vagina, then directly into the uterine tube through the cervix, bypassing the uterus entirely"
+   ],
+   "answer": 2,
+   "explanation": "The vagina is the pathway into the uterus, sperm pass through the cervix and uterus to reach the uterine tube, and fertilization occurs within the uterine tube.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Critical Thinking Questions (converted)",
+   "topic": "Anatomy and Physiology of the Ovarian Reproductive System",
+   "topic_n": 2
+  },
+  {
+   "question": "Identify some differences between meiosis in males and females.",
+   "choices": [
+    "In males it begins at puberty, continues throughout life, and produces four sperm from each primary spermatocyte; in females it begins before birth, arrests for years, produces one ovum plus polar bodies, and is completed only if a sperm penetrates the oocyte",
+    "In females it is continuous from puberty and yields four ova per primary oocyte; in males it begins before birth and yields a single sperm per spermatocyte",
+    "In males meiosis is completed only after fertilization; in females it finishes entirely before birth",
+    "There are no significant differences; both sexes produce four equal gametes continuously from puberty onward"
+   ],
+   "answer": 0,
+   "explanation": "The chapter contrasts continuous spermatogenesis, which yields haploid spermatids that become sperm, with oogenesis, in which meiosis is completed only in an oocyte that has been penetrated by a sperm.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Critical Thinking Questions (converted)",
+   "topic": "Anatomy and Physiology of the Ovarian Reproductive System",
+   "topic_n": 2
+  },
+  {
+   "question": "Explain the hormonal regulation of the phases of the menstrual cycle.",
+   "choices": [
+    "Progesterone from growing follicles rebuilds the endometrium, an FSH surge triggers ovulation, and estrogen from the corpus luteum then maintains the lining",
+    "The cycle is driven entirely by testosterone, which rises to trigger ovulation and falls to trigger menses",
+    "Constant high estrogen and progesterone throughout the cycle keep the endometrium growing steadily, and menses occurs when LH peaks",
+    "Falling estrogen and progesterone at the end of a cycle trigger menses; FSH-stimulated follicles then secrete estrogen that rebuilds the endometrium; the LH surge triggers ovulation; and progesterone from the corpus luteum maintains the lining until it degrades and progesterone falls again"
+   ],
+   "answer": 3,
+   "explanation": "The chapter describes estrogen from growing follicles thickening the endometrium, the LH surge inducing ovulation, and the decline in progesterone after the corpus luteum degrades causing the endometrium to slough off as menses.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Critical Thinking Questions (converted)",
+   "topic": "Anatomy and Physiology of the Ovarian Reproductive System",
+   "topic_n": 2
+  },
+  {
+   "question": "Endometriosis is a disease characterized by the presence of endometrial-like tissue found outside the uterus—in the uterine tubes, on the ovaries, or even in the pelvic cavity. Offer a hypothesis as to why endometriosis increases a woman’s risk of infertility.",
+   "choices": [
+    "The ectopic tissue secretes testosterone, which suppresses ovulation in the ovaries",
+    "Endometrial tissue growing in the uterine tubes and on the ovaries can scar, block, or distort the tubes and interfere with oocyte pickup and transport, so sperm and oocyte are less likely to meet in the tube where fertilization occurs",
+    "The ectopic tissue destroys all ovarian follicles before puberty, leaving no oocytes to ovulate",
+    "It blocks estrogen production by the pituitary, so the endometrium never thickens enough for a cycle to begin"
+   ],
+   "answer": 1,
+   "explanation": "Because the ovulated oocyte must be picked up by the infundibulum and transported through the uterine tube where fertilization occurs, scarring or blockage of the tubes by ectopic endometrial tissue would impede the meeting of sperm and oocyte. (Derived hypothesis.)",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Critical Thinking Questions (converted)",
+   "topic": "Anatomy and Physiology of the Ovarian Reproductive System",
+   "topic_n": 2
+  },
+  {
+   "question": "Identify the changes in sensitivity that occur in the hypothalamus, pituitary, and gonads as a person approaches puberty. Explain how these changes lead to the increases of sex steroid hormone secretions that drive many pubertal changes.",
+   "choices": [
+    "The hypothalamus and pituitary become more sensitive to negative feedback, while the gonads become less sensitive to FSH and LH, gradually raising sex steroid levels",
+    "Sensitivity does not change; puberty begins simply because the gonads suddenly start producing sex steroids on their own",
+    "The hypothalamus and pituitary become less sensitive to negative feedback from sex steroids, while the gonads become more sensitive to FSH and LH stimulation, so gonadotropin release rises and the gonads secrete more estrogen or testosterone",
+    "The gonads become less sensitive to negative feedback from the pituitary, which forces the hypothalamus to stop releasing GnRH"
+   ],
+   "answer": 2,
+   "explanation": "The chapter states that puberty is initiated by a decrease in sensitivity to negative feedback in the hypothalamus and pituitary gland and an increase in sensitivity of the gonads to FSH and LH stimulation, leading to increases in estrogen or testosterone.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Critical Thinking Questions (converted)",
+   "topic": "Development of the Male and Female Reproductive Systems",
+   "topic_n": 3
+  },
+  {
+   "question": "Explain how the internal female and male reproductive structures develop from two different duct systems.",
+   "choices": [
+    "Both duct systems are present early on; if testes develop, testosterone sustains the Wolffian ducts, which become the male internal structures, while the Müllerian ducts degrade; without testosterone, the Wolffian ducts degrade and the Müllerian ducts develop into the female internal structures",
+    "Males develop their internal structures from the Müllerian ducts and females from the Wolffian ducts, with estrogen deciding which system survives",
+    "Only one duct system exists in each embryo, determined by the SRY gene before the ducts form",
+    "Both duct systems always develop fully, and the internal structures of both sexes are present in every adult"
+   ],
+   "answer": 0,
+   "explanation": "The chapter states that the tissue forming the internal reproductive structures stems from ducts that develop into only male (Wolffian) or female (Müllerian) structures, and that one system must develop properly while the other degrades.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 27 — Critical Thinking Questions (converted)",
+   "topic": "Development of the Male and Female Reproductive Systems",
+   "topic_n": 3
+  }
+ ]
 }

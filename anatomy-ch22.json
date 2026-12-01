@@ -1,3 +1,676 @@
 {
- "questions": []
+  "questions": [
+    {
+      "question": "Which of the following anatomical structures is not part of the conducting zone?",
+      "choices": [
+        "pharynx",
+        "nasal cavity",
+        "alveoli",
+        "bronchi"
+      ],
+      "answer": 2,
+      "explanation": "The conducting zone consists of the structures that provide passageways for air, such as the nasal cavity, pharynx, trachea, and bronchi, whereas the alveoli belong to the respiratory zone where gas exchange occurs.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Organs and Structures of the Respiratory System",
+      "topic_n": 1
+    },
+    {
+      "question": "What is the function of the conchae in the nasal cavity?",
+      "choices": [
+        "increase surface area",
+        "exchange gases",
+        "maintain surface tension",
+        "maintain air pressure"
+      ],
+      "answer": 0,
+      "explanation": "The nasal passages contain the conchae and meatuses that expand the surface area of the cavity, which helps to warm and humidify incoming air while removing debris and pathogens.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Organs and Structures of the Respiratory System",
+      "topic_n": 1
+    },
+    {
+      "question": "The fauces connects which of the following structures to the oropharynx?",
+      "choices": [
+        "nasopharynx",
+        "laryngopharynx",
+        "nasal cavity",
+        "oral cavity"
+      ],
+      "answer": 3,
+      "explanation": "The oropharynx borders the nasopharynx and the oral cavity, and the fauces is the opening at the connection between the oral cavity and the oropharynx.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Organs and Structures of the Respiratory System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following are structural features of the trachea?",
+      "choices": [
+        "C-shaped cartilage",
+        "smooth muscle fibers",
+        "cilia",
+        "all of the above"
+      ],
+      "answer": 3,
+      "explanation": "The trachea combines stacked, C-shaped pieces of hyaline cartilage with the smooth muscle of the trachealis, and it is lined with pseudostratified ciliated columnar epithelium whose cilia move mucus toward the throat.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Organs and Structures of the Respiratory System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following structures is the most distal (or last) component of the bronchial tree?",
+      "choices": [
+        "alveoli",
+        "bronchi",
+        "terminal bronchioles",
+        "respiratory bronchioles"
+      ],
+      "answer": 3,
+      "explanation": "The respiratory zone begins where the terminal bronchioles join a respiratory bronchiole, the smallest type of bronchiole, making the respiratory bronchioles the most distal branches of the bronchial tree before the alveolar ducts.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Organs and Structures of the Respiratory System",
+      "topic_n": 1
+    },
+    {
+      "question": "What is the role of alveolar macrophages?",
+      "choices": [
+        "to secrete pulmonary surfactant",
+        "to secrete antimicrobial proteins",
+        "to remove pathogens and debris",
+        "to facilitate gas exchange"
+      ],
+      "answer": 2,
+      "explanation": "The alveolar macrophage is a phagocytic cell of the immune system that roams the alveolar wall and removes debris and pathogens that have reached the alveoli.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Organs and Structures of the Respiratory System",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following structures separates the lung into lobes?",
+      "choices": [
+        "mediastinum",
+        "fissure",
+        "root",
+        "pleura"
+      ],
+      "answer": 1,
+      "explanation": "The lungs are paired and separated into lobes — the left lung consists of two lobes and the right lung three — and the fissures are the grooves that separate these lobes from one another.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "The Lungs",
+      "topic_n": 2
+    },
+    {
+      "question": "A section of the lung that receives its own tertiary bronchus is called the ________.",
+      "choices": [
+        "bronchopulmonary segment",
+        "pulmonary lobule",
+        "interpulmonary segment",
+        "respiratory segment"
+      ],
+      "answer": 0,
+      "explanation": "Each tertiary (segmental) bronchus supplies a discrete section of the lung called a bronchopulmonary segment.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "The Lungs",
+      "topic_n": 2
+    },
+    {
+      "question": "The ________ circulation picks up oxygen for cellular use and drops off carbon dioxide for removal from the body.",
+      "choices": [
+        "pulmonary",
+        "interlobular",
+        "respiratory",
+        "bronchial"
+      ],
+      "answer": 0,
+      "explanation": "The function of the pulmonary circulation is to aid in gas exchange: the pulmonary artery provides deoxygenated blood to the capillaries that form respiratory membranes with the alveoli, and the pulmonary veins return newly oxygenated blood to the heart.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "The Lungs",
+      "topic_n": 2
+    },
+    {
+      "question": "The pleura that surrounds the lungs consists of two layers, the ________.",
+      "choices": [
+        "visceral and parietal pleurae.",
+        "mediastinum and parietal pleurae.",
+        "visceral and mediastinum pleurae.",
+        "none of the above"
+      ],
+      "answer": 0,
+      "explanation": "The lungs are enclosed by the pleura, a membrane that is composed of visceral and parietal pleural layers, and the space between these two layers is called the pleural cavity.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "The Lungs",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following processes does atmospheric pressure play a role in?",
+      "choices": [
+        "pulmonary ventilation",
+        "production of pulmonary surfactant",
+        "resistance",
+        "surface tension"
+      ],
+      "answer": 0,
+      "explanation": "Pulmonary ventilation is the process of breathing, which is driven by pressure differences between the lungs and the atmosphere.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "The Process of Breathing",
+      "topic_n": 3
+    },
+    {
+      "question": "A decrease in volume leads to a(n) ________ pressure.",
+      "choices": [
+        "decrease in",
+        "equalization of",
+        "increase in",
+        "zero"
+      ],
+      "answer": 2,
+      "explanation": "Boyle's law describes the relationship between volume and pressure: the same quantity of gas in a smaller volume results in gas molecules crowding together, producing increased pressure.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "The Process of Breathing",
+      "topic_n": 3
+    },
+    {
+      "question": "The pressure difference between the intra-alveolar and intrapleural pressures is called ________.",
+      "choices": [
+        "atmospheric pressure",
+        "pulmonary pressure",
+        "negative pressure",
+        "transpulmonary pressure"
+      ],
+      "answer": 3,
+      "explanation": "The force exerted by gases within the alveoli is intra-alveolar pressure and the force in the pleural cavity is intrapleural pressure; the difference between them is called transpulmonary pressure.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "The Process of Breathing",
+      "topic_n": 3
+    },
+    {
+      "question": "Gas flow decreases as ________ increases.",
+      "choices": [
+        "resistance",
+        "pressure",
+        "airway diameter",
+        "friction"
+      ],
+      "answer": 0,
+      "explanation": "Resistance is created by inelastic surfaces and by the diameter of the airways, and resistance reduces the flow of gases.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "The Process of Breathing",
+      "topic_n": 3
+    },
+    {
+      "question": "Contraction of the external intercostal muscles causes which of the following to occur?",
+      "choices": [
+        "The diaphragm moves downward.",
+        "The rib cage is compressed.",
+        "The thoracic cavity volume decreases.",
+        "The ribs and sternum move upward."
+      ],
+      "answer": 3,
+      "explanation": "During inspiration, the diaphragm and external intercostal muscles contract, causing the rib cage to expand and move outward and expanding the thoracic cavity and lung volume.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "The Process of Breathing",
+      "topic_n": 3
+    },
+    {
+      "question": "Which of the following prevents the alveoli from collapsing?",
+      "choices": [
+        "residual volume",
+        "tidal volume",
+        "expiratory reserve volume",
+        "inspiratory reserve volume"
+      ],
+      "answer": 0,
+      "explanation": "Residual volume is the amount of air that is left in the lungs after expelling the expiratory reserve volume, and the air remaining in the lungs keeps the alveoli open rather than collapsing.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "The Process of Breathing",
+      "topic_n": 3
+    },
+    {
+      "question": "Gas moves from an area of ________ partial pressure to an area of ________ partial pressure.",
+      "choices": [
+        "low; high",
+        "low; low",
+        "high; high",
+        "high; low"
+      ],
+      "answer": 3,
+      "explanation": "Gas molecules move down a pressure gradient; in other words, gas moves from a region of high pressure to a region of low pressure.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Gas Exchange",
+      "topic_n": 4
+    },
+    {
+      "question": "When ventilation is not sufficient, which of the following occurs?",
+      "choices": [
+        "The capillary constricts.",
+        "The capillary dilates.",
+        "The partial pressure of oxygen in the affected alveolus increases.",
+        "The bronchioles dilate."
+      ],
+      "answer": 0,
+      "explanation": "If ventilation is insufficient and the partial pressure of oxygen drops in the alveolar air, the capillary is constricted and blood flow is redirected to alveoli with sufficient ventilation.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Gas Exchange",
+      "topic_n": 4
+    },
+    {
+      "question": "Gas exchange that occurs at the level of the tissues is called ________.",
+      "choices": [
+        "external respiration",
+        "interpulmonary respiration",
+        "internal respiration",
+        "pulmonary ventilation"
+      ],
+      "answer": 2,
+      "explanation": "External respiration refers to gas exchange that occurs in the alveoli, whereas internal respiration refers to gas exchange that occurs in the tissue.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Gas Exchange",
+      "topic_n": 4
+    },
+    {
+      "question": "The partial pressure of carbon dioxide is 45 mm Hg in the blood and 40 mm Hg in the alveoli. What happens to the carbon dioxide?",
+      "choices": [
+        "It diffuses into the blood.",
+        "It diffuses into the alveoli.",
+        "The gradient is too small for carbon dioxide to diffuse.",
+        "It decomposes into carbon and oxygen."
+      ],
+      "answer": 1,
+      "explanation": "The partial pressure of carbon dioxide is high in the pulmonary capillaries and low in the alveoli, so carbon dioxide diffuses across the respiratory membrane from the blood into the alveoli.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Gas Exchange",
+      "topic_n": 4
+    },
+    {
+      "question": "Oxyhemoglobin forms by a chemical reaction between which of the following?",
+      "choices": [
+        "hemoglobin and carbon dioxide",
+        "carbonic anhydrase and carbon dioxide",
+        "hemoglobin and oxygen",
+        "carbonic anhydrase and oxygen"
+      ],
+      "answer": 2,
+      "explanation": "Hemoglobin's heme binds oxygen so that each hemoglobin molecule can bind up to four oxygen molecules, and hemoglobin bound to oxygen is oxyhemoglobin.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Transport of Gases",
+      "topic_n": 5
+    },
+    {
+      "question": "Which of the following factors play a role in the oxygen–hemoglobin saturation/dissociation curve?",
+      "choices": [
+        "temperature",
+        "pH",
+        "BPG",
+        "all of the above"
+      ],
+      "answer": 3,
+      "explanation": "Other factors such as temperature, pH, the partial pressure of carbon dioxide, and the concentration of 2,3-bisphosphoglycerate (BPG) can enhance or inhibit the binding of hemoglobin and oxygen.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Transport of Gases",
+      "topic_n": 5
+    },
+    {
+      "question": "Which of the following occurs during the chloride shift?",
+      "choices": [
+        "Chloride is removed from the erythrocyte.",
+        "Chloride is exchanged for bicarbonate.",
+        "Bicarbonate is removed from the erythrocyte.",
+        "Bicarbonate is removed from the blood."
+      ],
+      "answer": 1,
+      "explanation": "As bicarbonate builds up in erythrocytes, it is moved across the membrane into the plasma in exchange for chloride ions by a mechanism called the chloride shift.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Transport of Gases",
+      "topic_n": 5
+    },
+    {
+      "question": "A low partial pressure of oxygen promotes hemoglobin binding to carbon dioxide. This is an example of the ________.",
+      "choices": [
+        "Haldane effect",
+        "Bohr effect",
+        "Dalton’s law",
+        "Henry’s law"
+      ],
+      "answer": 0,
+      "explanation": "The less saturated hemoglobin is and the lower the partial pressure of oxygen in the blood is, the more readily hemoglobin binds to carbon dioxide, which is an example of the Haldane effect.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Transport of Gases",
+      "topic_n": 5
+    },
+    {
+      "question": "Increased ventilation that results in an increase in blood pH is called ________.",
+      "choices": [
+        "hyperventilation",
+        "hyperpnea",
+        "acclimatization",
+        "apnea"
+      ],
+      "answer": 0,
+      "explanation": "Ventilation is controlled by the respiratory centers of the brain in response to chemical and pH changes in the blood, and ventilation increased beyond the body's needs blows off carbon dioxide, which raises blood pH — hyperventilation.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Modifications in Respiratory Functions",
+      "topic_n": 6
+    },
+    {
+      "question": "Exercise can trigger symptoms of AMS due to which of the following?",
+      "choices": [
+        "low partial pressure of oxygen",
+        "low atmospheric pressure",
+        "abnormal neural signals",
+        "small venous reserve of oxygen"
+      ],
+      "answer": 0,
+      "explanation": "Acute exposure to a high altitude, particularly during physical exertion, results in low blood and tissue levels of oxygen caused by a low partial pressure of oxygen in the air, leading to acute mountain sickness (AMS).",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Modifications in Respiratory Functions",
+      "topic_n": 6
+    },
+    {
+      "question": "Which of the following stimulates the production of erythrocytes?",
+      "choices": [
+        "AMS",
+        "high blood levels of carbon dioxide",
+        "low atmospheric pressure",
+        "erythropoietin"
+      ],
+      "answer": 3,
+      "explanation": "During acclimatization, the low tissue levels of oxygen cause the kidneys to produce greater amounts of the hormone erythropoietin, which stimulates the production of erythrocytes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Modifications in Respiratory Functions",
+      "topic_n": 6
+    },
+    {
+      "question": "The olfactory pits form from which of the following?",
+      "choices": [
+        "mesoderm",
+        "cartilage",
+        "ectoderm",
+        "endoderm"
+      ],
+      "answer": 2,
+      "explanation": "Ectodermal tissue in the anterior portion of the head region invaginates posteriorly, forming olfactory pits, which ultimately fuse with endodermal tissue of the early pharynx.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Embryonic Development of the Respiratory System",
+      "topic_n": 7
+    },
+    {
+      "question": "A full complement of mature alveoli are present by ________.",
+      "choices": [
+        "early childhood, around 8 years of age",
+        "birth",
+        "37 weeks",
+        "16 weeks"
+      ],
+      "answer": 0,
+      "explanation": "Beginning at about week 36 and lasting into childhood, alveolar precursors mature to become fully functional alveoli, and development of the respiratory system continues into childhood until a full complement of mature alveoli is present around 8 years of age.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Embryonic Development of the Respiratory System",
+      "topic_n": 7
+    },
+    {
+      "question": "If a baby is born prematurely before type II cells produce sufficient pulmonary surfactant, which of the following might you expect?",
+      "choices": [
+        "difficulty expressing fluid",
+        "difficulty inflating the lungs",
+        "difficulty with pulmonary capillary flow",
+        "no difficulty as type I cells can provide enough surfactant for normal breathing"
+      ],
+      "answer": 1,
+      "explanation": "Type II pulmonary cells produce surfactant, a substance that reduces the surface tension of the alveoli so they do not collapse; without sufficient surfactant, inflating the lungs is difficult.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Embryonic Development of the Respiratory System",
+      "topic_n": 7
+    },
+    {
+      "question": "When do fetal breathing movements begin?",
+      "choices": [
+        "around week 20",
+        "around week 37",
+        "around week 16",
+        "after birth"
+      ],
+      "answer": 0,
+      "explanation": "Fetal breathing movements begin around week 20 or 21, and occur when contractions of the respiratory muscles cause the fetus to inhale and exhale amniotic fluid.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Embryonic Development of the Respiratory System",
+      "topic_n": 7
+    },
+    {
+      "question": "What happens to the fluid that remains in the lungs after birth?",
+      "choices": [
+        "It reduces the surface tension of the alveoli.",
+        "It is expelled shortly after birth.",
+        "It is absorbed shortly after birth.",
+        "It lubricates the pleurae."
+      ],
+      "answer": 2,
+      "explanation": "At birth, compression of the thoracic cavity forces much of the fluid in the lungs to be expelled, and the fluid that remains in the lungs is absorbed shortly after birth.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Review Questions",
+      "topic": "Embryonic Development of the Respiratory System",
+      "topic_n": 7
+    },
+    {
+      "question": "Describe the three regions of the pharynx and their functions.",
+      "choices": [
+        "The nasopharynx passes both air and food; the oropharynx passes air only; and the laryngopharynx passes food only, into the esophagus.",
+        "The nasopharynx serves only as an airway; the oropharynx is a passageway for both air and food; and the laryngopharynx continues the route for both air and ingested material, opening into the larynx anteriorly and the esophagus posteriorly.",
+        "All three regions pass both air and food, and they differ from one another only in the type of tonsil each one contains.",
+        "The nasopharynx opens into the larynx; the oropharynx opens into the esophagus; and the laryngopharynx is continuous with the nasal cavity."
+      ],
+      "answer": 1,
+      "explanation": "The nasopharynx serves only as an airway, whereas the oropharynx and laryngopharynx each serve as passageways for both air and food, with the laryngopharynx diverging into the larynx and esophagus at its inferior end.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "Organs and Structures of the Respiratory System",
+      "topic_n": 1
+    },
+    {
+      "question": "If a person sustains an injury to the epiglottis, what would be the physiological result?",
+      "choices": [
+        "Swallowed food and fluids could enter the trachea instead of the esophagus, because the epiglottis would no longer swing down to close the opening of the trachea during swallowing.",
+        "The vocal cords would be unable to oscillate, so the person would lose the ability to produce sound.",
+        "Air would be unable to enter the larynx, so the person would be unable to breathe.",
+        "The trachea would collapse, because the epiglottis provides the structural support that holds it open."
+      ],
+      "answer": 0,
+      "explanation": "During swallowing, the pharynx and larynx lift upward and the epiglottis swings downward, closing the opening to the trachea and preventing food and beverages from entering it.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "Organs and Structures of the Respiratory System",
+      "topic_n": 1
+    },
+    {
+      "question": "Compare and contrast the conducting and respiratory zones.",
+      "choices": [
+        "The conducting zone is where gas exchange occurs, whereas the respiratory zone consists of the passageways that conduct air to the exchange surfaces.",
+        "The conducting zone includes the alveoli and respiratory bronchioles, whereas the respiratory zone includes the trachea and bronchi.",
+        "The conducting zone consists of passageways that move air into and out of the lungs but are not directly involved in gas exchange, whereas the respiratory zone consists of the respiratory bronchioles and alveoli, where gas exchange actually occurs.",
+        "The two zones contain the same structures; they differ only in that the conducting zone lies in the upper respiratory tract and the respiratory zone lies in the lower tract."
+      ],
+      "answer": 2,
+      "explanation": "The conducting zone structures provide passageways for air to travel into and out of the lungs, whereas the respiratory zone includes the structures directly involved in gas exchange: the respiratory bronchioles and alveoli.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "Organs and Structures of the Respiratory System",
+      "topic_n": 1
+    },
+    {
+      "question": "Compare and contrast the right and left lungs.",
+      "choices": [
+        "The left lung is shorter and wider, with three lobes, whereas the right lung has two lobes and a cardiac notch that makes room for the heart.",
+        "Both lungs have three lobes of equal size; they differ only in the bronchi that supply them.",
+        "The right lung occupies a smaller volume than the left because of the cardiac notch on its mediastinal surface.",
+        "The right lung is shorter and wider than the left and consists of three lobes, whereas the left lung is longer and narrower, consists of two lobes, and has a cardiac notch that allows space for the heart."
+      ],
+      "answer": 3,
+      "explanation": "The right lung is shorter and wider than the left lung and consists of three lobes, whereas the left lung consists of two lobes and bears the cardiac notch, an indentation that allows space for the heart.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "The Lungs",
+      "topic_n": 2
+    },
+    {
+      "question": "Why are the pleurae not damaged during normal breathing?",
+      "choices": [
+        "The pleurae are held rigidly in place by the ribs, so the two layers never move against each other during breathing.",
+        "Pleural fluid secreted by the pleural membranes lubricates the surfaces of the two layers, reducing friction between them as they slide against each other during breathing.",
+        "Pulmonary surfactant coats the pleural cavity and keeps the two layers from rubbing together.",
+        "The visceral and parietal pleurae are fused into a single layer, so no friction can occur between them."
+      ],
+      "answer": 1,
+      "explanation": "Mesothelial cells of the pleura secrete pleural fluid, which acts as a lubricant that reduces friction between the pleural layers during breathing.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "The Lungs",
+      "topic_n": 2
+    },
+    {
+      "question": "Describe what is meant by the term “lung compliance.”",
+      "choices": [
+        "It is the ability of the lungs to stretch: the more the lungs can stretch, the greater the potential volume of the lungs, and the lower the air pressure within them.",
+        "It is the amount of air that is left in the lungs after expelling the expiratory reserve volume, which keeps the alveoli open.",
+        "It is the resistance created by inelastic surfaces and the diameter of the airways, which reduces the flow of gases.",
+        "It is the surface tension of the alveoli, which opposes the expansion of the alveoli."
+      ],
+      "answer": 0,
+      "explanation": "Lung compliance is the ability of the lungs to stretch, and the more the lungs can stretch, the greater the potential volume of the lungs.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "The Process of Breathing",
+      "topic_n": 3
+    },
+    {
+      "question": "Outline the steps involved in quiet breathing.",
+      "choices": [
+        "The internal intercostal and abdominal muscles contract to draw air into the lungs, and the diaphragm then contracts to force air out.",
+        "Air flows in because atmospheric pressure rises and flows out because it falls, with no change in the volume of the thoracic cavity.",
+        "The diaphragm and external intercostal muscles contract, expanding the thoracic cavity and lung volume so that pressure within the lungs falls below atmospheric pressure and air is drawn in; the muscles then relax, the thorax and lungs recoil, pressure rises above atmospheric pressure, and air is forced out.",
+        "The diaphragm relaxes and moves upward to expand the lungs during inspiration, then contracts to compress them during expiration."
+      ],
+      "answer": 2,
+      "explanation": "During inspiration the diaphragm and external intercostals contract and expand the thoracic cavity, lowering pressure within the lungs so air is drawn in; during expiration those muscles relax, the thorax and lungs recoil, and air is forced out.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "The Process of Breathing",
+      "topic_n": 3
+    },
+    {
+      "question": "What is respiratory rate and how is it controlled?",
+      "choices": [
+        "It is the amount of air that enters the lungs during quiet breathing, and it is controlled by stretch receptors in the pleurae alone.",
+        "It is the number of breaths taken per minute, and it is set by the diaphragm with no input from blood chemistry.",
+        "It is the total volume of air exchanged each minute, and it is controlled by the heart in response to changes in blood pressure.",
+        "It is the number of breaths taken per minute, and both it and the depth of breathing are controlled by the respiratory centers of the brain, which are stimulated by chemical and pH changes in the blood sensed by central and peripheral chemoreceptors."
+      ],
+      "answer": 3,
+      "explanation": "Respiratory rate is the number of breaths taken per minute, and both respiratory rate and depth are controlled by the respiratory centers of the brain in response to factors such as chemical and pH changes in the blood.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "The Process of Breathing",
+      "topic_n": 3
+    },
+    {
+      "question": "Compare and contrast Dalton’s law and Henry’s law.",
+      "choices": [
+        "Dalton’s law states that the amount of a gas that dissolves in a liquid depends on its partial pressure, whereas Henry’s law states that each gas in a mixture exerts its partial pressure independently.",
+        "Dalton’s law states that each specific gas in a mixture of gases exerts its partial pressure independently of the other gases in the mixture, whereas Henry’s law states that the amount of a specific gas that dissolves in a liquid is a function of its partial pressure.",
+        "Both laws describe how gases dissolve in liquids; they differ only in whether the liquid is blood or water.",
+        "Dalton’s law describes the inverse relationship between the volume and pressure of a gas, whereas Henry’s law describes how readily hemoglobin binds carbon dioxide."
+      ],
+      "answer": 1,
+      "explanation": "Dalton’s law states that each gas in a mixture exerts its partial pressure independently of the others, while Henry’s law states that the amount of a gas that dissolves in a liquid is a function of its partial pressure.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "Gas Exchange",
+      "topic_n": 4
+    },
+    {
+      "question": "A smoker develops damage to several alveoli that then can no longer function. How does this affect gas exchange?",
+      "choices": [
+        "The damaged alveoli increase the surface area of the respiratory membrane, so more oxygen is absorbed to compensate.",
+        "Gas exchange is unaffected, because gas exchange occurs in the bronchioles rather than in the alveoli.",
+        "The loss of functioning alveoli reduces the surface area of the respiratory membrane available for diffusion, so less oxygen and carbon dioxide are exchanged and gas exchange becomes less efficient.",
+        "The loss of alveoli raises the partial pressure of oxygen in the remaining alveoli enough to fully offset the damage."
+      ],
+      "answer": 2,
+      "explanation": "Gas exchange occurs across the respiratory membrane formed by the alveolar epithelium and capillary endothelium, so destroying alveoli reduces the surface area through which gases can diffuse.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "Gas Exchange",
+      "topic_n": 4
+    },
+    {
+      "question": "Compare and contrast adult hemoglobin and fetal hemoglobin.",
+      "choices": [
+        "Fetal hemoglobin has a different structure than adult hemoglobin, which results in fetal hemoglobin having a greater affinity for oxygen than adult hemoglobin.",
+        "Fetal hemoglobin has the same structure as adult hemoglobin but a lower affinity for oxygen, so it releases oxygen to the tissues more readily.",
+        "Adult hemoglobin has a greater affinity for oxygen than fetal hemoglobin, which is why fetal blood cannot pick up oxygen at the placenta.",
+        "Fetal hemoglobin binds carbon dioxide rather than oxygen, whereas adult hemoglobin binds oxygen."
+      ],
+      "answer": 0,
+      "explanation": "Fetal hemoglobin has a different structure than adult hemoglobin, which results in fetal hemoglobin having a greater affinity for oxygen than adult hemoglobin.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "Transport of Gases",
+      "topic_n": 5
+    },
+    {
+      "question": "Describe the relationship between the partial pressure of oxygen and the binding of oxygen to hemoglobin.",
+      "choices": [
+        "As the partial pressure of oxygen increases, hemoglobin releases oxygen more readily, so saturation falls as partial pressure rises.",
+        "Hemoglobin binds a fixed amount of oxygen regardless of the partial pressure of oxygen.",
+        "Oxygen binds to hemoglobin only when the partial pressure of oxygen in the blood falls below that of the tissues.",
+        "As the partial pressure of oxygen increases, hemoglobin binds oxygen more readily, and once one molecule of oxygen is bound by hemoglobin, additional oxygen molecules bind more readily still, until hemoglobin approaches saturation."
+      ],
+      "answer": 3,
+      "explanation": "As the partial pressure of oxygen increases, the more readily hemoglobin binds to oxygen, and once one oxygen molecule is bound, additional oxygen molecules bind more readily.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "Transport of Gases",
+      "topic_n": 5
+    },
+    {
+      "question": "Describe three ways in which carbon dioxide can be transported.",
+      "choices": [
+        "Carbon dioxide is transported only as bicarbonate ions; no carbon dioxide remains dissolved in the blood or binds to hemoglobin.",
+        "Carbon dioxide is transported as dissolved carbon dioxide, as carbaminohemoglobin bound directly to hemoglobin, and as bicarbonate, which accounts for the largest amount of transported carbon dioxide.",
+        "Carbon dioxide is transported dissolved in plasma, stored inside platelets, and bound to plasma albumin as carbonic acid.",
+        "Most carbon dioxide travels as carbaminohemoglobin, an intermediate amount as dissolved gas, and none is converted to bicarbonate."
+      ],
+      "answer": 1,
+      "explanation": "Carbon dioxide is transported by three mechanisms — dissolved carbon dioxide, carbaminohemoglobin, and bicarbonate — with the largest amount carried as bicarbonate formed in erythrocytes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "Transport of Gases",
+      "topic_n": 5
+    },
+    {
+      "question": "Describe the neural factors involved in increasing ventilation during exercise.",
+      "choices": [
+        "Ventilation increases only after chemoreceptors detect the fall in blood oxygen that results from the exercising muscles’ activity.",
+        "Ventilation increases because signals from the exercising limbs inhibit the respiratory centers until carbon dioxide builds up.",
+        "The increase in ventilation (hyperpnea) is a function of three neural mechanisms: a psychological stimulus, motor neuron activation of skeletal muscles, and the activation of proprioceptors in the muscles, joints, and tendons.",
+        "Ventilation increases through a single mechanism: the buildup of carbon dioxide in the blood once tissue oxygen demand actually rises."
+      ],
+      "answer": 2,
+      "explanation": "Hyperpnea related to exercise appears to be a function of three neural mechanisms — a psychological stimulus, motor neuron activation of skeletal muscles, and activation of proprioceptors — so it is initiated when exercise begins.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "Modifications in Respiratory Functions",
+      "topic_n": 6
+    },
+    {
+      "question": "During what timeframe does a fetus have enough mature structures to breathe on its own if born prematurely? Describe the other structures that develop during this phase.",
+      "choices": [
+        "By about week 28, enough alveolar precursors have matured that a baby born prematurely can usually breathe on its own; during this phase (weeks 24 to term), more alveolar precursors develop, larger amounts of pulmonary surfactant are produced, and pulmonary capillaries form and continue to expand, creating a large surface area for gas exchange.",
+        "By week 16, all major airway structures are present, so a baby born then can breathe on its own; during the following phase only the bronchi continue to branch.",
+        "By week 20, fetal breathing movements begin, which means the lungs are mature enough for independent breathing from that point on.",
+        "Independent breathing is not possible until about week 36, when alveolar precursors first begin to mature into fully functional alveoli."
+      ],
+      "answer": 0,
+      "explanation": "The major milestone of respiratory development occurs at around week 28, when sufficient alveolar precursors have matured so that a baby born prematurely at this time can usually breathe on its own.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "Embryonic Development of the Respiratory System",
+      "topic_n": 7
+    },
+    {
+      "question": "Describe fetal breathing movements and their purpose.",
+      "choices": [
+        "They are movements in which the fetus draws air in through the placenta, and they serve to oxygenate the fetal blood directly.",
+        "They are contractions that begin at birth, when the first inhalation inflates the lungs with amniotic fluid.",
+        "They are continuous, rhythmic movements that remove carbon dioxide from the fetus so that the placenta does not have to.",
+        "They begin around week 20 or 21 and occur when contractions of the respiratory muscles cause the fetus to inhale and exhale amniotic fluid; they may help to tone the respiratory muscles in preparation for breathing after birth and help the alveoli to form and mature, and they are a sign of good health."
+      ],
+      "answer": 3,
+      "explanation": "Fetal breathing movements begin around week 20 or 21, when contractions of the respiratory muscles cause the fetus to inhale and exhale amniotic fluid, and they may help tone the muscles in preparation for breathing after birth.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 22 — Critical Thinking Questions (converted)",
+      "topic": "Embryonic Development of the Respiratory System",
+      "topic_n": 7
+    }
+  ]
 }

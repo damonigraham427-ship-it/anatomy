@@ -1,3 +1,606 @@
 {
- "questions": []
+ "questions": [
+  {
+   "question": "A monosaccharide is formed from a polysaccharide in what kind of reaction?",
+   "choices": [
+    "oxidation–reduction reaction",
+    "anabolic reaction",
+    "catabolic reaction",
+    "biosynthetic reaction"
+   ],
+   "answer": 2,
+   "explanation": "The chapter review states that catabolic reactions break down larger molecules, such as carbohydrates, lipids, and proteins from ingested food, into their constituent smaller parts.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Overview of Metabolic Reactions",
+   "topic_n": 1
+  },
+  {
+   "question": "If anabolic reactions exceed catabolic reactions, the result will be ________.",
+   "choices": [
+    "weight loss",
+    "weight gain",
+    "metabolic rate change",
+    "development of disease"
+   ],
+   "answer": 1,
+   "explanation": "The review explains that anabolic reactions synthesize larger molecules and build bone, muscle mass, and new proteins and fats, so when synthesis exceeds breakdown the body gains weight.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Overview of Metabolic Reactions",
+   "topic_n": 1
+  },
+  {
+   "question": "When NAD becomes NADH, the coenzyme has been ________.",
+   "choices": [
+    "reduced",
+    "oxidized",
+    "metabolized",
+    "hydrolyzed"
+   ],
+   "answer": 0,
+   "explanation": "The review describes oxidation-reduction reactions as transferring electrons across molecules by oxidizing one molecule and reducing another, and a molecule that gains electrons, as NAD does in becoming NADH, has been reduced.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Overview of Metabolic Reactions",
+   "topic_n": 1
+  },
+  {
+   "question": "Anabolic reactions use energy by ________.",
+   "choices": [
+    "turning ADP into ATP",
+    "removing a phosphate group from ATP",
+    "producing heat",
+    "breaking down molecules into smaller parts"
+   ],
+   "answer": 1,
+   "explanation": "The review states that anabolic reactions use ATP as the energy source for these reactions, and ATP releases its energy when it is broken down, which involves removing a phosphate group.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Overview of Metabolic Reactions",
+   "topic_n": 1
+  },
+  {
+   "question": "Glycolysis results in the production of two ________ molecules from a single molecule of glucose. In the absence of ________, the end product of glycolysis is ________.",
+   "choices": [
+    "acetyl CoA, pyruvate, lactate",
+    "ATP, carbon, pyruvate",
+    "pyruvate, oxygen, lactate",
+    "pyruvate, carbon, acetyl CoA"
+   ],
+   "answer": 2,
+   "explanation": "The review states that glycolysis produces pyruvate, NADH, and ATP, and that under anaerobic conditions the pyruvate can be converted into lactate to keep glycolysis working.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Carbohydrate Metabolism",
+   "topic_n": 2
+  },
+  {
+   "question": "The Krebs cycle converts ________ through a cycle of reactions. In the process, ATP, ________, and ________ are produced.",
+   "choices": [
+    "acetyl CoA; FAD, NAD",
+    "acetyl CoA; FADH2; NADH",
+    "pyruvate; NAD; FADH2",
+    "pyruvate; oxygen; oxaloacetate"
+   ],
+   "answer": 1,
+   "explanation": "The review states that pyruvate enters the Krebs cycle as acetyl CoA and that, in addition to ATP, the Krebs cycle produces high-energy FADH2 and NADH molecules.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Carbohydrate Metabolism",
+   "topic_n": 2
+  },
+  {
+   "question": "Which pathway produces the most ATP molecules?",
+   "choices": [
+    "lactic acid fermentation",
+    "the Krebs cycle",
+    "the electron transport chain",
+    "glycolysis"
+   ],
+   "answer": 2,
+   "explanation": "The review states that FADH2 and NADH provide electrons to the oxidative phosphorylation process of the electron transport chain, which generates more high-energy ATP molecules than the other pathways.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Carbohydrate Metabolism",
+   "topic_n": 2
+  },
+  {
+   "question": "Aerobic cellular respiration results in the production of these two products.",
+   "choices": [
+    "NADH and FADH2",
+    "ATP and pyruvate",
+    "ATP and glucose",
+    "ATP and H2O"
+   ],
+   "answer": 3,
+   "explanation": "The review states that aerobic respiration can create a net of 36 ATPs for each molecule of glucose processed, and water is formed as the final product when oxygen accepts electrons at the end of the electron transport chain.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Carbohydrate Metabolism",
+   "topic_n": 2
+  },
+  {
+   "question": "When NAD+ becomes NADH, the coenzyme has been ________.",
+   "choices": [
+    "reduced",
+    "oxidized",
+    "metabolized",
+    "hydrolyzed"
+   ],
+   "answer": 0,
+   "explanation": "The review notes that glycolysis and the Krebs cycle produce high-energy NADH molecules, and NAD+ becomes NADH by gaining electrons, which is a reduction.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Carbohydrate Metabolism",
+   "topic_n": 2
+  },
+  {
+   "question": "Lipids in the diet can be ________.",
+   "choices": [
+    "broken down into energy for the body",
+    "stored as triglycerides for later use",
+    "converted into acetyl CoA",
+    "all of the above"
+   ],
+   "answer": 3,
+   "explanation": "The review states that lipids can be ingested in the diet, stored in the adipose tissue of the body, or oxidized through β-oxidation into acetyl CoA molecules that enter the Krebs cycle to generate ATP.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Lipid Metabolism",
+   "topic_n": 3
+  },
+  {
+   "question": "The gallbladder provides ________ that aid(s) in transport of lipids across the intestinal membrane.",
+   "choices": [
+    "lipases",
+    "cholesterol",
+    "proteins",
+    "bile salts"
+   ],
+   "answer": 3,
+   "explanation": "The review explains that fats ingested in the diet are digested in the small intestine and imported across the intestinal mucosa, a transport step aided by bile salts provided by the gallbladder.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Lipid Metabolism",
+   "topic_n": 3
+  },
+  {
+   "question": "Triglycerides are transported by chylomicrons because ________.",
+   "choices": [
+    "they cannot move easily in the blood stream because they are fat based, while the blood is water based",
+    "they are too small to move by themselves",
+    "the chylomicrons contain enzymes they need for anabolism",
+    "they cannot fit across the intestinal membrane"
+   ],
+   "answer": 0,
+   "explanation": "The review states that once triglycerides are imported across the intestinal mucosa they are resynthesized and transported to the liver or adipose tissue, which requires chylomicron packaging because fat-based molecules cannot move easily in the water-based bloodstream.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Lipid Metabolism",
+   "topic_n": 3
+  },
+  {
+   "question": "Which molecule produces the most ATP?",
+   "choices": [
+    "carbohydrates",
+    "FADH2",
+    "triglycerides",
+    "NADH"
+   ],
+   "answer": 2,
+   "explanation": "The review explains that fatty acids are oxidized through β-oxidation into acetyl CoA molecules that enter the Krebs cycle to generate ATP, and a triglyceride's three fatty acid chains yield more ATP than carbohydrates or single electron carriers.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Lipid Metabolism",
+   "topic_n": 3
+  },
+  {
+   "question": "Which molecules can enter the Krebs cycle?",
+   "choices": [
+    "chylomicrons",
+    "acetyl CoA",
+    "monoglycerides",
+    "ketone bodies"
+   ],
+   "answer": 1,
+   "explanation": "The review states that fatty acids are oxidized through fatty acid or β-oxidation into two-carbon acetyl CoA molecules, which can then enter the Krebs cycle to generate ATP.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Lipid Metabolism",
+   "topic_n": 3
+  },
+  {
+   "question": "Acetyl CoA can be converted to all of the following except ________.",
+   "choices": [
+    "ketone bodies",
+    "fatty acids",
+    "polysaccharides",
+    "triglycerides"
+   ],
+   "answer": 2,
+   "explanation": "The review lists ketone bodies, fatty acids, triglycerides, steroid hormones, cholesterol, and bile salts as products that can be made from acetyl CoA, but polysaccharides are not among them.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Lipid Metabolism",
+   "topic_n": 3
+  },
+  {
+   "question": "Digestion of proteins begins in the ________ where ________ and ________ mix with food to break down protein into ________.",
+   "choices": [
+    "stomach; amylase; HCl; amino acids",
+    "mouth; pepsin; HCl; fatty acids",
+    "stomach; lipase; HCl; amino acids",
+    "stomach; pepsin; HCl; amino acids"
+   ],
+   "answer": 3,
+   "explanation": "The review states that digestion of proteins begins in the stomach, where HCl and pepsin begin the process of breaking down proteins into their constituent amino acids.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Protein Metabolism",
+   "topic_n": 4
+  },
+  {
+   "question": "Amino acids are needed to ________.",
+   "choices": [
+    "build new proteins",
+    "serve as fat stores",
+    "supply energy for the cell",
+    "create red blood cells"
+   ],
+   "answer": 0,
+   "explanation": "The review states that amino acids are transported into the bloodstream for dispersal to the liver and cells throughout the body to be used to create new proteins.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Protein Metabolism",
+   "topic_n": 4
+  },
+  {
+   "question": "If an amino acid is not used to create new proteins, it can be ________.",
+   "choices": [
+    "converted to acetyl CoA",
+    "converted to glucose or ketones",
+    "converted to nitrogen",
+    "stored to be used later"
+   ],
+   "answer": 1,
+   "explanation": "The review states that when amino acids are in excess, they are processed and stored as glucose or ketones.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Protein Metabolism",
+   "topic_n": 4
+  },
+  {
+   "question": "During the absorptive state, glucose levels are ________, insulin levels are ________, and glucagon levels ________.",
+   "choices": [
+    "high; low; stay the same",
+    "low; low; stay the same",
+    "high; high; are high",
+    "high; high; are low"
+   ],
+   "answer": 3,
+   "explanation": "The review states that as blood glucose levels rise, the pancreas releases insulin to stimulate the uptake of glucose, whereas glucagon is released only when glucose levels fall, so glucagon levels are low in the absorptive state.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Metabolic States of the Body",
+   "topic_n": 5
+  },
+  {
+   "question": "Starvation sets in after 3 to 4 days without food. Which hormones change in response to low glucose levels?",
+   "choices": [
+    "glucagon and insulin",
+    "ketones and glucagon",
+    "insulin, glucose, and glucagon",
+    "insulin and ketones"
+   ],
+   "answer": 0,
+   "explanation": "The review explains that falling glucose levels cause a corresponding drop in insulin levels and trigger the pancreas to release glucagon, so both insulin and glucagon change in response to low glucose.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Metabolic States of the Body",
+   "topic_n": 5
+  },
+  {
+   "question": "The postabsorptive state relies on stores of ________ in the ________.",
+   "choices": [
+    "insulin; pancreas",
+    "glucagon; pancreas",
+    "glycogen; liver",
+    "glucose; liver"
+   ],
+   "answer": 2,
+   "explanation": "The review states that during the postabsorptive state glucagon stimulates the breakdown of glycogen stored in the liver into glucose, which is released into the bloodstream to serve as a fuel source for cells throughout the body.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Metabolic States of the Body",
+   "topic_n": 5
+  },
+  {
+   "question": "The body’s temperature is controlled by the ________. This temperature is always kept between ________.",
+   "choices": [
+    "pituitary; 36.5–37.5 °C",
+    "hypothalamus; 97.7–99.5 °F",
+    "hypothalamus; 36.5–37.5 °F",
+    "pituitary; 97.7–99.5 °F"
+   ],
+   "answer": 1,
+   "explanation": "The review states that core temperature is kept around 36.5–37.5 °C (97.7–99.5 °F) and is tightly regulated by the hypothalamus in the brain, making the hypothalamus paired with the Fahrenheit range the only fully correct choice.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Energy and Heat Balance",
+   "topic_n": 6
+  },
+  {
+   "question": "Fever increases the body temperature and can induce chills to help cool the temperature back down. What other mechanisms are in place to regulate the body temperature?",
+   "choices": [
+    "shivering",
+    "sweating",
+    "erection of the hairs on the arms and legs",
+    "all of the above"
+   ],
+   "answer": 3,
+   "explanation": "The review states that the hypothalamus senses changes in core temperature and operates like a thermostat to increase sweating or shivering, or induce other mechanisms such as erection of the hairs, to return the temperature to its normal range.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Energy and Heat Balance",
+   "topic_n": 6
+  },
+  {
+   "question": "The heat you feel on your chair when you stand up was transferred from your skin via ________.",
+   "choices": [
+    "conduction",
+    "convection",
+    "radiation",
+    "evaporation"
+   ],
+   "answer": 0,
+   "explanation": "The review states that conduction transfers heat from one object to another through physical contact, which is how heat passed from your skin to the chair you were sitting on.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Energy and Heat Balance",
+   "topic_n": 6
+  },
+  {
+   "question": "A crowded room warms up through the mechanism of ________.",
+   "choices": [
+    "conduction",
+    "convection",
+    "radiation",
+    "evaporation"
+   ],
+   "answer": 2,
+   "explanation": "The review states that radiation transfers heat via infrared radiation, which is how the body heat of many people warms a crowded room without direct contact.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Energy and Heat Balance",
+   "topic_n": 6
+  },
+  {
+   "question": "A deficiency in vitamin A can result in ________.",
+   "choices": [
+    "improper bone development",
+    "scurvy",
+    "improper eye development or sight",
+    "all of the above"
+   ],
+   "answer": 2,
+   "explanation": "The review states that vitamins are essential parts of the diet needed for the proper function of metabolic pathways in the body, and vitamin A in particular is required for proper eye development and sight.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Nutrition and Diet",
+   "topic_n": 7
+  },
+  {
+   "question": "Rickets results in improper bone development in children that arises from the malabsorption of calcium and a deficiency in ________.",
+   "choices": [
+    "vitamin D",
+    "vitamin C",
+    "vitamin B12",
+    "niacin"
+   ],
+   "answer": 0,
+   "explanation": "The review notes that minerals such as calcium must be obtained from the diet and support skeletal tissues, and rickets arises when calcium malabsorption is combined with a deficiency in vitamin D.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Nutrition and Diet",
+   "topic_n": 7
+  },
+  {
+   "question": "Consuming which type of food will help the most with weight loss?",
+   "choices": [
+    "fats",
+    "vegetables",
+    "lean meats",
+    "fruits"
+   ],
+   "answer": 1,
+   "explanation": "The review states that if you ingest fewer calories than the 1500 to 2000 required for normal daily activity, the energy stores in your body will be depleted, and low-calorie vegetables best support that caloric deficit for weight loss.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Nutrition and Diet",
+   "topic_n": 7
+  },
+  {
+   "question": "Which of the following is stored in the body?",
+   "choices": [
+    "thiamine",
+    "phosphorous",
+    "folic acid",
+    "vitamin C"
+   ],
+   "answer": 1,
+   "explanation": "The review states that vitamins are not stored in the body, whereas minerals are also obtained from the diet but are also stored, primarily in skeletal tissues, and phosphorus is a mineral.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Review Questions",
+   "topic": "Nutrition and Diet",
+   "topic_n": 7
+  },
+  {
+   "question": "Describe how metabolism can be altered.",
+   "choices": [
+    "It is regulated by hormones — catabolic hormones such as cortisol, glucagon, and adrenaline stimulate the breakdown of molecules and the production of energy, while anabolic hormones such as insulin and growth hormone stimulate synthesis — and malfunctioning enzymes or hormone imbalances can shift it into disease states.",
+    "It changes only when the amount of food eaten changes, because food intake is the sole control of metabolic reactions.",
+    "It is altered when oxidation-reduction reactions stop transferring electrons between molecules.",
+    "It is altered primarily by storing excess amino acids as an energy reserve for later use."
+   ],
+   "answer": 0,
+   "explanation": "Section 24.1 states that catabolic hormones (cortisol, glucagon, adrenaline/epinephrine) stimulate the breakdown of molecules and the production of energy while anabolic hormones (growth hormone, insulin, testosterone, estrogen) are required for synthesis, and that errors in metabolism can result in disease states.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Overview of Metabolic Reactions",
+   "topic_n": 1
+  },
+  {
+   "question": "Describe how Addison’s disease can be treated.",
+   "choices": [
+    "With surgery to remove the adrenal glands so that cortisol levels can stabilize.",
+    "With medications that block cortisol production in the adrenal cortex.",
+    "With cortisol replacement therapy to replace the cortisol the adrenal glands fail to produce, usually continued for life.",
+    "With glucagon injections to raise the low blood glucose levels."
+   ],
+   "answer": 2,
+   "explanation": "Section 24.1 states that Addison's disease is characterized by the reduced production of cortisol from the adrenal gland and that treatment involves cortisol replacement therapy, which usually must be continued for life.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Overview of Metabolic Reactions",
+   "topic_n": 1
+  },
+  {
+   "question": "Explain how glucose is metabolized to yield ATP.",
+   "choices": [
+    "Glucose is converted directly into ATP by hexokinase in the cytoplasm, with no further reactions required.",
+    "Glucose is broken down by glycolysis into pyruvate, the pyruvate enters the Krebs cycle as acetyl CoA, and the NADH and FADH2 produced drive oxidative phosphorylation in the electron transport chain, yielding a net of about 36 ATP per glucose under aerobic conditions.",
+    "Glucose is stored as glycogen, and the glycogen is then hydrolyzed straight into ATP in the liver.",
+    "Glucose first undergoes lipogenesis to form fatty acids, because fatty acids are the only molecules that can yield ATP."
+   ],
+   "answer": 1,
+   "explanation": "Section 24.2 describes glucose being processed through glycolysis into pyruvate and then through the Krebs cycle, whose high-energy NADH and FADH2 molecules provide electrons to oxidative phosphorylation, so that a net of 36 ATPs can be created by aerobic respiration for each glucose molecule.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Carbohydrate Metabolism",
+   "topic_n": 2
+  },
+  {
+   "question": "Insulin is released when food is ingested and stimulates the uptake of glucose into the cell. Discuss the mechanism cells employ to create a concentration gradient to ensure continual uptake of glucose from the bloodstream.",
+   "choices": [
+    "Cells use ATP-driven pumps to actively transport glucose out of the bloodstream against its concentration gradient.",
+    "Insulin converts glucose in the bloodstream into glycogen, so more glucose can dissolve into the blood.",
+    "Cells break down their own glycogen to raise intracellular glucose above blood levels, drawing glucose inward.",
+    "As glucose enters the cell, hexokinase (glucokinase in the liver) immediately phosphorylates it into glucose-6-phosphate, trapping it inside the cell and keeping free intracellular glucose low, so glucose keeps flowing in from the blood down its concentration gradient."
+   ],
+   "answer": 3,
+   "explanation": "Section 24.2 states that when glucose enters a cell, hexokinase rapidly adds a phosphate to convert it into glucose-6-phosphate, which essentially traps the glucose in the cell and maintains a concentration gradient with higher glucose levels in the blood than in the tissues.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Carbohydrate Metabolism",
+   "topic_n": 2
+  },
+  {
+   "question": "Discuss how carbohydrates can be stored as fat.",
+   "choices": [
+    "Excess glucose is converted directly into amino acids, which are stored in the muscles as protein reserves.",
+    "Carbohydrates are stored unchanged as starch granules inside adipose tissue.",
+    "Excess glucose is converted to acetyl CoA, and when energy needs are met the acetyl CoA undergoes lipogenesis in adipocytes and hepatocytes, building fatty acids that are assembled into triglycerides and stored in adipose tissue.",
+    "Excess glucose is broken down into ketone bodies, which are deposited in adipose tissue as fat."
+   ],
+   "answer": 2,
+   "explanation": "Section 24.3 states that excess acetyl CoA generated from excess glucose or carbohydrate ingestion can be used for fatty acid synthesis or lipogenesis, creating lipids and triglycerides that are stored in adipose tissue.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Lipid Metabolism",
+   "topic_n": 3
+  },
+  {
+   "question": "If a person with diabetes that has breath smells like alcohol, what could this mean?",
+   "choices": [
+    "It means the liver is converting excess blood glucose directly into ethanol through fermentation.",
+    "It signals ketogenesis: unable to utilize glucose, the body burns fat and produces ketone bodies faster than they can be used, and their breakdown releases acetone, which is exhaled and makes the breath smell sweet like alcohol — a sign of uncontrolled diabetes that can progress to ketoacidosis.",
+    "It indicates that insulin has converted stored glycogen into alcohol in the bloodstream.",
+    "It shows that lactate produced by anaerobic glycolysis is being exhaled by the lungs."
+   ],
+   "answer": 1,
+   "explanation": "Section 24.3 states that when ketones are produced faster than they can be used, they can be broken down into CO2 and acetone, the acetone is removed by exhalation, and one symptom of ketogenesis is that the patient's breath smells sweet like alcohol, an effect seen when a person with diabetes is not properly controlling the disease.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Lipid Metabolism",
+   "topic_n": 3
+  },
+  {
+   "question": "Amino acids are not stored in the body. Describe how excess amino acids are processed in the cell.",
+   "choices": [
+    "They are deaminated: the nitrogen waste liberated is converted to urea in the urea cycle and eliminated in the urine, while the remaining carbon skeleton is converted to glucose or ketones or processed for energy.",
+    "They are stored in the liver as a protein reserve to be used when dietary protein is low.",
+    "They are converted into fatty acids and deposited in adipose tissue with their nitrogen groups intact.",
+    "They are excreted unchanged in the urine as soon as the body's protein needs are met."
+   ],
+   "answer": 0,
+   "explanation": "Section 24.4 states that when amino acids are in excess they are processed and stored as glucose or ketones, and the nitrogen waste that is liberated in this process is converted to urea in the urea cycle and eliminated in the urine.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Protein Metabolism",
+   "topic_n": 4
+  },
+  {
+   "question": "Release of trypsin and chymotrypsin in their active form can result in the digestion of the pancreas or small intestine itself. What mechanism does the body employ to prevent its self-destruction?",
+   "choices": [
+    "The pancreas coats itself with bicarbonate, which permanently inactivates the enzymes.",
+    "Trypsin and chymotrypsin are released in their active form but are destroyed by stomach acid before they can act.",
+    "The pancreas releases them as inactive proenzymes (trypsinogen and chymotrypsinogen); only in the small intestine does enterokinase in the intestinal wall activate trypsin, which in turn activates chymotrypsin, so the enzymes become active only after leaving the pancreas.",
+    "The enzymes are produced inside intestinal cells and never enter the pancreas at all."
+   ],
+   "answer": 2,
+   "explanation": "Section 24.4 states that digestive proenzymes are released from the pancreas (trypsinogen and chymotrypsinogen), and that enterokinase, an enzyme located in the wall of the small intestine, activates trypsin, which in turn activates chymotrypsin.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Protein Metabolism",
+   "topic_n": 4
+  },
+  {
+   "question": "In type II diabetes, insulin is produced but is nonfunctional. These patients are described as “starving in a sea of plenty,” because their blood glucose levels are high, but none of the glucose is transported into the cells. Describe how this leads to malnutrition.",
+   "choices": [
+    "The excess blood glucose is converted entirely into glycogen, so no glucose remains circulating for the cells.",
+    "Nonfunctional insulin causes glucose to be destroyed in the bloodstream before it can reach the cells.",
+    "The cells take up too much glucose, exhausting the blood supply and starving the tissues.",
+    "Because the cells cannot take up glucose despite its abundance in the blood, they are deprived of their main fuel, so the body breaks down fats and proteins for energy instead and the tissues waste, producing malnutrition."
+   ],
+   "answer": 3,
+   "explanation": "Section 24.5 states that as blood glucose levels rise, the pancreas releases insulin to stimulate the uptake of glucose by hepatocytes, muscle cells, and adipocytes, and that if fuel sources run short, alternative sources including fatty acids and proteins are metabolized and used as fuel.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Metabolic States of the Body",
+   "topic_n": 5
+  },
+  {
+   "question": "Ketone bodies are used as an alternative source of fuel during starvation. Describe how ketones are synthesized.",
+   "choices": [
+    "Ketones are synthesized in adipocytes by joining the glycerol molecules released during lipolysis.",
+    "When fatty acid oxidation produces more acetyl CoA than the Krebs cycle can handle, the excess acetyl CoA in liver mitochondria is diverted into ketogenesis and converted through HMG CoA into ketone bodies, principally β-hydroxybutyrate.",
+    "Ketones form when excess glucose is converted directly into β-hydroxybutyrate in the bloodstream.",
+    "Ketones are produced when amino acids are deaminated and their nitrogen groups combine with acetyl CoA."
+   ],
+   "answer": 1,
+   "explanation": "Section 24.3 states that if excessive acetyl CoA is created from the oxidation of fatty acids and the Krebs cycle is overloaded, the acetyl CoA is diverted to create ketone bodies, with HMG CoA subsequently converted into β-hydroxybutyrate, the primary ketone body in the blood.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Lipid Metabolism",
+   "topic_n": 3
+  },
+  {
+   "question": "How does vasoconstriction help increase the core temperature of the body?",
+   "choices": [
+    "Constricting the blood vessels of the skin reduces the flow of warm blood to the body surface, so less heat is lost to the environment by conduction, convection, and radiation, and heat is retained in the core.",
+    "Vasoconstriction forces blood through the skin faster, generating frictional heat that warms the core.",
+    "Vasoconstriction triggers sweating, and the evaporation of sweat warms the skin surface.",
+    "Vasoconstriction increases blood flow to the muscles so that they can shiver more effectively."
+   ],
+   "answer": 0,
+   "explanation": "Section 24.6 states that the hypothalamus tightly regulates core temperature and that the body loses heat through conduction, convection, radiation, and evaporation at the skin, so reducing blood flow to the skin through vasoconstriction reduces that heat loss and keeps heat in the core.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Energy and Heat Balance",
+   "topic_n": 6
+  },
+  {
+   "question": "How can the ingestion of food increase the body temperature?",
+   "choices": [
+    "Food carries heat from outside the body that is absorbed directly into the core during digestion.",
+    "Eating stimulates sweating, which warms the body as water evaporates from the skin.",
+    "Digestion, absorption, and processing of nutrients increase the body's metabolic activity, and because roughly 60 percent of the energy released by catabolic reactions is given off as heat, this increased metabolism releases extra heat and raises body temperature.",
+    "Food intake causes vasodilation of the skin vessels, trapping warm air against the skin."
+   ],
+   "answer": 2,
+   "explanation": "Sections 24.1 and 24.6 state that approximately 60 percent of the energy released from catabolic reactions is given off as heat absorbed by the tissues and body fluids, so the increased metabolic activity required to digest and process food releases additional heat.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Energy and Heat Balance",
+   "topic_n": 6
+  },
+  {
+   "question": "Weight loss and weight gain are complex processes. What are some of the main factors that influence weight gain in people?",
+   "choices": [
+    "Weight gain occurs only when anabolic hormones are absent and catabolic reactions stop entirely.",
+    "Weight gain is determined solely by how much fat is eaten, because carbohydrates and proteins cannot be stored as fat.",
+    "Weight gain happens when the basal metabolic rate rises above the daily caloric intake.",
+    "Ingesting more calories than the body expends — influenced by the quantity and quality of food eaten, activity level, and metabolic rate — so that the excess energy is stored as fat."
+   ],
+   "answer": 3,
+   "explanation": "Section 24.7 states that all excess calories that are ingested will be stored as fat in the body, that a person requires on average 1500 to 2000 calories for normal daily activity, and that both the quantity and quality of the food eaten affect metabolism.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Nutrition and Diet",
+   "topic_n": 7
+  },
+  {
+   "question": "Some low-fat or non-fat foods contain a large amount of sugar to replace the fat content of the food. Discuss how this leads to increased fat in the body (and weight gain) even though the item is non-fat.",
+   "choices": [
+    "The sugar is converted into cholesterol in the intestine and absorbed directly as body fat.",
+    "The sugar is metabolized to acetyl CoA, and because all excess calories are stored as fat, the excess acetyl CoA undergoes lipogenesis — it is built into fatty acids and triglycerides and deposited in adipose tissue, even though the food itself contained no fat.",
+    "The body converts an equal weight of its own muscle protein into fat to balance the missing dietary fat.",
+    "The body stores the sugar unchanged as glycogen inside adipose tissue, which registers as fat."
+   ],
+   "answer": 1,
+   "explanation": "Sections 24.3 and 24.7 state that excess acetyl CoA generated from excess glucose can be converted into fatty acids and triglycerides through lipogenesis and stored in adipose tissue, and that all excess calories ingested will be stored as fat in the body.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 24 — Critical Thinking Questions (converted)",
+   "topic": "Lipid Metabolism",
+   "topic_n": 3
+  }
+ ]
 }

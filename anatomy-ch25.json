@@ -1,3 +1,706 @@
 {
- "questions": []
+ "questions": [
+  {
+   "question": "Diabetes insipidus or diabetes mellitus would most likely be indicated by ________.",
+   "choices": [
+    "anuria",
+    "polyuria",
+    "oliguria",
+    "none of the above"
+   ],
+   "answer": 1,
+   "explanation": "The chapter review states that excessive quantities of urine may indicate diabetes insipidus or diabetes mellitus.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Physical Characteristics of Urine",
+   "topic_n": 1
+  },
+  {
+   "question": "The color of urine is determined mainly by ________.",
+   "choices": [
+    "diet",
+    "filtration rate",
+    "byproducts of red blood cell breakdown",
+    "filtration efficiency"
+   ],
+   "answer": 2,
+   "explanation": "The chapter states that the color of urine is determined mainly by urochrome, a pigment that is a byproduct of red blood cell breakdown.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Physical Characteristics of Urine",
+   "topic_n": 1
+  },
+  {
+   "question": "Production of less than 50 mL/day of urine is called ________.",
+   "choices": [
+    "normal",
+    "polyuria",
+    "oliguria",
+    "anuria"
+   ],
+   "answer": 3,
+   "explanation": "The chapter review states that a minimum of 400 to 500 mL of urine must be produced daily to rid the body of wastes, and production of less than 50 mL per day is anuria.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Physical Characteristics of Urine",
+   "topic_n": 1
+  },
+  {
+   "question": "Peristaltic contractions occur in the ________.",
+   "choices": [
+    "urethra",
+    "bladder",
+    "ureters",
+    "urethra, bladder, and ureters"
+   ],
+   "answer": 2,
+   "explanation": "The chapter review states that a thick muscular wall of longitudinal and circular smooth muscle helps move urine through the ureters toward the bladder by way of peristaltic contractions.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Gross Anatomy of Urine Transport",
+   "topic_n": 2
+  },
+  {
+   "question": "Somatic motor neurons must be ________ to relax the external urethral sphincter to allow urination.",
+   "choices": [
+    "stimulated",
+    "inhibited"
+   ],
+   "answer": 1,
+   "explanation": "The chapter review states that urination is controlled by a voluntary external sphincter of skeletal muscle, so its somatic motor neurons must be inhibited for the sphincter to relax.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Gross Anatomy of Urine Transport",
+   "topic_n": 2
+  },
+  {
+   "question": "Which part of the urinary system is not completely retroperitoneal?",
+   "choices": [
+    "kidneys",
+    "ureters",
+    "bladder",
+    "nephrons"
+   ],
+   "answer": 2,
+   "explanation": "The chapter review states that the bladder is largely retroperitoneal, whereas the kidneys and ureters lie completely in the retroperitoneal space.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Gross Anatomy of Urine Transport",
+   "topic_n": 2
+  },
+  {
+   "question": "The renal pyramids are separated from each other by extensions of the renal cortex called ________.",
+   "choices": [
+    "renal medulla",
+    "minor calyces",
+    "medullary cortices",
+    "renal columns"
+   ],
+   "answer": 3,
+   "explanation": "The chapter states that the renal pyramids of the medulla are separated from each other by renal columns, which are extensions of the renal cortex.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Gross Anatomy of the Kidney",
+   "topic_n": 3
+  },
+  {
+   "question": "The primary structure found within the medulla is the ________.",
+   "choices": [
+    "loop of Henle",
+    "minor calyces",
+    "portal system",
+    "ureter"
+   ],
+   "answer": 0,
+   "explanation": "The chapter describes the medulla as consisting of the renal pyramids, whose primary structures are the loops of Henle and collecting ducts of the nephrons.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Gross Anatomy of the Kidney",
+   "topic_n": 3
+  },
+  {
+   "question": "The right kidney is slightly lower because ________.",
+   "choices": [
+    "it is displaced by the liver",
+    "it is displace by the heart",
+    "it is slightly smaller",
+    "it needs protection of the lower ribs"
+   ],
+   "answer": 0,
+   "explanation": "The chapter states that the right kidney is slightly lower than the left because it is displaced by the liver above it.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Gross Anatomy of the Kidney",
+   "topic_n": 3
+  },
+  {
+   "question": "Blood filtrate is captured in the lumen of the ________.",
+   "choices": [
+    "glomerulus",
+    "Bowman’s capsule",
+    "calyces",
+    "renal papillae"
+   ],
+   "answer": 1,
+   "explanation": "The chapter review states that a capillary bed, the glomerulus, filters blood and the filtrate is captured by Bowman’s capsule.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Microscopic Anatomy of the Kidney",
+   "topic_n": 4
+  },
+  {
+   "question": "What are the names of the capillaries following the efferent arteriole?",
+   "choices": [
+    "arcuate and medullary",
+    "interlobar and interlobular",
+    "peritubular and vasa recta",
+    "peritubular and medullary"
+   ],
+   "answer": 2,
+   "explanation": "The chapter states that blood leaving the glomerulus through the efferent arteriole flows into the peritubular capillaries and the vasa recta, forming a portal system around the tubules and loop of Henle.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Microscopic Anatomy of the Kidney",
+   "topic_n": 4
+  },
+  {
+   "question": "The functional unit of the kidney is called ________.",
+   "choices": [
+    "the renal hilus",
+    "the renal corpuscle",
+    "the nephron",
+    "Bowman’s capsule"
+   ],
+   "answer": 2,
+   "explanation": "The chapter review states that the functional unit of the kidney, the nephron, consists of the renal corpuscle, PCT, loop of Henle, and DCT.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Microscopic Anatomy of the Kidney",
+   "topic_n": 4
+  },
+  {
+   "question": "________ pressure must be greater on the capillary side of the filtration membrane to achieve filtration.",
+   "choices": [
+    "Osmotic",
+    "Hydrostatic"
+   ],
+   "answer": 1,
+   "explanation": "The chapter review states that the GFR is influenced by hydrostatic pressure and colloid osmotic pressure, and that under normal circumstances hydrostatic pressure is significantly greater and filtration occurs.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Physiology of Urine Formation",
+   "topic_n": 5
+  },
+  {
+   "question": "Production of urine to modify plasma makeup is the result of ________.",
+   "choices": [
+    "filtration",
+    "absorption",
+    "secretion",
+    "filtration, absorption, and secretion"
+   ],
+   "answer": 3,
+   "explanation": "The chapter states that urine is produced to modify plasma makeup through the combined processes of filtration, absorption, and secretion.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Physiology of Urine Formation",
+   "topic_n": 5
+  },
+  {
+   "question": "Systemic blood pressure must stay above 60 so that the proper amount of filtration occurs.",
+   "choices": [
+    "true",
+    "false"
+   ],
+   "answer": 0,
+   "explanation": "The chapter review states that the hydrostatic pressure of the glomerulus depends on systemic blood pressure, which must stay above 60 mm Hg so that the proper amount of filtration occurs.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Physiology of Urine Formation",
+   "topic_n": 5
+  },
+  {
+   "question": "Aquaporin channels are only found in the collecting duct.",
+   "choices": [
+    "true",
+    "false"
+   ],
+   "answer": 1,
+   "explanation": "The chapter review describes aquaporin water channels in the collecting ducts, but aquaporins are also found in other parts of the nephron, including the proximal tubule and the descending loop of Henle, so the statement is false.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Tubular Reabsorption",
+   "topic_n": 6
+  },
+  {
+   "question": "Most absorption and secretion occurs in this part of the nephron.",
+   "choices": [
+    "proximal convoluted tubule",
+    "descending loop of Henle",
+    "ascending loop of Henle",
+    "distal convoluted tubule",
+    "collecting ducts"
+   ],
+   "answer": 0,
+   "explanation": "The chapter review states that the PCT is the most metabolically active part of the nephron and that absorption and secretion continue in the DCT but to a lesser extent than in the PCT.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Tubular Reabsorption",
+   "topic_n": 6
+  },
+  {
+   "question": "The fine tuning of water recovery or disposal occurs in ________.",
+   "choices": [
+    "the proximal convoluted tubule",
+    "the collecting ducts",
+    "the ascending loop of Henle",
+    "the distal convoluted tubule"
+   ],
+   "answer": 1,
+   "explanation": "The chapter review states that depending on the body’s fluid status, the collecting ducts can recover none or almost all of the water reaching them, fine tuning water recovery or disposal.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Tubular Reabsorption",
+   "topic_n": 6
+  },
+  {
+   "question": "Vasodilation of blood vessels to the kidneys is due to ________.",
+   "choices": [
+    "more frequent action potentials",
+    "less frequent action potentials"
+   ],
+   "answer": 1,
+   "explanation": "The chapter review states that sympathetic nervous activity decreases blood flow to the kidney, so vasodilation of the vessels supplying the kidney results from less frequent sympathetic action potentials.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Regulation of Renal Blood Flow",
+   "topic_n": 7
+  },
+  {
+   "question": "When blood pressure increases, blood vessels supplying the kidney will ________ to mount a steady rate of filtration.",
+   "choices": [
+    "contract",
+    "relax"
+   ],
+   "answer": 0,
+   "explanation": "The chapter review states that the arteriolar myogenic mechanism maintains a steady blood flow by causing arteriolar smooth muscle to contract when blood pressure increases.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Regulation of Renal Blood Flow",
+   "topic_n": 7
+  },
+  {
+   "question": "Which of these three paracrine chemicals cause vasodilation?",
+   "choices": [
+    "ATP",
+    "adenosine",
+    "nitric oxide"
+   ],
+   "answer": 2,
+   "explanation": "The chapter review states that tubuloglomerular feedback involves paracrine signaling at the JGA to cause vasoconstriction or vasodilation; of the three chemicals listed, nitric oxide is the vasodilator, while ATP and adenosine cause vasoconstriction.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Regulation of Renal Blood Flow",
+   "topic_n": 7
+  },
+  {
+   "question": "What hormone directly opposes the actions of natriuretic hormones?",
+   "choices": [
+    "renin",
+    "nitric oxide",
+    "dopamine",
+    "aldosterone"
+   ],
+   "answer": 3,
+   "explanation": "The chapter review states that aldosterone causes the collecting duct to retain Na+, promoting water retention and a rise in blood pressure, which directly opposes the Na+-excreting, pressure-lowering actions of natriuretic hormones.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Endocrine Regulation of Kidney Function",
+   "topic_n": 8
+  },
+  {
+   "question": "Which of these is a vasoconstrictor?",
+   "choices": [
+    "nitric oxide",
+    "natriuretic hormone",
+    "bradykinin",
+    "angiotensin II"
+   ],
+   "answer": 3,
+   "explanation": "The chapter review states that angiotensin II is an active vasoconstrictor that increases blood pressure.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Endocrine Regulation of Kidney Function",
+   "topic_n": 8
+  },
+  {
+   "question": "What signal causes the heart to secrete atrial natriuretic hormone?",
+   "choices": [
+    "increased blood pressure",
+    "decreased blood pressure",
+    "increased Na+ levels",
+    "decreased Na+ levels"
+   ],
+   "answer": 0,
+   "explanation": "The chapter review states that natriuretic hormones are released primarily from the atria of the heart in response to stretching of the atrial walls, which occurs when blood pressure increases.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Endocrine Regulation of Kidney Function",
+   "topic_n": 8
+  },
+  {
+   "question": "Which of these beverages does not have a diuretic effect?",
+   "choices": [
+    "tea",
+    "coffee",
+    "alcohol",
+    "milk"
+   ],
+   "answer": 3,
+   "explanation": "The chapter review states that diuretics increase urine volume; tea, coffee, and alcohol act as diuretics, whereas milk does not have a diuretic effect.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Regulation of Fluid Volume and Composition",
+   "topic_n": 9
+  },
+  {
+   "question": "Progesterone can bind to receptors for which hormone that, when released, activates water retention?",
+   "choices": [
+    "aldosterone",
+    "ADH",
+    "PTH",
+    "ANH"
+   ],
+   "answer": 0,
+   "explanation": "The chapter review states that progesterone is similar in structure to aldosterone and can bind to and weakly stimulate aldosterone receptors, providing a similar but diminished response.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Regulation of Fluid Volume and Composition",
+   "topic_n": 9
+  },
+  {
+   "question": "Renin is released in response to ________.",
+   "choices": [
+    "increased blood pressure",
+    "decreased blood pressure",
+    "ACE",
+    "diuretics"
+   ],
+   "answer": 1,
+   "explanation": "The chapter review states that renin starts the series of reactions leading to the vasoconstrictor angiotensin II and the salt-retaining steroid aldosterone, and the kidney releases renin in response to decreased blood pressure.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Endocrine Regulation of Kidney Function",
+   "topic_n": 8
+  },
+  {
+   "question": "Which step in vitamin D production does the kidney perform?",
+   "choices": [
+    "converts cholecalciferol into calcidiol",
+    "converts calcidiol into calcitriol",
+    "stores vitamin D",
+    "none of these"
+   ],
+   "answer": 1,
+   "explanation": "The chapter review states that the kidneys catalyze the final reaction in the synthesis of active vitamin D, converting calcidiol into calcitriol.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "The Urinary System and Homeostasis",
+   "topic_n": 10
+  },
+  {
+   "question": "Which hormone does the kidney produce that stimulates red blood cell production?",
+   "choices": [
+    "thrombopoietin",
+    "vitamin D",
+    "EPO",
+    "renin"
+   ],
+   "answer": 2,
+   "explanation": "The chapter review states that the kidney hormone EPO stimulates erythrocyte development and promotes adequate O2 transport.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "The Urinary System and Homeostasis",
+   "topic_n": 10
+  },
+  {
+   "question": "If there were no aquaporin channels in the collecting duct, ________.",
+   "choices": [
+    "you would develop systemic edema",
+    "you would retain excess Na+",
+    "you would lose vitamins and electrolytes",
+    "you would suffer severe dehydration"
+   ],
+   "answer": 3,
+   "explanation": "The chapter review states that in the collecting ducts ADH stimulates aquaporin channel insertion to increase water recovery, so without aquaporin channels that water could not be recovered and severe dehydration would result.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Review Questions",
+   "topic": "Tubular Reabsorption",
+   "topic_n": 6
+  },
+  {
+   "question": "What is suggested by the presence of white blood cells found in the urine?",
+   "choices": [
+    "It indicates damage to the glomeruli",
+    "It suggests a urinary tract infection",
+    "It indicates diabetes mellitus",
+    "It is a normal finding in concentrated urine"
+   ],
+   "answer": 1,
+   "explanation": "The chapter states that cells are not normally found in the urine and that the presence of leukocytes may indicate a urinary tract infection.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Physical Characteristics of Urine",
+   "topic_n": 1
+  },
+  {
+   "question": "Both diabetes mellitus and diabetes insipidus produce large urine volumes, but how would other characteristics of the urine differ between the two diseases?",
+   "choices": [
+    "Diabetes mellitus urine contains glucose and is relatively concentrated, whereas diabetes insipidus urine is very dilute and contains no glucose",
+    "Diabetes insipidus urine contains glucose, whereas diabetes mellitus urine is very dilute",
+    "The urine is identical in both diseases; only blood tests differ",
+    "Diabetes mellitus urine is very dilute, whereas diabetes insipidus urine is concentrated"
+   ],
+   "answer": 0,
+   "explanation": "In diabetes mellitus, glucose exceeding the available sodium-glucose transporters appears in the urine and osmotically attracts water, while in diabetes insipidus too few aquaporins are inserted into collecting duct membranes, resulting in high volumes of very dilute urine.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Physical Characteristics of Urine",
+   "topic_n": 1
+  },
+  {
+   "question": "Why are people with female reproductive systems more likely to contract bladder infections than people with male reproductive systems?",
+   "choices": [
+    "The female bladder is not completely retroperitoneal",
+    "The female urethra is lined with a different epithelium than the male urethra",
+    "The female urethra is much shorter (about 4 cm), so it is less of a barrier to fecal bacteria",
+    "Females lack an internal urethral sphincter"
+   ],
+   "answer": 2,
+   "explanation": "The chapter states that the short length of the female urethra, about 4 cm, is less of a barrier to fecal bacteria than the longer male urethra and is the best explanation for the greater incidence of UTI in females.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Gross Anatomy of Urine Transport",
+   "topic_n": 2
+  },
+  {
+   "question": "Describe how forceful urination is accomplished.",
+   "choices": [
+    "Peristaltic contractions of the ureters force urine through the urethra",
+    "The external urethral sphincter contracts to squeeze urine out",
+    "Gravity alone drains the bladder once the sphincters relax",
+    "The detrusor muscle contracts forcefully, and voluntary contraction of abdominal skeletal muscles increases intra-abdominal pressure to promote more forceful bladder emptying"
+   ],
+   "answer": 3,
+   "explanation": "The chapter states that the detrusor muscle contracts with significant force and that voluntary contractions of abdominal skeletal muscles can increase intra-abdominal pressure to promote more forceful bladder emptying.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Gross Anatomy of Urine Transport",
+   "topic_n": 2
+  },
+  {
+   "question": "What anatomical structures provide protection to the kidney?",
+   "choices": [
+    "They are protected by the overlying ribs and muscle and cushioned by the shock-absorbing renal fat pad",
+    "They are protected only by the parietal peritoneum",
+    "They are protected by the vertebral column alone",
+    "They are protected by the adrenal glands sitting on top of them"
+   ],
+   "answer": 0,
+   "explanation": "The chapter review states that the kidneys are protected in the retroperitoneal space by the renal fat pad and overlying ribs and muscle.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Gross Anatomy of the Kidney",
+   "topic_n": 3
+  },
+  {
+   "question": "How does the renal portal system differ from the hypothalamo–hypophyseal and digestive portal systems?",
+   "choices": [
+    "It has three capillary beds instead of two",
+    "It has no second capillary bed",
+    "It is the only portal system in which an arteriole, the efferent arteriole, is found between the first and second capillary beds",
+    "Its capillary beds are connected by a lymph vessel"
+   ],
+   "answer": 2,
+   "explanation": "The chapter states that because a capillary bed (the glomerulus) drains into the efferent arteriole, which forms a second capillary bed, this is the only portal system in which an arteriole is found between the first and second capillary beds.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Gross Anatomy of the Kidney",
+   "topic_n": 3
+  },
+  {
+   "question": "Name the structures found in the renal hilum.",
+   "choices": [
+    "The adrenal gland, urethra, and renal capsule",
+    "The ureter, renal blood vessels, lymph vessels, and nerves",
+    "Only the minor and major calyces",
+    "The renal pyramids and renal columns"
+   ],
+   "answer": 1,
+   "explanation": "The chapter review states that ureters, blood vessels, lymph vessels, and nerves enter and leave at the renal hilum.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Gross Anatomy of the Kidney",
+   "topic_n": 3
+  },
+  {
+   "question": "Which structures make up the renal corpuscle?",
+   "choices": [
+    "The proximal and distal convoluted tubules",
+    "The loop of Henle and the collecting duct",
+    "The glomerulus and the peritubular capillaries",
+    "The glomerulus and Bowman's capsule"
+   ],
+   "answer": 3,
+   "explanation": "The chapter states that the glomerulus and Bowman's capsule together form the renal corpuscle.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Microscopic Anatomy of the Kidney",
+   "topic_n": 4
+  },
+  {
+   "question": "What are the major structures comprising the filtration membrane?",
+   "choices": [
+    "The fenestrated glomerular capillary endothelium, the shared basement membrane, and the filtration slits between podocyte pedicels",
+    "The macula densa, juxtaglomerular cells, and mesangial cells",
+    "The parietal layer of Bowman's capsule and the PCT brush border",
+    "The afferent arteriole, efferent arteriole, and basement membrane"
+   ],
+   "answer": 0,
+   "explanation": "The chapter describes the filtration membrane as the three features where fenestrae in the glomerular capillaries match the spaces between podocyte fingers, with only their shared basement membrane separating the capillary lumen from Bowman's capsule.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Microscopic Anatomy of the Kidney",
+   "topic_n": 4
+  },
+  {
+   "question": "Give the formula for net filtration pressure.",
+   "choices": [
+    "NFP = GBHP + CHP + BCOP",
+    "NFP = BCOP - [GBHP + CHP]",
+    "NFP = GBHP - [CHP + BCOP]",
+    "NFP = GBHP - BCOP"
+   ],
+   "answer": 2,
+   "explanation": "The chapter gives net filtration pressure as NFP = GBHP - [CHP + BCOP] = 55 - [15 + 30] = 10 mm Hg.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Physiology of Urine Formation",
+   "topic_n": 5
+  },
+  {
+   "question": "Name at least five symptoms of kidney failure.",
+   "choices": [
+    "Fever, rash, joint pain, hair loss, and weight gain",
+    "Weakness, lethargy, shortness of breath, widespread edema, and anemia",
+    "Increased appetite, insomnia, hyperactivity, tremor, and heat intolerance",
+    "Polyuria with glucose, ketones, and nitrites in the urine"
+   ],
+   "answer": 1,
+   "explanation": "Table 25.3 in the chapter lists symptoms of kidney failure including weakness, lethargy, shortness of breath, widespread edema, anemia, metabolic acidosis, and heart arrhythmias.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Physiology of Urine Formation",
+   "topic_n": 5
+  },
+  {
+   "question": "Which vessels and what part of the nephron are involved in countercurrent multiplication?",
+   "choices": [
+    "The proximal convoluted tubule and the peritubular capillaries",
+    "The distal convoluted tubule and the collecting ducts only",
+    "The glomerulus and the peritubular capillaries",
+    "The descending and ascending limbs of the loop of Henle and the vasa recta"
+   ],
+   "answer": 3,
+   "explanation": "The chapter review states that the descending and ascending loop and vasa recta form a countercurrent multiplier system to increase Na+ concentration in the kidney medulla.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Tubular Reabsorption",
+   "topic_n": 6
+  },
+  {
+   "question": "Give the approximate osmolarity of fluid in the proximal convoluted tubule, deepest part of the loop of Henle, distal convoluted tubule, and the collecting ducts.",
+   "choices": [
+    "PCT about 300 mOsmol/kg; deepest loop about 1200 mOsmol/kg; DCT about 100 mOsmol/kg; collecting ducts variable, from about 50 to 1200 mOsmol/kg depending on ADH",
+    "PCT about 1200 mOsmol/kg; deepest loop about 300 mOsmol/kg; DCT about 1200 mOsmol/kg; collecting ducts always 300 mOsmol/kg",
+    "All four sites are about 300 mOsmol/kg because filtrate stays isotonic throughout the nephron",
+    "PCT about 100 mOsmol/kg; deepest loop about 300 mOsmol/kg; DCT about 1200 mOsmol/kg; collecting ducts about 1200 mOsmol/kg"
+   ],
+   "answer": 0,
+   "explanation": "The chapter states that filtrate in the PCT is isosmotic with blood (about 300 mOsmol/kg), reaches about 1200 mOsmol/kg at the deepest part of the loop, is diluted to about 100 mOsmol/kg by the DCT, and the collecting ducts can produce urine from about 50 to 1200 mOsmol/kg depending on ADH.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Tubular Reabsorption",
+   "topic_n": 6
+  },
+  {
+   "question": "Explain what happens to Na+ concentration in the nephron when GFR increases.",
+   "choices": [
+    "It falls, because the tubules reabsorb Na+ faster when flow increases",
+    "It does not change, because GFR has no effect on Na+ handling",
+    "It rises, because filtrate moves faster and there is less time for NaCl to be reabsorbed in the PCT, so more Na+ remains in the forming urine",
+    "It drops to zero, because all Na+ is reabsorbed before the DCT"
+   ],
+   "answer": 2,
+   "explanation": "The chapter states that as GFR increases, there is less time for NaCl to be reabsorbed in the PCT, resulting in higher osmolarity in the filtrate reaching the macula densa.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Regulation of Renal Blood Flow",
+   "topic_n": 7
+  },
+  {
+   "question": "If you want the kidney to excrete more Na+ in the urine, what do you want the blood flow to do?",
+   "choices": [
+    "Decrease blood flow to the kidneys so less Na+ is filtered",
+    "Increase blood flow to the kidneys, raising GFR so more Na+ is filtered and less of it is reabsorbed",
+    "Constrict the afferent arterioles to trap Na+ in the glomerulus",
+    "Stop filtration entirely so Na+ leaves by secretion only"
+   ],
+   "answer": 1,
+   "explanation": "Greater renal blood flow raises GFR, so more Na+ is filtered and passes too quickly for complete reabsorption, increasing Na+ excretion; the chapter likewise describes natriuretic hormones and increased pressure promoting Na+ and water loss.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Regulation of Renal Blood Flow",
+   "topic_n": 7
+  },
+  {
+   "question": "What organs produce which hormones or enzymes in the renin–angiotensin system?",
+   "choices": [
+    "The kidneys produce angiotensinogen, the liver produces renin, and the lungs produce aldosterone",
+    "All of the hormones and enzymes are produced by the kidney",
+    "The heart produces renin, the kidneys produce ACE, and the liver produces aldosterone",
+    "The liver produces angiotensinogen, the kidneys produce renin, the lungs produce ACE, and the adrenal cortex produces aldosterone"
+   ],
+   "answer": 3,
+   "explanation": "The chapter review states that the renal enzyme renin converts angiotensinogen into angiotensin I, the lung enzyme ACE converts angiotensin I into active angiotensin II, and angiotensin II stimulates aldosterone release from the adrenal cortex; angiotensinogen is produced by the liver.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Endocrine Regulation of Kidney Function",
+   "topic_n": 8
+  },
+  {
+   "question": "PTH affects absorption and reabsorption of what?",
+   "choices": [
+    "It increases Ca++ reabsorption and reduces phosphate reabsorption",
+    "It increases reabsorption of both Ca++ and phosphate",
+    "It reduces Ca++ reabsorption and increases phosphate reabsorption",
+    "It mainly increases Na+ and K+ reabsorption"
+   ],
+   "answer": 0,
+   "explanation": "The chapter review states that when circulating Ca++ decreases, PTH stimulates the reabsorption of Ca++ and inhibits reabsorption of phosphate, resulting in higher circulating Ca++ levels.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Endocrine Regulation of Kidney Function",
+   "topic_n": 8
+  },
+  {
+   "question": "Why is ADH also called vasopressin?",
+   "choices": [
+    "It is produced inside blood vessels",
+    "It acts on the vasa recta of the kidney",
+    "At high levels it causes vasoconstriction, in addition to its water-recovery action on the collecting ducts",
+    "It dilates blood vessels to lower blood pressure"
+   ],
+   "answer": 2,
+   "explanation": "The chapter review states that ADH at high levels causes vasoconstriction in addition to its action on the collecting ducts to recover more water, which is why it is also called vasopressin.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Regulation of Fluid Volume and Composition",
+   "topic_n": 9
+  },
+  {
+   "question": "How can glucose be a diuretic?",
+   "choices": [
+    "Glucose stimulates the release of ADH",
+    "Glucose destroys aquaporin channels in the collecting duct",
+    "Glucose directly raises GFR by dilating the afferent arteriole",
+    "Glucose that is not reabsorbed osmotically attracts and holds water in the filtrate, increasing urine volume"
+   ],
+   "answer": 3,
+   "explanation": "The chapter states that in diabetes mellitus, blood glucose exceeds the available sodium-glucose transporters so glucose appears in the urine, and the osmotic nature of glucose attracts water, leading to its loss in the urine.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Regulation of Fluid Volume and Composition",
+   "topic_n": 9
+  },
+  {
+   "question": "How does lack of protein in the blood cause edema?",
+   "choices": [
+    "Low blood protein raises blood colloid osmotic pressure, forcing water out of capillaries",
+    "With less circulating protein, mainly albumin, the blood's osmotic pressure falls, so less water is pulled into capillaries and hydrostatic pressure pushes water into the tissues",
+    "Low blood protein stops glomerular filtration, backing fluid up into the tissues",
+    "Low blood protein causes the kidneys to retain Na+ until tissues swell"
+   ],
+   "answer": 1,
+   "explanation": "The chapter explains that a deficiency of circulating plasma proteins lowers the osmotic pressure of the blood, tipping the balance toward hydrostatic pressure, which pushes water out of the capillaries into interstitial tissues, producing systemic edema.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "Physiology of Urine Formation",
+   "topic_n": 5
+  },
+  {
+   "question": "Which three electrolytes are most closely regulated by the kidney?",
+   "choices": [
+    "Na+, Ca++, and K+",
+    "Na+, Cl-, and K+",
+    "Ca++, Mg++, and phosphate",
+    "Na+, K+, and HCO3-"
+   ],
+   "answer": 0,
+   "explanation": "The chapter review states that three electrolytes are more closely regulated than others: Na+, Ca++, and K+.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 25 — Critical Thinking Questions (converted)",
+   "topic": "The Urinary System and Homeostasis",
+   "topic_n": 10
+  }
+ ]
 }

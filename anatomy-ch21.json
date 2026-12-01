@@ -1,3 +1,648 @@
 {
- "questions": []
+  "questions": [
+    {
+      "question": "Which of the following cells is phagocytic?",
+      "choices": [
+        "plasma cell",
+        "macrophage",
+        "B cell",
+        "NK cell"
+      ],
+      "answer": 1,
+      "explanation": "Cells of the immune system all come from the hematopoietic system of the bone marrow, and the macrophage is the phagocytic cell among the choices.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Anatomy of the Lymphatic and Immune Systems",
+      "topic_n": 1
+    },
+    {
+      "question": "Which structure allows lymph from the lower right limb to enter the bloodstream?",
+      "choices": [
+        "thoracic duct",
+        "right lymphatic duct",
+        "right lymphatic trunk",
+        "left lymphatic trunk"
+      ],
+      "answer": 0,
+      "explanation": "The lymphatic system's vessels, ducts, and trunks return interstitial fluid to the blood, and lymph from the lower limbs reaches the bloodstream through the thoracic duct.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Anatomy of the Lymphatic and Immune Systems",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the lymphoid nodules is most likely to see food antigens first?",
+      "choices": [
+        "tonsils",
+        "Peyer’s patches",
+        "bronchus-associated lymphoid tissue",
+        "mucosa-associated lymphoid tissue"
+      ],
+      "answer": 0,
+      "explanation": "Secondary lymphoid organs are sites where mature lymphocytes congregate to mount immune responses, and the tonsils are the lymphoid nodules positioned to encounter food antigens first.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Anatomy of the Lymphatic and Immune Systems",
+      "topic_n": 1
+    },
+    {
+      "question": "Which of the following cells is important in the innate immune response?",
+      "choices": [
+        "B cells",
+        "T cells",
+        "macrophages",
+        "plasma cells"
+      ],
+      "answer": 2,
+      "explanation": "Innate immune responses are the first line of physiological defense, and macrophages are innate-response cells, unlike the adaptive B cells, T cells, and plasma cells.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Barrier Defenses and the Innate Immune Response",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following cells would be most active in early, antiviral immune responses the first time one is exposed to pathogen?",
+      "choices": [
+        "macrophage",
+        "T cell",
+        "neutrophil",
+        "natural killer cell"
+      ],
+      "answer": 3,
+      "explanation": "Innate responses occur rapidly on first exposure, and natural killer cells are the innate cells most active early against viruses.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Barrier Defenses and the Innate Immune Response",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following signs is not characteristic of inflammation?",
+      "choices": [
+        "redness",
+        "pain",
+        "cold",
+        "swelling"
+      ],
+      "answer": 2,
+      "explanation": "Inflammation, part of the innate immune response, is characterized by redness, pain, heat, and swelling — cold is not one of its signs.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Barrier Defenses and the Innate Immune Response",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following is not important in the antiviral innate immune response?",
+      "choices": [
+        "interferons",
+        "natural killer cells",
+        "complement",
+        "microphages"
+      ],
+      "answer": 3,
+      "explanation": "The chapter review notes that interferons are induced to protect cells from viruses and that innate responses involve cells and proteins such as complement, but microphages are not important in the antiviral innate response.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Barrier Defenses and the Innate Immune Response",
+      "topic_n": 2
+    },
+    {
+      "question": "Enhanced phagocytosis of a cell by the binding of a specific protein is called ________.",
+      "choices": [
+        "endocytosis",
+        "opsonization",
+        "anaphylaxis",
+        "complement activation"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review describes antibacterial proteins inducing opsonization of certain bacterial species, which is the enhanced phagocytosis produced when a specific protein binds a cell.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Barrier Defenses and the Innate Immune Response",
+      "topic_n": 2
+    },
+    {
+      "question": "Which of the following leads to the redness of inflammation?",
+      "choices": [
+        "increased vascular permeability",
+        "anaphylactic shock",
+        "increased blood flow",
+        "complement activation"
+      ],
+      "answer": 2,
+      "explanation": "The redness of inflammation results from increased blood flow to the affected area during the innate immune response.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Barrier Defenses and the Innate Immune Response",
+      "topic_n": 2
+    },
+    {
+      "question": "T cells that secrete cytokines that help antibody responses are called ________.",
+      "choices": [
+        "Th1",
+        "Th2",
+        "regulatory T cells",
+        "thymocytes"
+      ],
+      "answer": 1,
+      "explanation": "The major functional types of T lymphocytes are helper, regulatory, and cytotoxic T cells, and the Th2 helper cells secrete the cytokines that help antibody responses.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Adaptive Immune Response: T lymphocytes and Their Functional Types",
+      "topic_n": 3
+    },
+    {
+      "question": "The taking in of antigen and digesting it for later presentation is called ________.",
+      "choices": [
+        "antigen presentation",
+        "antigen processing",
+        "endocytosis",
+        "exocytosis"
+      ],
+      "answer": 1,
+      "explanation": "T cells recognize only processed antigen presented in the binding groove of an MHC molecule, so the taking in and digesting of antigen beforehand is antigen processing.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Adaptive Immune Response: T lymphocytes and Their Functional Types",
+      "topic_n": 3
+    },
+    {
+      "question": "Why is clonal expansion so important?",
+      "choices": [
+        "to select for specific cells",
+        "to secrete cytokines",
+        "to kill target cells",
+        "to increase the numbers of specific cells"
+      ],
+      "answer": 3,
+      "explanation": "Clonal expansion matters because it increases the numbers of antigen-specific lymphocytes so an effective adaptive response can be mounted.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Adaptive Immune Response: T lymphocytes and Their Functional Types",
+      "topic_n": 3
+    },
+    {
+      "question": "The elimination of self-reactive thymocytes is called ________.",
+      "choices": [
+        "positive selection.",
+        "negative selection.",
+        "tolerance.",
+        "clonal selection."
+      ],
+      "answer": 1,
+      "explanation": "T cells develop in the thymus, where they are made tolerant to self-antigens; the elimination of self-reactive thymocytes there is negative selection.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Adaptive Immune Response: T lymphocytes and Their Functional Types",
+      "topic_n": 3
+    },
+    {
+      "question": "Which type of T cell is most effective against viruses?",
+      "choices": [
+        "Th1",
+        "Th2",
+        "cytotoxic T cells",
+        "regulatory T cells"
+      ],
+      "answer": 2,
+      "explanation": "Of the major T cell types — helper, regulatory, and cytotoxic — cytotoxic T cells are the type most effective against viruses.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Adaptive Immune Response: T lymphocytes and Their Functional Types",
+      "topic_n": 3
+    },
+    {
+      "question": "Removing functionality from a B cell without killing it is called ________.",
+      "choices": [
+        "clonal selection",
+        "clonal expansion",
+        "clonal deletion",
+        "clonal anergy"
+      ],
+      "answer": 3,
+      "explanation": "B cells have their own mechanisms for tolerance, and a B cell that is rendered nonfunctional without being killed is in a state of clonal anergy.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Adaptive Immune Response: B-lymphocytes and Antibodies",
+      "topic_n": 4
+    },
+    {
+      "question": "Which class of antibody crosses the placenta in pregnant people?",
+      "choices": [
+        "IgM",
+        "IgA",
+        "IgE",
+        "IgG"
+      ],
+      "answer": 3,
+      "explanation": "B cells make five different classes of antibodies, each with its own functions, and IgG is the class that crosses the placenta.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Adaptive Immune Response: B-lymphocytes and Antibodies",
+      "topic_n": 4
+    },
+    {
+      "question": "Which class of antibody has no known function other than as an antigen receptor?",
+      "choices": [
+        "IgM",
+        "IgA",
+        "IgE",
+        "IgD"
+      ],
+      "answer": 3,
+      "explanation": "Of the five antibody classes produced by B cells, IgD has no known function other than as an antigen receptor.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Adaptive Immune Response: B-lymphocytes and Antibodies",
+      "topic_n": 4
+    },
+    {
+      "question": "When does class switching occur?",
+      "choices": [
+        "primary response",
+        "secondary response",
+        "tolerance",
+        "memory response"
+      ],
+      "answer": 0,
+      "explanation": "Class switching occurs during the primary response, when activated B cells begin producing antibody classes other than IgM.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Adaptive Immune Response: B-lymphocytes and Antibodies",
+      "topic_n": 4
+    },
+    {
+      "question": "Which class of antibody is found in mucus?",
+      "choices": [
+        "IgM",
+        "IgA",
+        "IgE",
+        "IgD"
+      ],
+      "answer": 1,
+      "explanation": "Each antibody class has its own functions and locations, and IgA is the class found in mucus and other secretions.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Adaptive Immune Response: B-lymphocytes and Antibodies",
+      "topic_n": 4
+    },
+    {
+      "question": "Which enzymes in macrophages are important for clearing intracellular bacteria?",
+      "choices": [
+        "metabolic",
+        "mitochondrial",
+        "nuclear",
+        "lysosomal"
+      ],
+      "answer": 3,
+      "explanation": "Macrophages clear intracellular bacteria using lysosomal enzymes that digest the engulfed microbes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Immune Response against Pathogens",
+      "topic_n": 5
+    },
+    {
+      "question": "What type of chronic lung disease is caused by a Mycobacterium?",
+      "choices": [
+        "asthma",
+        "emphysema",
+        "tuberculosis",
+        "leprosy"
+      ],
+      "answer": 2,
+      "explanation": "Tuberculosis is the chronic lung disease caused by a Mycobacterium, an intracellular bacterium the immune response struggles to clear.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Immune Response against Pathogens",
+      "topic_n": 5
+    },
+    {
+      "question": "Which type of immune response is most directly effective against bacteria?",
+      "choices": [
+        "natural killer cells",
+        "complement",
+        "cytotoxic T cells",
+        "helper T cells"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review states that bacteria and fungi are especially susceptible to damage by complement proteins, making complement the response most directly effective against bacteria.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Immune Response against Pathogens",
+      "topic_n": 5
+    },
+    {
+      "question": "What is the reason that you have to be immunized with a new influenza vaccine each year?",
+      "choices": [
+        "the vaccine is only protective for a year",
+        "mutation",
+        "macrophage oxidative metabolism",
+        "memory response"
+      ],
+      "answer": 1,
+      "explanation": "Pathogens can evade the body's immune responses, and influenza's continual mutation means each year's vaccine must match newly changed viruses.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Immune Response against Pathogens",
+      "topic_n": 5
+    },
+    {
+      "question": "Which type of immune response works in concert with cytotoxic T cells against virally infected cells?",
+      "choices": [
+        "natural killer cells",
+        "complement",
+        "antibodies",
+        "memory"
+      ],
+      "answer": 0,
+      "explanation": "The chapter review notes that viruses are taken care of by interferons and cytotoxic T cells, and natural killer cells work in concert with cytotoxic T cells against virally infected cells.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "The Immune Response against Pathogens",
+      "topic_n": 5
+    },
+    {
+      "question": "Which type of hypersensitivity involves soluble antigen-antibody complexes?",
+      "choices": [
+        "type I",
+        "type II",
+        "type III",
+        "type IV"
+      ],
+      "answer": 2,
+      "explanation": "Hypersensitivities are over-reactive immune responses, and type III hypersensitivity is the type involving soluble antigen-antibody complexes.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Diseases Associated with Depressed or Overactive Immune Responses",
+      "topic_n": 6
+    },
+    {
+      "question": "What causes the delay in delayed hypersensitivity?",
+      "choices": [
+        "inflammation",
+        "cytokine release",
+        "recruitment of immune cells",
+        "histamine release"
+      ],
+      "answer": 2,
+      "explanation": "Delayed hypersensitivity is delayed because its symptoms depend on the recruitment of immune cells to the site, which takes time.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Diseases Associated with Depressed or Overactive Immune Responses",
+      "topic_n": 6
+    },
+    {
+      "question": "Which of the following is a critical feature of immediate hypersensitivity?",
+      "choices": [
+        "inflammation",
+        "cytotoxic T cells",
+        "recruitment of immune cells",
+        "histamine release"
+      ],
+      "answer": 3,
+      "explanation": "Immediate hypersensitivity is an over-reactive response whose critical feature is histamine release.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Diseases Associated with Depressed or Overactive Immune Responses",
+      "topic_n": 6
+    },
+    {
+      "question": "Which of the following is an autoimmune disease of the heart?",
+      "choices": [
+        "rheumatoid arthritis",
+        "lupus",
+        "rheumatic fever",
+        "Hashimoto’s thyroiditis"
+      ],
+      "answer": 2,
+      "explanation": "Autoimmune diseases arise when the immune system attacks the body because of a breakdown of immunological tolerance, and rheumatic fever is the autoimmune disease of the heart.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Diseases Associated with Depressed or Overactive Immune Responses",
+      "topic_n": 6
+    },
+    {
+      "question": "What drug is used to counteract the effects of anaphylactic shock?",
+      "choices": [
+        "epinephrine",
+        "antihistamines",
+        "antibiotics",
+        "aspirin"
+      ],
+      "answer": 0,
+      "explanation": "Anaphylactic shock is the most severe immediate hypersensitivity reaction, and epinephrine is the drug used to counteract its effects.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Diseases Associated with Depressed or Overactive Immune Responses",
+      "topic_n": 6
+    },
+    {
+      "question": "Which of the following terms means “many genes”?",
+      "choices": [
+        "polymorphism",
+        "polygeny",
+        "polypeptide",
+        "multiple alleles"
+      ],
+      "answer": 1,
+      "explanation": "MHC diversity, central to transplant matching, reflects polygeny, the term meaning “many genes.”",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Transplantation and Cancer Immunology",
+      "topic_n": 7
+    },
+    {
+      "question": "Why do we have natural antibodies?",
+      "choices": [
+        "We don’t know why.",
+        "immunity to environmental bacteria",
+        "immunity to transplants",
+        "from clonal selection"
+      ],
+      "answer": 1,
+      "explanation": "The chapter review notes that blood must be typed because natural antibodies against mismatched blood would destroy it, and these natural antibodies arise through immunity to environmental bacteria.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Transplantation and Cancer Immunology",
+      "topic_n": 7
+    },
+    {
+      "question": "Which type of cancer is associated with HIV disease?",
+      "choices": [
+        "Kaposi’s sarcoma",
+        "melanoma",
+        "lymphoma",
+        "renal cell carcinoma"
+      ],
+      "answer": 0,
+      "explanation": "The immune response also works to control and eradicate cancer, and Kaposi’s sarcoma is the cancer associated with HIV disease.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Transplantation and Cancer Immunology",
+      "topic_n": 7
+    },
+    {
+      "question": "How does cyclosporine A work?",
+      "choices": [
+        "suppresses antibodies",
+        "suppresses T cells",
+        "suppresses macrophages",
+        "suppresses neutrophils"
+      ],
+      "answer": 1,
+      "explanation": "Transplanted organs can be successful with the use of immunosuppressive drugs, and cyclosporine A works by suppressing T cells.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Transplantation and Cancer Immunology",
+      "topic_n": 7
+    },
+    {
+      "question": "What disease is associated with bone marrow transplants?",
+      "choices": [
+        "diabetes mellitus type I",
+        "melanoma",
+        "headache",
+        "graft-versus-host disease"
+      ],
+      "answer": 3,
+      "explanation": "Transplantation requires managing the immune response to prevent complications, and graft-versus-host disease is the disease associated with bone marrow transplants.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Review Questions",
+      "topic": "Transplantation and Cancer Immunology",
+      "topic_n": 7
+    },
+    {
+      "question": "Describe the flow of lymph from its origins in interstitial fluid to its emptying into the venous bloodstream.",
+      "choices": [
+        "Interstitial fluid is absorbed directly into blood capillaries, carried to the heart in veins, and only the excess that remains becomes lymph in the lymph nodes.",
+        "Interstitial fluid enters lymphatic capillaries and becomes lymph, flows through larger lymphatic vessels and lymph nodes into lymphatic trunks, and then enters the thoracic duct or right lymphatic duct, which empty into the subclavian veins.",
+        "Lymph is formed in the lymph nodes, flows outward through lymphatic vessels into the tissues, and returns to the blood through the lymphatic capillaries.",
+        "Interstitial fluid enters lymphatic capillaries, passes through lymphatic trunks into the cisterna chyli, and is pumped by the heart through the thoracic duct into the aorta."
+      ],
+      "answer": 1,
+      "explanation": "Lymph flows from the lymphatic capillaries, through lymphatic vessels and nodes, into the lymphatic ducts located at the junction of the jugular and subclavian veins in the neck.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Critical Thinking Questions (converted)",
+      "topic": "Anatomy of the Lymphatic and Immune Systems",
+      "topic_n": 1
+    },
+    {
+      "question": "Describe the process of inflammation in an area that has been traumatized, but not infected.",
+      "choices": [
+        "Inflammation cannot begin until phagocytes recognize pathogen molecules with pattern recognition receptors, so a sterile injury produces no inflammatory response.",
+        "Antibodies produced by plasma cells bind the damaged tissue and activate complement, which is what dilates the local blood vessels and recruits phagocytes.",
+        "The released contents of injured cells stimulate mast cells to release histamine and other mediators, which dilate local blood vessels and increase their permeability, while leukotrienes and other signals recruit phagocytes that clear the debris and set the stage for repair.",
+        "Damaged cells are removed only after cytotoxic T cells destroy them, and the swelling comes from fluid released by the dying cells themselves."
+      ],
+      "answer": 2,
+      "explanation": "Inflammation does not have to be initiated by an infection; the release of damaged cellular contents into the site of injury is enough to stimulate the response, with histamine causing vasodilation and increased permeability and leukotrienes recruiting neutrophils by chemotaxis.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Critical Thinking Questions (converted)",
+      "topic": "Barrier Defenses and the Innate Immune Response",
+      "topic_n": 2
+    },
+    {
+      "question": "Describe two early induced responses and what pathogens they affect.",
+      "choices": [
+        "Interferons, secreted by virus-infected cells, induce neighboring cells to make antiviral proteins that protect them against viruses; mannose-binding protein and C-reactive protein, made in the liver, bind bacterial cell wall components and opsonize bacteria for phagocytosis.",
+        "Interferons bind to bacterial cell walls and opsonize bacteria, while C-reactive protein induces virus-infected cells to make antiviral proteins.",
+        "The complement cascade forms membrane-attack complexes against viruses, and antibodies secreted by plasma cells neutralize bacteria during the first hours of infection.",
+        "Natural killer cells induce apoptosis in bacteria, and cytotoxic T cells release interferons that protect neighboring cells from bacterial invasion."
+      ],
+      "answer": 0,
+      "explanation": "Early induced proteins are made as needed early in the innate response: interferons protect cells from viruses in their vicinity, and mannose-binding protein and C-reactive protein bind bacterial cell wall polysaccharides so phagocytes can opsonize the bacteria.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Critical Thinking Questions (converted)",
+      "topic": "Barrier Defenses and the Innate Immune Response",
+      "topic_n": 2
+    },
+    {
+      "question": "Describe the processing and presentation of an intracellular antigen.",
+      "choices": [
+        "The antigen is taken in by endocytosis, digested in a vesicle, and loaded onto MHC class II molecules that present it to helper T cells.",
+        "The infected cell displays the whole, unprocessed antigen on its surface, where a T cell receptor binds it directly without any MHC molecule.",
+        "The antigen is broken down by lysosomal enzymes after phagocytosis and presented on MHC class I molecules to helper T cells.",
+        "Proteins in the cytosol are cleaved by the proteasome, the fragments are carried into the endoplasmic reticulum by the TAP system, loaded onto MHC class I molecules, and transported to the cell surface, where they can stimulate a cytotoxic T cell response."
+      ],
+      "answer": 3,
+      "explanation": "Intracellular antigens are processed in the cytosol by the proteasome and brought into the endoplasmic reticulum by the transporter associated with antigen processing (TAP), where they interact with class I MHC molecules before reaching the cell surface.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Critical Thinking Questions (converted)",
+      "topic": "The Adaptive Immune Response: T lymphocytes and Their Functional Types",
+      "topic_n": 3
+    },
+    {
+      "question": "Describe clonal selection and expansion.",
+      "choices": [
+        "All lymphocytes divide at the same rate when any antigen appears, and the ones that happen to survive become the responding population.",
+        "Antigen binds only to those lymphocytes that have receptors specific to it, selecting them for activation; the selected cells then proliferate rapidly by mitosis, forming clones of identical cells that include effector cells and memory cells in numbers large enough to control the pathogen.",
+        "Clonal selection is the elimination of self-reactive lymphocytes in the thymus and bone marrow, and clonal expansion is the later destruction of those clones in the tissues.",
+        "Lymphocytes first expand into a large population and are then given receptors at random, so that a few of them match the antigen by chance."
+      ],
+      "answer": 1,
+      "explanation": "Clonal selection is the process of antigen binding only to those T cells that have receptors specific to that antigen, and their rapid proliferation, called clonal expansion, makes the immune response strong enough to effectively control a pathogen.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Critical Thinking Questions (converted)",
+      "topic": "The Adaptive Immune Response: T lymphocytes and Their Functional Types",
+      "topic_n": 3
+    },
+    {
+      "question": "Describe how secondary B cell responses are developed.",
+      "choices": [
+        "A secondary response develops when a different antigen is encountered, forcing the B cells to begin a new primary response with higher antibody levels.",
+        "During the secondary response, naïve B cells slowly expand over several days and produce mainly IgM, just as in the primary response, but the response lasts longer.",
+        "During the primary response, clonal expansion of an activated B cell produces memory B cells alongside plasma cells; when the same antigen is encountered again, these memory cells rapidly differentiate into more plasma cells and memory B cells, producing a response with no time delay and much higher antibody levels, dominated by IgG.",
+        "Secondary responses are produced by plasma cells that survive from the primary response and resume secreting the same low levels of IgM when the antigen returns."
+      ],
+      "answer": 2,
+      "explanation": "Memory B cells result from the clonal expansion of an activated B cell during the primary response and lead to a stronger and faster secondary response, in which IgG is the main antibody because class switching occurred during the primary response.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Critical Thinking Questions (converted)",
+      "topic": "The Adaptive Immune Response: B-lymphocytes and Antibodies",
+      "topic_n": 4
+    },
+    {
+      "question": "Describe the role of IgM in immunity.",
+      "choices": [
+        "IgM is usually the first antibody made during a primary response; built from five four-chain units with 10 antigen-binding sites, it binds well to bacterial surfaces and is excellent at activating the complement cascade, promoting chemotaxis, opsonization, and cell lysis early in the response.",
+        "IgM is the antibody that crosses the placenta to protect the developing fetus and is the main antibody of secondary responses in the blood.",
+        "IgM is secreted as a dimer into mucus, saliva, and tears, where it is the only antibody that leaves the interior of the body to protect body surfaces.",
+        "IgM binds by its Fc region to mast cells, so that when it is cross-linked by an allergen it triggers the degranulation behind allergies and anaphylaxis."
+      ],
+      "answer": 0,
+      "explanation": "IgM is usually the first antibody made during a primary response, and its 10 antigen-binding sites and large shape make it very effective against bacteria early on, in part because it is excellent at binding complement proteins and activating the complement cascade.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Critical Thinking Questions (converted)",
+      "topic": "The Adaptive Immune Response: B-lymphocytes and Antibodies",
+      "topic_n": 4
+    },
+    {
+      "question": "Describe how seroconversion works in HIV disease.",
+      "choices": [
+        "Seroconversion is the point at which HIV levels in the blood rise sharply while antibody levels fall, marking the final stage of AIDS.",
+        "During seroconversion, anti-HIV antibodies eliminate the virus from the blood completely, so the patient is cured even though the antibodies remain detectable.",
+        "Seroconversion occurs when the virus mutates into a form that antibodies can no longer recognize, so antibody levels drop to zero within the first months of infection.",
+        "As the adaptive response develops, anti-HIV antibody levels in the blood rise and detectable virus levels decline in a reciprocal relationship; the antibodies are an important diagnostic marker but are not sufficient to clear the virus, and CD4 T cell levels continue to fall over the following years."
+      ],
+      "answer": 3,
+      "explanation": "Seroconversion is the reciprocal relationship between virus levels in the blood and antibody levels — as antibody levels rise, virus levels decline — but in HIV disease the antibody response is ineffective at controlling the disease, which progresses toward AIDS.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Critical Thinking Questions (converted)",
+      "topic": "The Immune Response against Pathogens",
+      "topic_n": 5
+    },
+    {
+      "question": "Describe tuberculosis and the innocent bystander effect.",
+      "choices": [
+        "Tuberculosis bacteria secrete toxins that directly destroy lung tissue, and the innocent bystander effect is the damage these toxins cause to the heart valves.",
+        "Mycobacterium tuberculosis resists the lysosomal enzymes of the macrophages that ingest it and persists in the host, causing chronic disease; the innocent bystander effect is the damage the ongoing immune response itself inflicts on surrounding uninfected tissues, as healthy cells are injured along with the infected ones the response is attacking.",
+        "In tuberculosis, antibodies against the bacterial M protein cross-react with a self-antigen, and the innocent bystander effect is this cross-reaction breaking tolerance.",
+        "Tuberculosis is cleared quickly by complement proteins, and the innocent bystander effect is the brief swelling caused by the membrane-attack complex forming on nearby blood cells."
+      ],
+      "answer": 1,
+      "explanation": "M. tuberculosis has evolved a complex cell wall resistant to the digestive enzymes of macrophages and so persists in the host causing chronic tuberculosis, while the immune response directed at the infection also damages uninfected bystander tissue.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Critical Thinking Questions (converted)",
+      "topic": "The Immune Response against Pathogens",
+      "topic_n": 5
+    },
+    {
+      "question": "Describe anaphylactic shock in someone sensitive to peanuts?",
+      "choices": [
+        "Peanut antigen forms soluble immune complexes that precipitate along blood vessel linings, activating complement and causing inflammation over several days.",
+        "Sensitized T cells secrete cytokines that recruit macrophages to the gut over 24 to 72 hours, producing a delayed reaction to the peanuts.",
+        "Peanut allergen cross-links the peanut-specific IgE bound to mast cells throughout the body, causing systemic mast cell degranulation; the released mediators produce a drop in blood pressure (shock) and contraction of bronchial smooth muscle, which can be fatal within 20 to 30 minutes if untreated and is counteracted with epinephrine.",
+        "Peanut-specific IgG coats the person’s red blood cells and triggers their lysis by complement proteins, causing shock through loss of blood."
+      ],
+      "answer": 2,
+      "explanation": "Anaphylactic shock is caused by systemic mast cell degranulation when an allergen is eaten, as with peanuts, producing a drop in blood pressure with contractions of bronchial smooth muscle, and epinephrine is used to counteract it because it raises blood pressure and relaxes bronchial smooth muscle.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Critical Thinking Questions (converted)",
+      "topic": "Diseases Associated with Depressed or Overactive Immune Responses",
+      "topic_n": 6
+    },
+    {
+      "question": "Describe rheumatic fever and how tolerance is broken.",
+      "choices": [
+        "Rheumatic fever is a type I hypersensitivity in which IgE against Streptococcus triggers mast cell degranulation in the heart after each strep throat infection.",
+        "Tolerance is broken when the thymus fails to delete any self-reactive T cells during development, so rheumatic fever develops in childhood before any infection occurs.",
+        "The Streptococcus bacterium infects the heart valves directly and destroys them, and tolerance plays no role because no self-antigen is attacked.",
+        "After infection with Streptococcus bacteria, antibodies to the pathogen’s M protein cross-react with an antigenic component of heart myosin; this cross-reaction breaks immunological tolerance, and the bound antibodies activate complement proteins, damaging the heart, especially the heart valves."
+      ],
+      "answer": 3,
+      "explanation": "In rheumatic fever, an immune response to a component of the bacterium cross-reacts with a self-antigen: antibodies to the streptococcal M protein bind heart myosin and activate complement, damaging the heart, especially the heart valves.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Critical Thinking Questions (converted)",
+      "topic": "Diseases Associated with Depressed or Overactive Immune Responses",
+      "topic_n": 6
+    },
+    {
+      "question": "Describe how stress affects immune responses.",
+      "choices": [
+        "Hormones released during the stress response, including epinephrine, cortisol, and other corticosteroids, suppress T cell immune responses, which can result in a weakened immune system; long-term stress is also associated with an increase in stress-related diseases such as hypertension and coronary artery disease.",
+        "Stress hormones stimulate the production of lymphocytes and antibodies, so chronic stress strengthens adaptive immunity and lowers the risk of infection.",
+        "Stress affects only the barrier defenses, drying the skin and mucous membranes, and has no effect on T cell or antibody responses.",
+        "Stress raises body temperature and activates the complement cascade, producing a constant state of inflammation that destroys pathogens before they can infect."
+      ],
+      "answer": 0,
+      "explanation": "Stress-response hormones such as cortisol and corticosteroids suppress T cell immune responses, weakening the immune system, and long-term stress is associated with stress-related diseases such as hypertension and coronary artery disease.",
+      "source": "OpenStax Anatomy and Physiology 2e, Ch. 21 — Critical Thinking Questions (converted)",
+      "topic": "Diseases Associated with Depressed or Overactive Immune Responses",
+      "topic_n": 6
+    }
+  ]
 }

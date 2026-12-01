@@ -1,3 +1,550 @@
 {
- "questions": []
+ "questions": [
+  {
+   "answer": 0,
+   "choices": [
+    "tunica intima",
+    "tunica media",
+    "tunica externa",
+    "lumen"
+   ],
+   "explanation": "The tunica intima is a thin layer composed of a simple squamous epithelium known as endothelium and a small amount of connective tissue.",
+   "question": "The endothelium is found in the ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Structure and Function of Blood Vessels",
+   "topic_n": 1
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "vasoconstriction",
+    "vasodilation",
+    "capillary permeability",
+    "both vasoconstriction and vasodilation"
+   ],
+   "explanation": "The nervi vasorum are the small nerves supplying the walls of blood vessels, and through them blood flow is influenced by both vasoconstriction and vasodilation in the vessel walls.",
+   "question": "Nervi vasorum control ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Structure and Function of Blood Vessels",
+   "topic_n": 1
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "endothelium",
+    "smooth muscle fibers",
+    "elastic fibers",
+    "collagenous fibers"
+   ],
+   "explanation": "Arteries closer to the heart are elastic arteries, whose tunica media contains a high percentage of elastic fibers so the walls can withstand and smooth out the pressure of blood ejected from the heart.",
+   "question": "Closer to the heart, arteries would be expected to have a higher percentage of ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Structure and Function of Blood Vessels",
+   "topic_n": 1
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "thick walled, small lumens, low pressure, lack valves",
+    "thin walled, large lumens, low pressure, have valves",
+    "thin walled, small lumens, high pressure, have valves",
+    "thick walled, large lumens, high pressure, lack valves"
+   ],
+   "explanation": "The venous system is a lower-pressure system, containing veins that have larger lumens and thinner walls than arteries, and many veins have valves that prevent backflow.",
+   "question": "Which of the following best describes veins?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Structure and Function of Blood Vessels",
+   "topic_n": 1
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "capillary bed",
+    "fenestrated capillary",
+    "sinusoid capillary",
+    "metarteriole"
+   ],
+   "explanation": "Sinusoid capillaries are an especially leaky type of capillary, found in the liver and certain other tissues, whose large gaps allow large molecules and even cells to pass across their walls.",
+   "question": "An especially leaky type of capillary found in the liver and certain other tissues is called a ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Structure and Function of Blood Vessels",
+   "topic_n": 1
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "systolic pressure",
+    "diastolic pressure",
+    "pulse pressure",
+    "mean arterial pressure"
+   ],
+   "explanation": "The components of blood pressure include systolic pressure, which results from ventricular contraction, and diastolic pressure, which results from ventricular relaxation.",
+   "question": "In a blood pressure measurement of 110/70, the number 70 is the ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Blood Flow, Blood Pressure, and Resistance",
+   "topic_n": 2
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "is compliant",
+    "reduces blood flow",
+    "is a resistance artery",
+    "has a thin wall and irregular lumen"
+   ],
+   "explanation": "Compliance is one of the variables affecting blood flow and blood pressure, and a healthy elastic artery is compliant, expanding and recoiling as blood is ejected from the heart.",
+   "question": "A healthy elastic artery ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Blood Flow, Blood Pressure, and Resistance",
+   "topic_n": 2
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The longer the vessel, the lower the resistance and the greater the flow.",
+    "As blood volume decreases, blood pressure and blood flow also decrease.",
+    "Increased viscosity increases blood flow.",
+    "All of the above are true."
+   ],
+   "explanation": "Blood volume is one of the variables affecting blood flow and blood pressure in the systemic circulation, so as blood volume decreases, blood pressure and blood flow also decrease.",
+   "question": "Which of the following statements is true?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Blood Flow, Blood Pressure, and Resistance",
+   "topic_n": 2
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "slight increase in resistance",
+    "huge increase in resistance",
+    "slight decrease in resistance",
+    "huge decrease in resistance"
+   ],
+   "explanation": "In the arterial system, slight vasodilation greatly decreases resistance and increases flow, whereas slight vasoconstriction greatly increases resistance and decreases flow.",
+   "question": "Slight vasodilation in an arteriole prompts a ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Blood Flow, Blood Pressure, and Resistance",
+   "topic_n": 2
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "blood pressure within the vein",
+    "blood flow within the vein",
+    "return of blood to the heart",
+    "all of the above"
+   ],
+   "explanation": "In the venous system, constriction increases blood pressure as it does in arteries, causes the vessel lumen to become more rounded so resistance decreases and blood flow increases, and helps to return blood to the heart.",
+   "question": "Venoconstriction increases which of the following?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Blood Flow, Blood Pressure, and Resistance",
+   "topic_n": 2
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "greater than colloid osmotic pressure at the venous end of the capillary bed",
+    "the pressure exerted by fluid in an enclosed space",
+    "about zero at the midpoint of a capillary bed",
+    "all of the above"
+   ],
+   "explanation": "Hydrostatic pressure is the pressure exerted by fluid in an enclosed space, and in the capillary bed the capillary hydrostatic pressure is the force that drives filtration.",
+   "question": "Hydrostatic pressure is ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Capillary Exchange",
+   "topic_n": 3
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "adding the capillary hydrostatic pressure to the interstitial fluid hydrostatic pressure",
+    "subtracting the fluid drained by the lymphatic vessels from the total fluid in the interstitial fluid",
+    "adding the blood colloid osmotic pressure to the capillary hydrostatic pressure",
+    "subtracting the blood colloid osmotic pressure from the capillary hydrostatic pressure"
+   ],
+   "explanation": "Net filtration pressure is calculated by subtracting the blood colloid osmotic pressure, which drives reabsorption, from the capillary hydrostatic pressure, which drives filtration.",
+   "question": "Net filtration pressure is calculated by ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Capillary Exchange",
+   "topic_n": 3
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "In one day, more fluid exits the capillary through filtration than enters through reabsorption.",
+    "In one day, approximately 35 mm of blood are filtered and 7 mm are reabsorbed.",
+    "In one day, the capillaries of the lymphatic system absorb about 20.4 liters of fluid.",
+    "None of the above are true."
+   ],
+   "explanation": "Filtration predominates at the arterial end of the capillary and reabsorption at the venule end, and over the course of a day more fluid exits the capillaries through filtration than returns through reabsorption, with the excess drained by the lymphatic system.",
+   "question": "Which of the following statements is true?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Capillary Exchange",
+   "topic_n": 3
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "baroreceptors",
+    "angioreceptors",
+    "the cardiomotor mechanism",
+    "the cardiovascular center"
+   ],
+   "explanation": "Neural mechanisms regulating blood pressure include the cardiovascular centers in the medulla oblongata, together with baroreceptors and chemoreceptors that monitor blood conditions.",
+   "question": "Clusters of neurons in the medulla oblongata that regulate blood pressure are known collectively as ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Homeostatic Regulation of the Vascular System",
+   "topic_n": 4
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "decreased blood pressure prompts the release of renin from the liver",
+    "aldosterone prompts increased urine output",
+    "aldosterone prompts the kidneys to reabsorb sodium",
+    "all of the above"
+   ],
+   "explanation": "Endocrine controls of blood pressure include the renin-angiotensin-aldosterone mechanism, in which aldosterone prompts the kidneys to reabsorb sodium, and with it water, helping restore blood volume and pressure.",
+   "question": "In the renin-angiotensin-aldosterone mechanism, ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Homeostatic Regulation of the Vascular System",
+   "topic_n": 4
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "muscle contraction promotes venous return to the heart",
+    "ventricular contraction strength is decreased",
+    "vascular smooth muscle responds to stretch",
+    "endothelins dilate muscular arteries"
+   ],
+   "explanation": "Autoregulation is the local control of vasodilation and constriction by chemical signals and the myogenic response, in which vascular smooth muscle contracts in response to stretch.",
+   "question": "In the myogenic response, ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Homeostatic Regulation of the Vascular System",
+   "topic_n": 4
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "hypovolemic shock",
+    "anaphylactic shock",
+    "obstructive shock",
+    "hemorrhagic shock"
+   ],
+   "explanation": "Hypovolemic shock is a form of circulatory shock caused by an abnormally low volume of blood, which in young children commonly results from severe fluid loss through diarrhea or vomiting.",
+   "question": "A form of circulatory shock common in young children with severe diarrhea or vomiting is ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Homeostatic Regulation of the Vascular System",
+   "topic_n": 4
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "aortic valve",
+    "ascending aorta",
+    "aortic arch",
+    "thoracic aorta"
+   ],
+   "explanation": "The main regions of the aorta are the ascending aorta, aortic arch, and descending aorta, and the coronary arteries branch from the ascending aorta.",
+   "question": "The coronary arteries branch off of the ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Circulatory Pathways",
+   "topic_n": 5
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The left and right common carotid arteries both branch off of the brachiocephalic trunk.",
+    "The brachial artery is the distal branch of the axillary artery.",
+    "The radial and ulnar arteries join to form the palmar arch.",
+    "All of the above are true."
+   ],
+   "explanation": "In the forearm, the brachial artery divides into the radial and ulnar arteries, which join in the hand to form the palmar arch.",
+   "question": "Which of the following statements is true?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Circulatory Pathways",
+   "topic_n": 5
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "superior mesenteric artery",
+    "inferior mesenteric artery",
+    "celiac trunk",
+    "splenic artery"
+   ],
+   "explanation": "The celiac trunk is a major branch of the abdominal aorta whose branches give rise to the arteries serving the stomach, pancreas, and liver.",
+   "question": "Arteries serving the stomach, pancreas, and liver all branch from the ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Circulatory Pathways",
+   "topic_n": 5
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "drain blood from the right and left internal jugular veins",
+    "drain blood from the right and left subclavian veins",
+    "drain into the superior vena cava",
+    "all of the above are true"
+   ],
+   "explanation": "Each brachiocephalic vein is formed by the union of the internal jugular and subclavian veins on its side, and the right and left brachiocephalic veins join to form the superior vena cava.",
+   "question": "The right and left brachiocephalic veins ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Circulatory Pathways",
+   "topic_n": 5
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "liver",
+    "hypothalamus",
+    "spleen",
+    "left atrium"
+   ],
+   "explanation": "The hepatic portal system carries blood from the digestive organs to the liver for processing before it enters the systemic circulation.",
+   "question": "The hepatic portal system delivers blood from the digestive organs to the ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Circulatory Pathways",
+   "topic_n": 5
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "clusters of blood-filtering cells in the placenta",
+    "masses of pluripotent stem cells scattered throughout the fetal bone marrow",
+    "vascular tubes that give rise to the embryonic tubular heart",
+    "masses of developing blood vessels and formed elements scattered throughout the embryonic disc"
+   ],
+   "explanation": "Blood vessels and formed elements develop from hemangioblasts and angioblasts that together form blood islands, masses of developing blood vessels and formed elements scattered throughout the embryo.",
+   "question": "Blood islands are ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Development of Blood Vessels and Fetal Circulation",
+   "topic_n": 6
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Two umbilical veins carry oxygen-depleted blood from the fetal circulation to the placenta.",
+    "One umbilical vein carries oxygen-rich blood from the placenta to the fetal heart.",
+    "Two umbilical arteries carry oxygen-depleted blood to the fetal lungs.",
+    "None of the above are true."
+   ],
+   "explanation": "The placenta supplies blood rich in oxygen and nutrients to the fetus via the single umbilical vein, while the two umbilical arteries remove wastes in oxygen-depleted blood to the placenta.",
+   "question": "Which of the following statements is true?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Development of Blood Vessels and Fetal Circulation",
+   "topic_n": 6
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "fetal blood to flow from the right atrium to the left atrium",
+    "fetal blood to flow from the right ventricle to the left ventricle",
+    "most freshly oxygenated blood to flow into the fetal heart",
+    "most oxygen-depleted fetal blood to flow directly into the fetal pulmonary trunk"
+   ],
+   "explanation": "The ductus venosus is a fetal shunt that carries freshly oxygenated blood high in nutrients from the umbilical vein toward the fetal heart, bypassing the liver.",
+   "question": "The ductus venosus is a shunt that allows ________.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Review Questions",
+   "topic": "Development of Blood Vessels and Fetal Circulation",
+   "topic_n": 6
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Their walls contain the thickest tunica media of any vessel, which lets them withstand the highest blood pressures in the body.",
+    "Their smooth muscle can change their small diameter, and even slight constriction or dilation greatly changes resistance and therefore blood flow.",
+    "They contain valves that resist the backflow of blood away from the capillary beds.",
+    "Their surrounding capillary beds resist the diffusion of gases and nutrients into the tissues."
+   ],
+   "explanation": "In the arterial system, slight vasoconstriction of the arterioles greatly increases resistance and decreases flow, whereas slight vasodilation greatly decreases resistance, making the arterioles the main site where resistance is controlled.",
+   "question": "Arterioles are often referred to as resistance vessels. Why?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Blood Flow, Blood Pressure, and Resistance",
+   "topic_n": 2
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Decrease, because constricted vessels hold a smaller volume of blood, so the blood exerts less pressure on their walls.",
+    "Decrease, because greater resistance slows blood flow, and slower-moving blood always exerts lower pressure.",
+    "Increase, because vasoconstriction narrows the vessels and raises resistance, and as resistance increases, blood pressure increases.",
+    "Increase, because vasoconstriction makes the heart relax more fully between beats, which raises diastolic pressure."
+   ],
+   "explanation": "The chapter states that in the arterial system, as resistance increases, blood pressure increases and flow decreases, so cocaine-induced vasoconstriction raises blood pressure.",
+   "question": "Cocaine use causes vasoconstriction. Is this likely to increase or decrease blood pressure, and why?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Blood Flow, Blood Pressure, and Resistance",
+   "topic_n": 2
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "a venule",
+    "a vein",
+    "a capillary",
+    "an arteriole"
+   ],
+   "explanation": "Venules are small vessels that conduct blood toward the heart and have only a very thin tunica externa and a tunica media containing just a few smooth muscle fibers and connective tissue.",
+   "question": "A blood vessel with a few smooth muscle fibers and connective tissue, and only a very thin tunica externa conducts blood toward the heart. What type of vessel is this?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Structure and Function of Blood Vessels",
+   "topic_n": 1
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Pulse pressure is 45 mm Hg and mean arterial pressure is 115 mm Hg, so the pulse pressure is normal but the MAP is high.",
+    "Pulse pressure is 215 mm Hg and mean arterial pressure is 100 mm Hg, so the pulse pressure is high but the MAP is normal.",
+    "Pulse pressure is 30 mm Hg and mean arterial pressure is 95 mm Hg, so both values are low.",
+    "Pulse pressure is 45 mm Hg and mean arterial pressure is 100 mm Hg, and both values fall within the normal range."
+   ],
+   "explanation": "Pulse pressure is systolic pressure minus diastolic pressure (130 − 85 = 45 mm Hg), and mean arterial pressure is diastolic pressure plus one-third of the pulse pressure (85 + 15 = 100 mm Hg), both within normal limits.",
+   "question": "You measure a patient’s blood pressure at 130/85. Calculate the patient’s pulse pressure and mean arterial pressure. Determine whether each pressure is low, normal, or high.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Blood Flow, Blood Pressure, and Resistance",
+   "topic_n": 2
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Her skeletal muscles contract so often during the day that they squeeze her veins shut, trapping blood in her legs and blocking its return.",
+    "Because she stands still and is otherwise inactive, her leg muscles rarely contract, so blood pools in her veins instead of being pumped toward the heart, producing swelling in her feet and ankles and reducing venous return and cardiac output.",
+    "The skeletal muscle pump pushes arterial blood down into her feet faster than her veins can carry it away, so fluid accumulates in her tissues.",
+    "Standing holds the valves in her veins open, letting blood flow backward out of the heart and away from her brain and lungs."
+   ],
+   "explanation": "The skeletal muscle pump works with the valves in the veins to promote venous return when the leg muscles contract; without that activity, blood pools in the lower limbs, causing edema and lowering the return of blood to the heart.",
+   "question": "An obese patient comes to the clinic complaining of swollen feet and ankles, fatigue, shortness of breath, and often feeling “spaced out.” She is a cashier in a grocery store, a job that requires her to stand all day. Outside of work, she engages in no physical activity. She confesses that, because of her weight, she finds even walking uncomfortable. Explain how the skeletal muscle pump might play a role in this patient’s signs and symptoms.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Blood Flow, Blood Pressure, and Resistance",
+   "topic_n": 2
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "Net filtration pressure would increase, because dangerously low blood pressure forces more fluid out of the capillaries into the tissues.",
+    "Net filtration pressure would not change, because it is determined only by the blood colloid osmotic pressure, which is normal.",
+    "Net filtration pressure would decrease, because low blood pressure lowers the capillary hydrostatic pressure that drives filtration while the opposing blood colloid osmotic pressure stays the same.",
+    "Net filtration pressure would increase, because a normal blood colloid osmotic pressure pulls extra fluid out of the capillaries."
+   ],
+   "explanation": "Net filtration pressure is calculated by subtracting the blood colloid osmotic pressure from the capillary hydrostatic pressure, so when low blood pressure lowers capillary hydrostatic pressure and colloid osmotic pressure is unchanged, net filtration pressure falls.",
+   "question": "A patient arrives at the emergency department with dangerously low blood pressure. The patient’s blood colloid osmotic pressure is normal. How would you expect this situation to affect the patient’s net filtration pressure?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Capillary Exchange",
+   "topic_n": 3
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "False — plasma proteins are too large to cross most capillary walls, so they remain in the blood and generate the blood colloid osmotic pressure; facilitated diffusion moves only small molecules such as glucose and amino acids.",
+    "True — plasma proteins cross the capillary cell membrane by facilitated diffusion through carrier proteins embedded in it.",
+    "True — plasma proteins are small enough to diffuse freely across capillary walls, which is why tissue fluid has the same protein concentration as plasma.",
+    "False — plasma proteins cross the capillary wall by simple diffusion down their concentration gradient, not by facilitated diffusion."
+   ],
+   "explanation": "The bulk flow of capillary and tissue fluid occurs via filtration and reabsorption, while diffusion is limited to small molecules; the plasma proteins stay in the blood, where they are responsible for the blood colloid osmotic pressure.",
+   "question": "True or false? The plasma proteins suspended in blood cross the capillary cell membrane and enter the tissue fluid via facilitated diffusion. Explain your thinking.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Capillary Exchange",
+   "topic_n": 3
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "Her vessels have dilated so widely that too much blood floods the brain, causing confusion, and the thirst comes from fluid shifting out of the blood into the tissues.",
+    "A rise in blood colloid osmotic pressure is pulling water out of her brain cells, which causes both the confusion and the sensation of thirst.",
+    "Her heart is pumping too much blood into her veins, backing blood up so that too little reaches the tissues and they become dehydrated.",
+    "The pressure reflects a severe loss of blood volume: too little blood returns to the heart, so the brain is underperfused and she is confused, while the drop in blood volume triggers intense thirst to restore it."
+   ],
+   "explanation": "A blood pressure of 70/45 with confusion and thirst fits hypovolemic shock, a form of circulatory shock caused by an abnormally low volume of blood, which reduces venous return and perfusion of the brain.",
+   "question": "A patient arrives in the emergency department with a blood pressure of 70/45 confused and complaining of thirst. Why?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Homeostatic Regulation of the Vascular System",
+   "topic_n": 4
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "Nitric oxide is highly toxic to the tunica intima, so the body destroys it before it can damage the vessel wall.",
+    "Nitric oxide is a local vasodilator signal, and its rapid breakdown confines its effect to the immediate area where it was released, so a tissue can adjust its own blood flow without lowering pressure throughout the body.",
+    "Nitric oxide must quickly be converted into endothelin so that it can constrict vessels instead of dilating them.",
+    "Nitric oxide is stored in the blood and is broken down quickly once it has been released during exercise."
+   ],
+   "explanation": "Autoregulation is the local control of vasodilation and constriction by chemical signals, and nitric oxide acts only briefly and locally before being broken down, so its vasodilator effect stays confined to the tissue that released it.",
+   "question": "Nitric oxide is broken down very quickly after its release. Why?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Homeostatic Regulation of the Vascular System",
+   "topic_n": 4
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "The left ventricle pumps oxygen-depleted blood, and the pulmonary veins carry oxygen-depleted blood.",
+    "The right ventricle pumps oxygen-depleted blood, and the pulmonary veins carry oxygen-depleted blood to the lungs.",
+    "The right ventricle pumps oxygen-depleted blood, and the pulmonary arteries carry oxygen-depleted blood to the lungs.",
+    "The left atrium pumps oxygen-depleted blood, and the aorta carries it to the lungs."
+   ],
+   "explanation": "The right ventricle pumps oxygen-depleted blood into the pulmonary trunk and the right and left pulmonary arteries, which carry it to the lungs for gas exchange, while oxygen-rich blood returns through the pulmonary veins.",
+   "question": "Identify the ventricle of the heart that pumps oxygen-depleted blood and the arteries of the body that carry oxygen-depleted blood.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Circulatory Pathways",
+   "topic_n": 5
+  },
+  {
+   "answer": 0,
+   "choices": [
+    "The gonads — the testes in males and the ovaries in females.",
+    "The kidneys and the adrenal glands that sit on top of them.",
+    "The digestive organs of the abdomen.",
+    "The muscles and skin of the lower limbs."
+   ],
+   "explanation": "The gonadal veins drain the gonads, the testes in the male and the ovaries in the female.",
+   "question": "What organs do the gonadal veins drain?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Circulatory Pathways",
+   "topic_n": 5
+  },
+  {
+   "answer": 3,
+   "choices": [
+    "The external carotid arteries and the jugular arteries.",
+    "The brachiocephalic trunk and the subclavian veins.",
+    "The facial arteries and the vertebral veins.",
+    "The internal carotid arteries and the vertebral arteries."
+   ],
+   "explanation": "Blood is supplied to the brain mainly by the internal carotid arteries and the vertebral arteries, whose branches connect in the cerebral arterial circle at the base of the brain.",
+   "question": "What arteries play the leading roles in supplying blood to the brain?",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Circulatory Pathways",
+   "topic_n": 5
+  },
+  {
+   "answer": 1,
+   "choices": [
+    "The drugs destroy the tumor's existing arteries so that the tumor bleeds and dies.",
+    "A growing tumor must recruit new blood vessels to bring it oxygen and nutrients, so blocking the formation of those vessels cuts off its supply and slows or stops its growth.",
+    "Tumors use their new blood vessels to manufacture red blood cells, and the drugs stop that production.",
+    "The drugs block the veins draining the tumor so that its own waste products build up and poison it."
+   ],
+   "explanation": "New blood vessels form by angiogenesis as tissues grow, and because a malignant tumor needs its own blood supply to keep growing, inhibiting angiogenesis deprives the tumor of oxygen and nutrients.",
+   "question": "All tissues, including malignant tumors, need a blood supply. Explain why drugs called angiogenesis inhibitors would be used in cancer treatment.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Development of Blood Vessels and Fetal Circulation",
+   "topic_n": 6
+  },
+  {
+   "answer": 2,
+   "choices": [
+    "It connects the umbilical vein to the inferior vena cava, carrying freshly oxygenated blood from the placenta toward the fetal heart while bypassing the liver.",
+    "It is an opening in the septum between the right and left atria that lets fetal blood bypass the liver.",
+    "It connects the pulmonary trunk to the aorta, shunting most of the blood pumped by the right ventricle into the systemic circuit and bypassing the fetal lungs, which do not yet function in gas exchange.",
+    "It connects the pulmonary veins to the left atrium so that oxygenated blood can reach the fetal brain before birth."
+   ],
+   "explanation": "The ductus arteriosus is one of the fetal shunts that divert blood from the pulmonary to the systemic circuit, linking the pulmonary trunk to the aorta so most blood bypasses the nonfunctional fetal lungs.",
+   "question": "Explain the location and importance of the ductus arteriosus in fetal circulation.",
+   "source": "OpenStax Anatomy and Physiology 2e, Ch. 20 — Critical Thinking Questions (converted)",
+   "topic": "Development of Blood Vessels and Fetal Circulation",
+   "topic_n": 6
+  }
+ ]
 }
